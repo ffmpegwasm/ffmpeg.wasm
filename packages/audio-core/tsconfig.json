@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "lib": ["es2022", "dom", "dom.iterable", "webworker"],
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "noUnusedLocals": true,
+    "declaration": true,
+    "stripInternal": true,
+    "skipLibCheck": true,
+    "types": [],
+    "rootDir": "js",
+    "outDir": "dist"
+  },
+  "include": ["js"]
+}

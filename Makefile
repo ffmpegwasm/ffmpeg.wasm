@@ -1,6 +1,8 @@
 all: dev
 
 MT_FLAGS := -sUSE_PTHREADS -pthread
+MT_LDFLAGS := -pthread -sPTHREAD_POOL_SIZE=32 -sINITIAL_MEMORY=1024MB
+ST_LDFLAGS := -sALLOW_MEMORY_GROWTH
 
 DEV_ARGS := --progress=plain
 
@@ -30,12 +32,14 @@ build:
 
 build-st:
 	make build \
-		FFMPEG_ST=yes
+		FFMPEG_ST=yes \
+		EXTRA_LDFLAGS="$(ST_LDFLAGS)"
 
 build-mt:
 	make build \
 		PKG_SUFFIX=-mt \
-		FFMPEG_MT=yes
+		FFMPEG_MT=yes \
+		EXTRA_LDFLAGS="$(MT_LDFLAGS)"
 
 dev:
 	make build-st EXTRA_CFLAGS="$(DEV_CFLAGS)" EXTRA_ARGS="$(DEV_ARGS)"
@@ -48,3 +52,14 @@ prd:
 
 prd-mt:
 	make build-mt EXTRA_CFLAGS="$(PROD_MT_CFLAGS)"
+
+# The wasm of packages/audio-core. Its TypeScript is built by `npm run build`.
+.PHONY: audio-core
+audio-core:
+	docker buildx build \
+		--target audio-core \
+		--build-arg EXTRA_CFLAGS="$(PROD_CFLAGS) -pthread" \
+		--build-arg EXTRA_LDFLAGS="" \
+		-o ./packages/audio-core \
+		$(EXTRA_ARGS) \
+		.

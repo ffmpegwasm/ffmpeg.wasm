@@ -1,0 +1,27 @@
+{
+  "name": "@ffmpeg/audio-core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Streaming audio decoding, AAC encoding and analysis, built on FFmpeg's libraries",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./core": "./dist/audio-core.js",
+    "./wasm": "./dist/audio-core.wasm"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepack": "tsc",
+    "test": "node --test test/engine.test.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  }
+}
