@@ -1,0 +1,96 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>audio-core</title>
+<pre id="log"></pre>
+<script type="module">
+  import { AudioCore } from "../dist/index.js";
+  import { boxes, makeWav } from "./audio.mjs";
+
+  const log = (text) => (document.querySelector("#log").textContent += text + "\n");
+  const check = (name, ok, detail = "") => {
+    if (!ok) failures++;
+    log(`${ok ? "ok  " : "FAIL"} ${name} ${detail}`);
+  };
+  const read = async (stream) => new Uint8Array(await new Response(stream).arrayBuffer());
+  const codeOf = (promise) => promise.then(() => "no error", (error) => (error instanceof DOMException ? error.name : error.code));
+  let failures = 0;
+
+  const mp4 = { output: "mp4", sampleRate: 44100 };
+  try {
+    log(`${navigator.userAgent}\n${navigator.hardwareConcurrency} cores`);
+    const core = await AudioCore.load();
+
+    const wav = new File([makeWav(300)], "five minutes.wav");
+    let t = performance.now();
+    const track = await core.open(wav);
+    check("open", track.info.codec === "pcm_s16le" && track.info.duration === 300, JSON.stringify(track.info));
+    const percents = [];
+    const job = track.run({ ...mp4, waveform: 1800, measure: true }, { onProgress: (p) => percents.push(p) });
+    const [audio, result] = await Promise.all([read(job.audio), job.result]);
+    log(`     five minutes in ${(performance.now() - t).toFixed(0)} ms`);
+    check("mp4", boxes(audio).filter((box) => box === "moof").length === 30, `${audio.length} bytes`);
+    check("result", result.duration === 300 && result.waveform.length === 1800 && result.loudness < 0, `${result.loudness} LUFS`);
+    check("progress", percents.at(-1) === 100 && percents.every((p, i) => !i || p > percents[i - 1]), percents.join(" "));
+
+    const decoded = await new OfflineAudioContext(2, 44100, 44100).decodeAudioData(audio.slice().buffer);
+    check("the browser plays it", Math.abs(decoded.duration - 300) < 0.2, `${decoded.duration} s`);
+
+    const element = document.createElement("audio");
+    const type = 'audio/mp4; codecs="mp4a.40.2"';
+    const Source = globalThis.ManagedMediaSource ?? MediaSource;
+    const media = new Source();
+    element.disableRemotePlayback = true;
+    element.src = URL.createObjectURL(media);
+    await new Promise((resolve) => media.addEventListener("sourceopen", resolve, { once: true }));
+    const buffer = media.addSourceBuffer(type);
+    buffer.appendBuffer(audio.slice(0, 900000));
+    const appended = await new Promise((resolve) => {
+      buffer.addEventListener("updateend", () => resolve(true), { once: true });
+      buffer.addEventListener("error", () => resolve(false), { once: true });
+    });
+    check("media source takes it", appended && buffer.buffered.length === 1, appended ? `${buffer.buffered.end(0).toFixed(1)} s` : "");
+
+    const stream = await core.open(new Blob([audio]).stream());
+    const pcm = stream.run({ output: "f32" });
+    check("stream to pcm", (await read(pcm.audio)).length === Math.round((await pcm.result).duration * 44100) * 8);
+
+    const raw = await core.open(new Blob([new Int16Array(48000 * 2 * 5).map((_, i) => Math.sin(i / 20) * 3000)]), {
+      format: "s16le", sampleRate: 48000, channels: 2,
+    });
+    const take = raw.run({ output: "s16", loudnorm: { i: -14, tp: -1.5, lra: 11 } });
+    check("recorder take", (await read(take.audio)).length === 48000 * 4 * 5);
+
+    const training = (await core.open(wav)).run({ ...mp4, waveform: 1800, measure: true, features: true });
+    t = performance.now();
+    const [, rows, described] = await Promise.all([read(training.audio), read(training.features), training.result]);
+    check("features", rows.length === described.features.rows * described.features.columns * 2,
+      `${(performance.now() - t).toFixed(0)} ms, ${described.features.rows} rows, ${described.tempo} bpm`);
+
+    check("not audio", (await codeOf(core.open(new Blob(["hello"])))) === "unsupported");
+    const abort = new AbortController();
+    const aborted = (await core.open(wav)).run(mp4, { signal: abort.signal });
+    setTimeout(() => abort.abort(), 50);
+    const ends = await Promise.all([codeOf(aborted.result), codeOf(aborted.audio.getReader().read())]);
+    check("abort", ends.join() === "AbortError,AbortError", ends.join());
+    const unread = (await core.open(wav)).run(mp4);
+    await unread.audio.cancel();
+    check("cancelled by its reader", (await codeOf(unread.result)) === "cancelled");
+    (await core.open(wav)).close();
+
+    const again = (await core.open(wav)).run({ ...mp4, waveform: 1800, measure: true });
+    t = performance.now();
+    check("works after all that", (await read(again.audio)).length === audio.length, `${(performance.now() - t).toFixed(0)} ms`);
+    core.terminate();
+
+    const other = await AudioCore.load();
+    const crashing = (await other.open(wav)).run(mp4);
+    const codes = Promise.all([codeOf(crashing.audio.getReader().read()), codeOf(crashing.result)]);
+    other.worker.dispatchEvent(new ErrorEvent("error", { message: "a crash" }));
+    check("a crash fails the job", (await codes).join() === "failed,failed" && !other.alive);
+    check("and what comes after", (await codeOf(other.open(wav))) === "failed");
+  } catch (error) {
+    check("no exception", false, error.stack ?? error);
+  }
+  log(`${failures} failures`);
+  document.title = failures ? "FAIL" : "ok";
+</script>

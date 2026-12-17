@@ -52,3 +52,14 @@ prd:
 
 prd-mt:
 	make build-mt EXTRA_CFLAGS="$(PROD_MT_CFLAGS)"
+
+# The wasm of packages/audio-core. Its TypeScript is built by `npm run build`.
+.PHONY: audio-core
+audio-core:
+	docker buildx build \
+		--target audio-core \
+		--build-arg EXTRA_CFLAGS="$(PROD_CFLAGS) -pthread" \
+		--build-arg EXTRA_LDFLAGS="" \
+		-o ./packages/audio-core \
+		$(EXTRA_ARGS) \
+		.

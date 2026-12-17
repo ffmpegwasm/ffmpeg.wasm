@@ -62,6 +62,22 @@ RUN mkdir -p /src/dist/esm && bash -x /src/build.sh \
       -sEXPORT_ES6 \
       -o dist/esm/ffmpeg-core.js
 
+# Build packages/audio-core: see `make audio-core`
+FROM emsdk-base AS audio-core-builder
+ENV AUDIO_CORE_FFMPEG_VERSION=wasm9.1
+ADD https://github.com/humeniukd/FFmpeg.git#$AUDIO_CORE_FFMPEG_VERSION /ffmpeg
+COPY --from=fdkaac-builder $INSTALL_DIR $INSTALL_DIR
+COPY build/ffmpeg-audio.sh /build.sh
+RUN bash /build.sh /ffmpeg /ffmpeg-build wasm
+COPY packages/audio-core/CMakeLists.txt /audio-core/
+COPY packages/audio-core/src /audio-core/src
+RUN emcmake cmake -S /audio-core -B /audio-core-build \
+      -DFFMPEG_SOURCE=/ffmpeg -DFFMPEG_BUILD=/ffmpeg-build -DFDK_AAC=$INSTALL_DIR && \
+    cmake --build /audio-core-build
+
+FROM scratch AS audio-core
+COPY --from=audio-core-builder /audio-core-build/audio-core.js /audio-core-build/audio-core.wasm /dist/
+
 # Export ffmpeg-core.wasm to dist/, use `docker buildx build -o . .` to get assets
 FROM scratch AS exportor
 COPY --from=ffmpeg-wasm-builder /src/dist /dist
