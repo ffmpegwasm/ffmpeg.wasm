@@ -27,7 +27,7 @@ function() {
         const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/umd'
         const ffmpeg = ffmpegRef.current;
         ffmpeg.on('log', ({ message }) => {
-            messageRef.current.innerHTML = message;
+            messageRef.current.textContent = message;
             console.log(message);
         });
         // toBlobURL is used to bypass CORS issue, urls with the same
@@ -84,7 +84,7 @@ function() {
         const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core-mt@0.13.0/dist/umd'
         const ffmpeg = ffmpegRef.current;
         ffmpeg.on('log', ({ message }) => {
-            messageRef.current.innerHTML = message;
+            messageRef.current.textContent = message;
             console.log(message);
         });
         // toBlobURL is used to bypass CORS issue, urls with the same
@@ -136,7 +136,7 @@ function() {
         const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/umd'
         const ffmpeg = ffmpegRef.current;
         ffmpeg.on('log', ({ message }) => {
-            messageRef.current.innerHTML = message;
+            messageRef.current.textContent = message;
             console.log(message);
         });
         // toBlobURL is used to bypass CORS issue, urls with the same
@@ -195,7 +195,7 @@ function() {
         const ffmpeg = ffmpegRef.current;
         // Listen to progress event instead of log.
         ffmpeg.on('progress', ({ progress, time }) => {
-            messageRef.current.innerHTML = `${progress * 100} % (transcoded time: ${time / 1000000} s)`;
+            messageRef.current.textContent = `${progress * 100} % (transcoded time: ${time / 1000000} s)`;
         });
         // toBlobURL is used to bypass CORS issue, urls with the same
         // domain can be used directly.
@@ -245,7 +245,7 @@ function() {
         const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/umd'
         const ffmpeg = ffmpegRef.current;
         ffmpeg.on('log', ({ message }) => {
-            messageRef.current.innerHTML = message;
+            messageRef.current.textContent = message;
             console.log(message);
         });
         // toBlobURL is used to bypass CORS issue, urls with the same
@@ -315,7 +315,7 @@ function() {
         const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/umd'
         const ffmpeg = ffmpegRef.current;
         ffmpeg.on('log', ({ message }) => {
-            messageRef.current.innerHTML = message;
+            messageRef.current.textContent = message;
             console.log(message);
         });
         // toBlobURL is used to bypass CORS issue, urls with the same
@@ -374,7 +374,7 @@ function() {
         const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/umd'
         const ffmpeg = ffmpegRef.current;
         ffmpeg.on('log', ({ message }) => {
-            messageRef.current.innerHTML = message;
+            messageRef.current.textContent = message;
             console.log(message);
         });
         // toBlobURL is used to bypass CORS issue, urls with the same
