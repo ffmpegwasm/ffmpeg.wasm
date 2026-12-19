@@ -4,8 +4,8 @@
   "description": "browser example",
   "private": true,
   "scripts": {
-    "download": "node ../../scripts/download-assets.js",
-    "prestart": "npm run download",
+    "download": "node ../../scripts/download-assets.cjs",
+    "prestart": "pnpm download",
     "start": "node server.js"
   },
   "author": "Jerome Wu <jeromewus@gmail.com>",
