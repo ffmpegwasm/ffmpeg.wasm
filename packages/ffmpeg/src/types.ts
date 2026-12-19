@@ -1,3 +1,5 @@
+import type { FFMessageType } from "./const.js";
+
 export type FFFSPath = string;
 
 /**
@@ -28,11 +30,42 @@ export interface FFMessageLoadConfig {
    * @defaultValue `./worker.js`
    */
   classWorkerURL?: string;
+  /**
+   * Most threads a codec or filter may use. More threads can be faster on
+   * machines with many cores, but a complex command may then need more threads
+   * than the core's pool of 64 and fail.
+   *
+   * @defaultValue `Math.min(navigator.hardwareConcurrency, 4)`
+   */
+  threads?: number;
 }
 
 export interface FFMessageExecData {
   args: string[];
   timeout?: number;
+  /** Set to 1 by an AbortSignal; the core stops the command when it sees it. */
+  abortFlag?: Int32Array;
+}
+
+export interface FFMessageOpenData {
+  path: FFFSPath;
+  flags: string;
+}
+
+export interface FFMessageReadData {
+  fd: number;
+  length: number;
+  position?: number;
+}
+
+export interface FFMessageWriteData {
+  fd: number;
+  data: Uint8Array;
+  position?: number;
+}
+
+export interface FFMessageCloseData {
+  fd: number;
 }
 
 export interface FFMessageWriteFileData {
@@ -92,8 +125,13 @@ export interface WorkerFSMountData {
   files?: WorkerFSFileEntry[];
 }
 
+export interface NodeFSMountData {
+  root: string;
+}
+
 export type FFFSMountOptions =
-  | WorkerFSMountData;
+  | WorkerFSMountData
+  | NodeFSMountData;
 
 export interface FFMessageMountData {
   fsType: FFFSType;
@@ -108,6 +146,10 @@ export interface FFMessageUnmountData {
 export type FFMessageData =
   | FFMessageLoadConfig
   | FFMessageExecData
+  | FFMessageOpenData
+  | FFMessageReadData
+  | FFMessageWriteData
+  | FFMessageCloseData
   | FFMessageWriteFileData
   | FFMessageReadFileData
   | FFMessageDeleteFileData
@@ -119,7 +161,7 @@ export type FFMessageData =
   | FFMessageUnmountData;
 
 export interface Message {
-  type: string;
+  type: FFMessageType;
   data?: FFMessageData;
 }
 
@@ -132,7 +174,7 @@ export interface FFMessageEvent extends MessageEvent {
 }
 
 export interface LogEvent {
-  type: string;
+  type: "stdout" | "stderr";
   message: string;
 }
 
@@ -164,9 +206,7 @@ export type CallbackData =
   | FSNode[]
   | undefined;
 
-export interface Callbacks {
-  [id: number | string]: (data: CallbackData) => void;
-}
+export type Callbacks = Record<number, (data: CallbackData) => void>;
 
 export type LogEventCallback = (event: LogEvent) => void;
 export type ProgressEventCallback = (event: ProgressEvent) => void;
@@ -174,7 +214,7 @@ export type ProgressEventCallback = (event: ProgressEvent) => void;
 export interface FFMessageEventCallback {
   data: {
     id: number;
-    type: string;
+    type: FFMessageType;
     data: CallbackData;
   };
 }

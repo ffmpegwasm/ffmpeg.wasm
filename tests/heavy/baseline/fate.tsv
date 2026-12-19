@@ -233,28 +233,28 @@ audiomatch/tones_quicktime7_44100_stereo_aac_lc.mp4	ok	87	f82139e66c5d992c
 audiomatch/tones_quicktimeX_44100_stereo_aac_lc.m4a	ok	87	0ab52093be9ce728
 auravision/SOUVIDEO.AVI	ok	25	040c0d72699e1361
 auravision/salma-hayek-in-ugly-betty-partial-avi	ok	2	b4c3bb439fc57ce4
-av1-test-vectors/av1-1-b10-23-film_grain-50.ivf	error		
-av1-test-vectors/av1-1-b8-02-allintra.ivf	error		
-av1-test-vectors/av1-1-b8-03-sizedown.ivf	error		
-av1-test-vectors/av1-1-b8-03-sizeup.ivf	error		
-av1-test-vectors/av1-1-b8-04-cdfupdate.ivf	error		
-av1-test-vectors/av1-1-b8-05-mv.ivf	error		
-av1-test-vectors/av1-1-b8-06-mfmv.ivf	error		
-av1-test-vectors/av1-1-b8-22-svc-L1T2.ivf	error		
-av1-test-vectors/av1-1-b8-22-svc-L2T1.ivf	error		
-av1-test-vectors/av1-1-b8-22-svc-L2T2.ivf	error		
-av1-test-vectors/av1-1-b8-23-film_grain-50.ivf	error		
-av1/annexb.obu	error		
-av1/decode_model.ivf	error		
-av1/film_grain.ivf	error		
-av1/frames_refs_short_signaling.ivf	error		
-av1/non_uniform_tiling.ivf	error		
-av1/seq_hdr_op_param_info.ivf	error		
-av1/switch_frame.ivf	error		
+av1-test-vectors/av1-1-b10-23-film_grain-50.ivf	ok	10	718db9b9a87b2c4c
+av1-test-vectors/av1-1-b8-02-allintra.ivf	ok	15	09171291c7d13610
+av1-test-vectors/av1-1-b8-03-sizedown.ivf	ok	20	868432b15452f506
+av1-test-vectors/av1-1-b8-03-sizeup.ivf	ok	20	c32e5aa540c30653
+av1-test-vectors/av1-1-b8-04-cdfupdate.ivf	ok	2	78c94f799c0aacaf
+av1-test-vectors/av1-1-b8-05-mv.ivf	ok	4	3dddf92c12dcf52e
+av1-test-vectors/av1-1-b8-06-mfmv.ivf	ok	4	d6aa373661488d34
+av1-test-vectors/av1-1-b8-22-svc-L1T2.ivf	ok	8	b4d09345baa8c7cd
+av1-test-vectors/av1-1-b8-22-svc-L2T1.ivf	ok	8	89df52dfb192e812
+av1-test-vectors/av1-1-b8-22-svc-L2T2.ivf	ok	8	e343e02c2fa5142d
+av1-test-vectors/av1-1-b8-23-film_grain-50.ivf	ok	10	5e6f39d7851b0fe9
+av1/annexb.obu	ok	10	4f0387583bb8cf41
+av1/decode_model.ivf	ok	24	e01bb35bb3b79bed
+av1/film_grain.ivf	ok	10	932fc2f8fa2b692b
+av1/frames_refs_short_signaling.ivf	ok	50	80b59a854ea9273f
+av1/non_uniform_tiling.ivf	ok	24	0a4690b13a7f833e
+av1/seq_hdr_op_param_info.ivf	ok	64	05aa9508db2f107c
+av1/switch_frame.ivf	ok	32	daf2793fbdb82e1c
 avid/avid_ntsc_interlaced.avi	ok	2	748ae6e1b7687015
 avid/avidmeridianntsc.mov	ok	10	d55abb8b9f60318f
-avif/still_image.avif	error		
-avif/still_image_exif.avif	error		
+avif/still_image.avif	ok	1	073088b00d6851a0
+avif/still_image_exif.avif	ok	1	073088b00d6851a0
 bethsoft-vid/ANIM0001.VID	ok	141	ff9ea8e06617133c
 bfi/2287.bfi	ok	88	8ae56940db164b36
 bfstm/loz-mm-mikau.bcstm	ok	5	717974ce1fe5c076
@@ -1359,7 +1359,7 @@ lagarith/lag-yuy2.avi	ok	1	11af73fc97ee655e
 lagarith/lag-yv12.avi	ok	2	7977e0853c906f6f
 lagarith/lagarith-1.3.27-black-frames-and-off-by-ones.avi	ok	3	0853299100eb968c
 lagarith/lagarith-red.avi	ok	25	4fbac3ae60176642
-lcevc/L_AV1_854x480p_8bit8bit_2D_dd.mkv	error		
+lcevc/L_AV1_854x480p_8bit8bit_2D_dd.mkv	ok	30	c0dbec834c04f48e
 lcevc/L_H264_640x360p_8bit8bit_2D_dd.ts	ok	30	00aae36bdd225f31
 lcevc/L_H264_640x360p_8bit8bit_2D_dd_dualTrack.ts	ok	30	00aae36bdd225f31
 lcevc/L_HEVC_640x360p_8bit8bit_2D_dd.ts	ok	30	ee6fab0c07137d42
@@ -1474,8 +1474,8 @@ mov/mov-elist-starts-ctts-2ndsample.mov	ok	48	c1b6d73ed0a18048
 mov/mov-frag-encrypted.mp4	ok	48	028d2aafe1fa467e
 mov/mov-piff-cenc-hybrid.mp4	ok	16	3e5fb8b1af75eaec
 mov/mov-piff-encrypted.mp4	ok	16	3e5fb8b1af75eaec
-mov/mov-t35-cdsc-track.mp4	error		
-mov/mov-t35-rndr-track.mp4	error		
+mov/mov-t35-cdsc-track.mp4	ok	10	4f0387583bb8cf41
+mov/mov-t35-rndr-track.mp4	ok	10	4f0387583bb8cf41
 mov/mov-tenc-only-encrypted.mp4	error		
 mov/mov_alpha_premult.mov	ok	1	4edf4a7e9a3d9934
 mov/mov_alpha_straight.mov	ok	1	99116973c1872d57
