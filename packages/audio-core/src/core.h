@@ -83,6 +83,8 @@ typedef struct ACOptions {
     int sample_rate;        /* 0 keeps the input's */
     int bit_rate;           /* AAC, in bits per second */
     int encoders;           /* AAC encoder threads */
+    int part_size;          /* MP4 only: laid out for encryption in parts of
+                             * so many bytes, see layout.h. 0 for neither */
     int points;             /* waveform points, 0 for no waveform */
     int measure;            /* integrated loudness and true peak */
     int features;           /* on AC_STREAM_FEATURES, see features.h */

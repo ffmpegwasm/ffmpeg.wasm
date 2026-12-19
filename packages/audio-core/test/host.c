@@ -7,6 +7,7 @@
  *   --none               only analyse
  *   --rate N             output sample rate (44100)
  *   --encoders N         AAC encoder threads (4)
+ *   --part-size N        lay the MP4 out for encryption in such parts
  *   --points N           print the waveform, as csv
  *   --measure            measure the loudness
  *   --features FILE      write the features, without a header
@@ -168,14 +169,14 @@ static int run(Host *h, const ACInput *input, const ACOptions *opt, int progress
 int main(int argc, char **argv)
 {
     enum { PCM = 1, NONE, RATE, ENCODERS, POINTS, MEASURE, LOUDNORM, MAX, RAW, STREAM,
-           PROGRESS, CANCEL, UNREAD, REPEAT, FEATURES };
+           PROGRESS, CANCEL, UNREAD, REPEAT, FEATURES, PART_SIZE };
     static const struct option options[] = {
         { "pcm", 1, 0, PCM }, { "none", 0, 0, NONE }, { "rate", 1, 0, RATE },
         { "encoders", 1, 0, ENCODERS }, { "points", 1, 0, POINTS },
         { "measure", 0, 0, MEASURE }, { "loudnorm", 0, 0, LOUDNORM }, { "max-seconds", 1, 0, MAX },
         { "raw", 1, 0, RAW }, { "stream", 0, 0, STREAM }, { "progress", 0, 0, PROGRESS },
         { "cancel-after", 1, 0, CANCEL }, { "unread", 0, 0, UNREAD }, { "repeat", 1, 0, REPEAT },
-        { "features", 1, 0, FEATURES }, { 0 },
+        { "features", 1, 0, FEATURES }, { "part-size", 1, 0, PART_SIZE }, { 0 },
     };
     ACOptions opt = { .output = AC_OUTPUT_MP4, .sample_rate = 44100, .bit_rate = 160000, .encoders = 4,
                       .loudnorm_i = -14, .loudnorm_tp = -1.5, .loudnorm_lra = 11 };
@@ -191,6 +192,7 @@ int main(int argc, char **argv)
         case NONE:     opt.output = AC_OUTPUT_NONE; break;
         case RATE:     opt.sample_rate = atoi(optarg); break;
         case ENCODERS: opt.encoders = atoi(optarg); break;
+        case PART_SIZE: opt.part_size = atoi(optarg); break;
         case POINTS:   opt.points = atoi(optarg); break;
         case MEASURE:  opt.measure = 1; break;
         case LOUDNORM: opt.loudnorm = 1; break;

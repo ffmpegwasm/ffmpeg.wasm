@@ -41,12 +41,13 @@ ACContext *wasm_open(int id, double size, int seekable, const char *name,
 }
 
 EMSCRIPTEN_KEEPALIVE
-int wasm_start(ACContext *ctx, int output, int sample_rate, int bit_rate, int encoders, int points, int measure,
-               int features, double max_seconds, int loudnorm, double i, double tp, double lra)
+int wasm_start(ACContext *ctx, int output, int sample_rate, int bit_rate, int encoders, int part_size, int points,
+               int measure, int features, double max_seconds, int loudnorm, double i, double tp, double lra)
 {
     const ACOptions options = {
         .output = output, .sample_rate = sample_rate, .bit_rate = bit_rate, .encoders = encoders,
-        .points = points, .measure = measure, .features = features, .max_seconds = max_seconds,
+        .part_size = part_size, .points = points, .measure = measure, .features = features,
+        .max_seconds = max_seconds,
         .loudnorm = loudnorm, .loudnorm_i = i, .loudnorm_tp = tp, .loudnorm_lra = lra,
     };
     return ac_start(ctx, &options);

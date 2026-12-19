@@ -45,6 +45,15 @@ const npy = new Blob([npyHeader(result.features), rows]);
   as an `.m4a` with its index at the end. Those fail with `needs-seek`.
 - Loudness is measured, not changed. `loudnorm` changes it, for PCM output.
 
+## Parts
+
+`partSize` is for a server that encrypts the MP4 (CENC `cbcs`) as it is uploaded
+in parts of that size. The file then has `free` boxes where encrypting adds
+something, 97 bytes after the head and 53 in every fragment, and each part ends
+where a fragment does. So a part can be encrypted in place, without the others.
+[src/layout.h](src/layout.h) shows the result. Padding makes the file larger: by
+3.6% for an hour of audio in parts of 5 MiB.
+
 ## Features
 
 One row of 171 half-precision floats for every 512 samples at 22.05 kHz mono.
@@ -64,7 +73,7 @@ definitions do. Do not mix versions in one training set.
 ```
 worker event loop (never blocks)
    | chunks in                                          ^ chunks out
- reader: demux, decode, resample -+-> encoders, 10 s each -> writer: MP4
+ reader: demux, decode, resample -+-> encoders, 10 s each -> writer: MP4, its layout
                                   +-> analyser: waveform, loudness
                                   `-> extractor: features
 ```

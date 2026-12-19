@@ -61,6 +61,17 @@ for n in (1, 2, 4, 8):
     outputs.append(open(file("out.mp4"), "rb").read())
 check("same output with 1, 2, 4 and 8 encoders", len(outputs[0]) > 500000 and len(set(outputs)) == 1)
 
+# --- Laid out for encryption in parts. layout.py has the details
+laid_out = []
+for n in (1, 8):
+    code, _ = host("--encoders", n, "--part-size", 500000, file("47.wav"), file("parts.mp4"))
+    laid_out.append(open(file("parts.mp4"), "rb").read())
+pcm = lambda name: ffmpeg("-i", file(name), "-f", "s16le", "-")
+check("laid out, it decodes to the same audio", code == 0 and laid_out[0] == laid_out[1] and len(laid_out[0]) > len(outputs[0])
+      and pcm("parts.mp4") == pcm("out.mp4"), f"{len(outputs[0])} bytes, laid out {len(laid_out[0])}")
+code, lines = host("--part-size", 100000, file("47.wav"), "/dev/null")
+check("a fragment that does not fit a part", code == 16, lines[-1])
+
 # --- Lengths around the edges of blocks, frames and segments
 for samples in (1, 100, 1023, 1024, 1025, 16383, 16384, 16385, 442367, 442368, 442369, 442368 + 16384, 2 * 442368):
     ffmpeg("-i", file("47.wav"), "-af", f"atrim=end_sample={samples}", "-c:a", "pcm_s16le", file("cut.wav"))
@@ -123,7 +134,7 @@ open(file("bad"), "wb").write(random.randbytes(200000))
 check("random bytes", host(file("bad"), "/dev/null")[0] in (12, 0))
 
 # --- Cancelling, at random moments. The last one decides the exit status.
-for flags in ([], ["--unread"], ["--features", "/dev/null"], ["--features", "/dev/null", "--unread"], ["--stream"], ["--pcm", "s16", "--loudnorm"], ["--none"]):
+for flags in ([], ["--unread"], ["--part-size", "500000"], ["--part-size", "500000", "--unread"], ["--features", "/dev/null"], ["--features", "/dev/null", "--unread"], ["--stream"], ["--pcm", "s16", "--loudnorm"], ["--none"]):
     for longest in (3000, 300000):
         code, _ = host("--points", 1800, "--measure", *flags, "--cancel-after", longest, "--repeat", 60, file("47.flac"), "/dev/null")
         check(f"60 cancels within {longest // 1000} ms {' '.join(flags)}", code in (0, 11), f"exit {code}")

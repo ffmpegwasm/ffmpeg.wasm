@@ -15,8 +15,8 @@ interface CoreModule {
     id: number, size: number, seekable: number, name: number, format: number, rate: number, channels: number
   ): number;
   _wasm_start(
-    ctx: number, output: number, rate: number, bitRate: number, encoders: number, points: number,
-    measure: number, features: number, maxSeconds: number,
+    ctx: number, output: number, rate: number, bitRate: number, encoders: number, partSize: number,
+    points: number, measure: number, features: number, maxSeconds: number,
     loudnorm: number, i: number, tp: number, lra: number
   ): number;
   _wasm_free(ptr: number): void;
@@ -197,7 +197,8 @@ export const createEngine = async (
     const { output, loudnorm } = options;
     core._wasm_start(
       track.ctx, OUTPUTS[output], options.sampleRate ?? 0, options.bitRate ?? 160000, encoders,
-      options.waveform ?? 0, options.measure ? 1 : 0, options.features ? 1 : 0, options.maxSeconds ?? 0,
+      options.partSize ?? 0, options.waveform ?? 0, options.measure ? 1 : 0, options.features ? 1 : 0,
+      options.maxSeconds ?? 0,
       loudnorm ? 1 : 0, loudnorm?.i ?? 0, loudnorm?.tp ?? 0, loudnorm?.lra ?? 0
     );
     track.timer = setInterval(() => {

@@ -36,6 +36,12 @@ export interface RunOptions {
   sampleRate?: number;
   /** AAC, in bits per second. Defaults to 160000. */
   bitRate?: number;
+  /**
+   * MP4 output only. Lays the file out so that it can be encrypted in place, in
+   * parts of so many bytes: see src/layout.h. Fails when a fragment, of 10 s,
+   * does not fit a part.
+   */
+  partSize?: number;
   /** Number of waveform points. */
   waveform?: number;
   /** Measure the integrated loudness and the true peak. */

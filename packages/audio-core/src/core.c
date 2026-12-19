@@ -2,7 +2,7 @@
  * The threads of one context, and what passes between them:
  *
  *   reader    demuxes, decodes and resamples the input into blocks
- *     |- segments -> encoders -> writer     AAC, in fragmented MP4
+ *     |- segments -> encoders -> writer     AAC, in fragmented MP4, laid out
  *     |- blocks   -> writer                 PCM
  *     |- blocks   -> analyser               waveform, loudness
  *     `- blocks   -> extractor              features
@@ -40,6 +40,7 @@
 
 #include "core.h"
 #include "features.h"
+#include "layout.h"
 
 #define BLOCK_SAMPLES   (16 * 1024)     /* a multiple of the AAC frame size */
 #define SEGMENT_BLOCKS  27              /* 10 s at 44.1 kHz */
@@ -301,6 +302,12 @@ static int send_output(ACContext *c, int stream, const uint8_t *data, int size)
 static int write_audio(void *opaque, const uint8_t *buf, int size)
 {
     return send_output(opaque, AC_STREAM_AUDIO, buf, size);
+}
+
+/* The muxer's output, when it is laid out before it is sent. */
+static int write_to_layout(void *opaque, const uint8_t *buf, int size)
+{
+    return layout_write(opaque, buf, size);
 }
 
 void ac_output_taken(ACContext *c, int stream, int size)
@@ -596,7 +603,7 @@ static void run_encoder(ACContext *c)
 /* ------------------------------------------------------------------------ */
 /* Writer */
 
-static int open_muxer(ACContext *c, AVFormatContext **out, const AVCodecParameters *par)
+static int open_muxer(ACContext *c, Layout *layout, AVFormatContext **out, const AVCodecParameters *par)
 {
     AVDictionary *opts = NULL;
     AVFormatContext *mux;
@@ -611,7 +618,8 @@ static int open_muxer(ACContext *c, AVFormatContext **out, const AVCodecParamete
     if (!(buffer = av_malloc(IO_BUFFER)))
         return AVERROR(ENOMEM);
     /* Without a seek function the muxer knows it can only go forward. */
-    mux->pb = avio_alloc_context(buffer, IO_BUFFER, 1, c, NULL, write_audio, NULL);
+    mux->pb = layout ? avio_alloc_context(buffer, IO_BUFFER, 1, layout, NULL, write_to_layout, NULL)
+                     : avio_alloc_context(buffer, IO_BUFFER, 1, c, NULL, write_audio, NULL);
     if (!mux->pb) {
         av_free(buffer);
         return AVERROR(ENOMEM);
@@ -633,7 +641,11 @@ static int open_muxer(ACContext *c, AVFormatContext **out, const AVCodecParamete
 static int write_mp4(ACContext *c)
 {
     AVFormatContext *mux = NULL;
+    Layout *layout = NULL;
     int ret = 0, final = 0;
+
+    if (c->opt.part_size > 0 && !(layout = layout_open(c->opt.part_size, write_audio, c)))
+        return AVERROR(ENOMEM);
 
     for (int64_t seq = 0; !final; seq++) {
         Segment *s = &c->segments[seq % c->nb_segments];
@@ -647,7 +659,7 @@ static int write_mp4(ACContext *c)
             goto end;
         }
 
-        if (!mux && (ret = open_muxer(c, &mux, s->par)) < 0)
+        if (!mux && (ret = open_muxer(c, layout, &mux, s->par)) < 0)
             goto end;
         for (int i = 0; i < s->nb_packets; i++) {
             AVPacket *pkt = s->packets[i];
@@ -666,6 +678,8 @@ static int write_mp4(ACContext *c)
     ret = av_write_trailer(mux);
     if (ret >= 0)
         ret = mux->pb->error;
+    if (ret >= 0 && layout)
+        ret = layout_end(layout);
 
 end:
     if (mux) {
@@ -674,6 +688,7 @@ end:
         avio_context_free(&mux->pb);
         avformat_free_context(mux);
     }
+    layout_free(&layout);
     return ret;
 }
 

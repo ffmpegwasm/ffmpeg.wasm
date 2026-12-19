@@ -85,6 +85,27 @@ test("a WAV becomes fragmented MP4, with waveform and loudness", async () => {
   assert.deepEqual(boxes(done.output), ["ftyp", "moov", "moof", "mdat", "moof", "mdat", "moof", "mdat", "mfra"]);
 });
 
+test("with a part size, the MP4 has gaps, and no fragment crosses a part", async () => {
+  const wav = new Blob([makeWav(45)]);
+  const partSize = 500000;
+  const plain = await run(wav, mp4);
+  const { output } = await run(wav, { ...mp4, partSize });
+  const fragments = Array(5).fill(["moof", "mdat"]).flat();
+  assert.deepEqual(boxes(output), ["ftyp", "moov", "free", ...fragments]);
+
+  const view = new DataView(output.buffer);
+  const size = (at) => view.getUint32(at);
+  let at = size(0) + size(size(0)) + 97;
+  while (at < output.length) {
+    const end = at + size(at) + size(at + size(at));
+    assert.equal(Math.floor(at / partSize), Math.floor((end - 1) / partSize));
+    at = end;
+  }
+  const decode = async (data) => (await run(new Blob([data]), { output: "s16" })).output;
+  assert.deepEqual(await decode(output), await decode(plain.output));
+  assert.equal((await run(wav, { ...mp4, partSize: 100000 })).code, "failed");
+});
+
 test("its output can be read back, also as a stream of odd chunks", async () => {
   const { output } = await run(new Blob([makeWav(12)]), mp4);
   const file = await run(new Blob([output]), { output: "s16" });
