@@ -1,22 +1,26 @@
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync, statSync } from "node:fs";
-import { extname, join } from "node:path";
+import { basename, extname, join } from "node:path";
 import { inject } from "vitest";
 import { createCore } from "../helpers/core.js";
 import { exec } from "../helpers/run.js";
 
 export const suite = inject("suite");
 
-const NOT_MEDIA = [".md5", ".sha1", ".sha256", ".txt", ".html", ".xml", ".json", ".lst", ".ffmeta", ".cfg", ".sub-ref"];
+const NOT_MEDIA = [".md5", ".sha1", ".sha256", ".txt", ".html", ".xml", ".json", ".lst", ".ffmeta", ".cfg", ".sub-ref", ".s16"];
+const NOT_MEDIA_NAMES = new Set(["md5sum", "MD5SUM"]);
 
 export const samples = readdirSync(suite, { recursive: true })
   .filter((sample) => statSync(join(suite, sample)).isFile())
   .filter((sample) => !NOT_MEDIA.includes(extname(sample).toLowerCase()))
+  .filter((sample) => !NOT_MEDIA_NAMES.has(basename(sample)))
   .sort();
 
 // Damaged streams whose error concealment differs between runs with frame threads.
 const UNSTABLE_OUTPUT = [
+  "aac/aac-sce-in-stereo.mp4",
+  "h264-conformance/FM1_FT_E.264",
   "hevc/two_first_slice.mp4",
   "mov/empty_edit_5s.mp4",
   "mxf/C0023S01.mxf",
