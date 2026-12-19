@@ -31,8 +31,8 @@ test.for(cases)("encodes with %s", async ([name, input, opts, out, codec], { cor
   if (name === "libx265" && !isMT()) skip();
   const path = `${dir}/${out}`;
   const { ret, log } = await exec(core, ...input, ...opts, path);
-  const [stream] = (await probe(core, path)).streams;
   expect(ret, log).to.equal(0);
+  const [stream] = (await probe(core, path)).streams;
   expect(stream.codec_name).to.equal(codec);
 });
 
