@@ -41,14 +41,17 @@ export interface Stat {
 
 export interface FSFilesystemWORKERFS {}
 
+export interface FSFilesystemNODEFS {}
+
 export interface FSFilesystemMEMFS {}
 
 export interface FSFilesystems {
   WORKERFS: FSFilesystemWORKERFS;
+  NODEFS: FSFilesystemNODEFS;
   MEMFS: FSFilesystemMEMFS;
 }
 
-export type FSFilesystem = FSFilesystemWORKERFS | FSFilesystemMEMFS;
+export type FSFilesystem = FSFilesystemWORKERFS | FSFilesystemNODEFS | FSFilesystemMEMFS;
 
 export interface OptionReadFile {
   encoding: string;
@@ -60,6 +63,17 @@ export interface WorkerFSMountConfig {
     data: Blob;
   }[];
   files?: File[];
+}
+
+export interface NodeFSMountConfig {
+  root: string;
+}
+
+/**
+ * An open file, from FS.open().
+ */
+export interface FSStream {
+  fd: number;
 }
 
 /**
@@ -83,10 +97,15 @@ export interface FS {
   isDir: (mode: number) => boolean;
   mount: (
     fileSystemType: FSFilesystem,
-    data: WorkerFSMountConfig,
+    data: WorkerFSMountConfig | NodeFSMountConfig,
     path: string
   ) => void;
   unmount: (path: string) => void;
+  open: (path: string, flags: string) => FSStream;
+  getStreamChecked: (fd: number) => FSStream;
+  read: (stream: FSStream, buffer: Uint8Array, offset: number, length: number, position?: number | null) => number;
+  write: (stream: FSStream, buffer: Uint8Array, offset: number, length: number, position?: number | null) => number;
+  close: (stream: FSStream) => void;
   filesystems: FSFilesystems;
 }
 
@@ -131,6 +150,9 @@ export interface FFmpegCoreModule {
   setLogger: (logger: (log: Log) => void) => void;
   setTimeout: (timeout: number) => void;
   setProgress: (handler: (progress: Progress) => void) => void;
+  setThreads: (threads: number) => void;
+  setAbortFlag: (flag: Int32Array | null) => void;
+  terminateThreads: () => void;
 
   locateFile: (path: string, prefix: string) => string;
 }
