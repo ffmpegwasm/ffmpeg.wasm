@@ -14,9 +14,13 @@
     "postinstall": "pnpm build",
     "pretest": "pnpm build",
     "test": "vitest run",
-    "test:install": "playwright install --with-deps chromium"
+    "test:install": "playwright install --with-deps chromium",
+    "test:heavy": "vitest run --config tests/heavy/vitest.config.js",
+    "bench": "vitest bench --run --config tests/heavy/vitest.config.js"
   },
   "devDependencies": {
+    "@ffmpeg/core": "workspace:*",
+    "@ffmpeg/core-mt": "workspace:*",
     "@ffmpeg/ffmpeg": "workspace:*",
     "@ffmpeg/util": "workspace:*",
     "@vitest/browser-playwright": "^5.0.2",
