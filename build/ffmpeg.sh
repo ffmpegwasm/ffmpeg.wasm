@@ -4,9 +4,9 @@ set -euo pipefail
 
 CONF_FLAGS=(
   --target-os=none              # disable target specific configs
-  --arch=x86_32                 # use x86_32 arch
+  --arch=wasm32                 # enable ARCH_WASM=1 and libavcodec/wasm/
   --enable-cross-compile        # use cross compile configs
-  --disable-asm                 # disable asm
+  # keep asm enabled so configure checks wasm_simd128.h -> HAVE_SIMD128=1
   --disable-stripping           # disable stripping as it won't work
   --disable-programs            # disable ffmpeg, ffprobe and ffplay build
   --disable-doc                 # disable doc build
