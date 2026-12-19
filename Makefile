@@ -3,7 +3,7 @@ all: dev
 DEV_ARGS := --progress=plain
 
 DEV_CFLAGS := --profiling
-PROD_CFLAGS := -O3 -msimd128
+PROD_CFLAGS := -O3 -msimd128 -flto
 
 clean:
 	rm -rf ./packages/core$(PKG_SUFFIX)/dist
