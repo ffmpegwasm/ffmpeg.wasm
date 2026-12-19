@@ -4,10 +4,11 @@ import { expect } from "vitest";
 import { test, isMT } from "../../helpers/core.js";
 import { exec } from "../../helpers/run.js";
 
-const buildconf = async (core) => (await exec(core, "-buildconf")).log;
+let cachedConf;
+const buildconf = async (core) => (cachedConf ??= (await exec(core, "-buildconf")).log);
 
 const libs = ["gpl", "libx264", "libvpx", "libmp3lame", "libtheora", "libvorbis",
-  "libopus", "zlib", "libwebp", "libfreetype", "libfribidi", "libass", "libzimg"];
+  "libopus", "zlib", "libwebp", "libfreetype", "libfribidi", "libass", "libzimg", "libdav1d"];
 
 test.for(libs)("--enable-%s", async (lib, { core }) => {
   expect(await buildconf(core)).to.include(`--enable-${lib}`);

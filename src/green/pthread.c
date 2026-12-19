@@ -31,26 +31,61 @@ typedef struct gthread {
   int id, done, detached, timed_out, ready;
   double deadline; // ms, 0 when not in a timed wait
   pthread_cond_t *waiting_on;
-  struct gthread *joiner, *next_ready, *next_waiter;
+  struct gthread *joiner, *next_ready, *next_waiter, *next_free;
   void *c_stack;
 } gthread;
 
 static gthread main_thread;
-static gthread *current, *ready_head, *ready_tail;
-static gthread *timed[256];
-static int n_timed, next_id = 1;
+static gthread *current, *ready_head, *ready_tail, *free_list;
+static gthread **timed;
+static int n_timed, timed_cap, next_id = 1;
+
+static void destroy(gthread *t);
+
+static void drain_free_list(void) {
+  while (free_list) {
+    gthread *t = free_list;
+    free_list = t->next_free;
+    destroy(t);
+  }
+}
+
+static void add_timed(gthread *t) {
+  if (n_timed == timed_cap) {
+    int cap = timed_cap ? timed_cap * 2 : 64;
+    gthread **next = realloc(timed, cap * sizeof(*timed));
+    if (!next) {
+      fprintf(stderr, "green threads: out of memory\n");
+      abort();
+    }
+    timed = next;
+    timed_cap = cap;
+  }
+  timed[n_timed++] = t;
+}
 
 #ifdef GREEN_JSPI
 // Runs `next` once the current wasm stack has suspended or returned: a new
 // thread starts on its own C stack, a suspended one resumes.
 EM_JS(void, green_run, (void *next, int start, void *top, void *limit), {
-  queueMicrotask(() => {
+  queueMicrotask(async () => {
     if (start) {
+      const sp = stackSave(), base = _emscripten_stack_get_base(), end = _emscripten_stack_get_end();
+      const restore = () => {
+        _emscripten_stack_set_limits(base, end);
+        stackRestore(sp);
+      };
       _emscripten_stack_set_limits(top, limit);
       stackRestore(top);
-      _green_entry(next);
+      try {
+        await _green_entry(next);
+      } catch (e) {
+        restore();
+        console.error("green thread failed:", e);
+      }
     } else {
-      Module.greenResume.get(next)();
+      const resume = Module.greenResume.get(next);
+      if (resume) resume();
     }
   });
 });
@@ -160,11 +195,22 @@ static void schedule(void) {
 #else
   emscripten_fiber_swap(&prev->fiber, &next->fiber);
 #endif
+  drain_free_list();
 }
 
 static void yield(void) {
   make_ready(current);
   schedule();
+}
+
+static void finish(gthread *t) {
+  t->done = 1;
+  if (t->detached) {
+    t->next_free = free_list;
+    free_list = t;
+  } else if (t->joiner) {
+    make_ready(t->joiner);
+  }
 }
 
 #ifdef GREEN_JSPI
@@ -173,8 +219,7 @@ static void yield(void) {
 EMSCRIPTEN_KEEPALIVE void green_entry(gthread *t) {
   current = t;
   t->ret = t->fn(t->arg);
-  t->done = 1;
-  if (t->joiner) make_ready(t->joiner);
+  finish(t);
   current = pick_next();
   run(NULL, current);
 }
@@ -182,23 +227,33 @@ EMSCRIPTEN_KEEPALIVE void green_entry(gthread *t) {
 static void entry(void *arg) {
   gthread *t = arg;
   t->ret = t->fn(t->arg);
-  t->done = 1;
-  if (t->joiner) make_ready(t->joiner);
+  finish(t);
   schedule(); // never returns: nothing queues a finished thread
 }
 #endif
 
 int pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*fn)(void *), void *arg) {
   init();
+  drain_free_list();
   gthread *t = calloc(1, sizeof(gthread));
+  if (!t) return ENOMEM;
   t->fn = fn;
   t->arg = arg;
   t->id = next_id++;
   // wasm's stack pointer must stay 16-byte aligned, and emscripten_fiber_init
   // doesn't align the top of the stack; malloc only guarantees 8 bytes.
   t->c_stack = aligned_alloc(16, C_STACK);
+  if (!t->c_stack) {
+    free(t);
+    return ENOMEM;
+  }
 #ifndef GREEN_JSPI
   t->asyncify_stack = aligned_alloc(16, ASYNCIFY_STACK);
+  if (!t->asyncify_stack) {
+    free(t->c_stack);
+    free(t);
+    return ENOMEM;
+  }
   emscripten_fiber_init(&t->fiber, entry, t, t->c_stack, C_STACK, t->asyncify_stack, ASYNCIFY_STACK);
 #endif
   make_ready(t);
@@ -227,7 +282,9 @@ int pthread_join(pthread_t thread, void **ret) {
 }
 
 int pthread_detach(pthread_t thread) {
-  ((gthread *)thread)->detached = 1; // leaked: a finished detached thread can't free its own stack
+  gthread *t = (gthread *)thread;
+  if (t->done) destroy(t);
+  else t->detached = 1;
   return 0;
 }
 
@@ -292,7 +349,7 @@ static int wait(pthread_cond_t *c, pthread_mutex_t *m, const struct timespec *ab
   if (abstime) {
     clockid_t clock = c->__u.__i[2];
     current->deadline = now_ms(CLOCK_MONOTONIC) + ms(abstime) - now_ms(clock);
-    timed[n_timed++] = current;
+    add_timed(current);
   }
   pthread_mutex_unlock(m);
   schedule();
@@ -340,13 +397,24 @@ int nanosleep(const struct timespec *req, struct timespec *rem) {
   init();
   if (rem) *rem = (struct timespec){0};
   current->deadline = now_ms(CLOCK_MONOTONIC) + ms(req);
-  timed[n_timed++] = current;
+  add_timed(current);
   schedule();
   return 0;
 }
 
 int clock_nanosleep(clockid_t clock, int flags, const struct timespec *req, struct timespec *rem) {
-  return nanosleep(req, rem);
+  init();
+  if (rem) *rem = (struct timespec){0};
+  if (flags & TIMER_ABSTIME) {
+    double delta = ms(req) - now_ms(clock);
+    if (delta <= 0) return 0;
+    current->deadline = now_ms(CLOCK_MONOTONIC) + delta;
+  } else {
+    current->deadline = now_ms(CLOCK_MONOTONIC) + ms(req);
+  }
+  add_timed(current);
+  schedule();
+  return 0;
 }
 
 int usleep(unsigned usec) {
