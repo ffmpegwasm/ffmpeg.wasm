@@ -16,7 +16,7 @@ export default function Home() {
     const baseURL = "https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/umd";
     const ffmpeg = ffmpegRef.current;
     ffmpeg.on("log", ({ message }) => {
-      if (messageRef.current) messageRef.current.innerHTML = message;
+      if (messageRef.current) messageRef.current.textContent = message;
     });
     // toBlobURL is used to bypass CORS issue, urls with the same
     // domain can be used directly.
