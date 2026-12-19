@@ -17,7 +17,7 @@ export default function Home() {
     setIsLoading(true);
     const ffmpeg = ffmpegRef;
     ffmpeg.on('log', ({ message }) => {
-      if (messageRef) messageRef.innerHTML = message;
+      if (messageRef) messageRef.textContent = message;
     });
     // toBlobURL is used to bypass CORS issue, urls with the same
     // domain can be used directly.
