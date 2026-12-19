@@ -16,7 +16,7 @@ const APPS = {
   "angular-app": (port) => ["ng", "serve", "--port", port],
   "nextjs-app": (port) => ["next", "dev", "--port", port],
   "react-vite-app": (port) => ["vite", "--port", port, "--strictPort"],
-    "solidstart-app": (port) => ["vinxi", "dev", "--port", port],
+  "solidstart-app": (port) => ["vite", "dev", "--port", port, "--strictPort"],
   "sveltekit-app": (port) => ["vite", "dev", "--port", port, "--strictPort"],
   "vue-vite-app": (port) => ["vite", "--port", port, "--strictPort"],
 };
