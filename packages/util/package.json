@@ -1,15 +1,30 @@
 {
   "name": "@ffmpeg/util",
   "version": "0.12.2",
-  "description": "browser utils for @ffmpeg/*",
+  "description": "utils for @ffmpeg/*",
   "main": "./dist/cjs/index.js",
   "type": "module",
   "types": "./dist/cjs/index.d.ts",
   "exports": {
     ".": {
-      "types": "./dist/cjs/index.d.ts",
-      "import": "./dist/esm/index.js",
-      "require": "./dist/cjs/index.js"
+      "node": {
+        "import": {
+          "types": "./dist/esm/node.d.ts",
+          "default": "./dist/esm/node.js"
+        },
+        "require": {
+          "types": "./dist/cjs/node.d.ts",
+          "default": "./dist/cjs/node.js"
+        }
+      },
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
     }
   },
   "scripts": {
@@ -17,7 +32,7 @@
     "lint": "eslint src",
     "clean": "rimraf dist",
     "build:esm": "tsc -p tsconfig.esm.json",
-    "build:umd": "tsc -p tsconfig.cjs.json && webpack",
+    "build:umd": "tsc -p tsconfig.cjs.json && node -e \"require('fs').writeFileSync('dist/cjs/package.json', '{\\\"type\\\": \\\"commonjs\\\"}')\" && webpack",
     "build": "pnpm clean && pnpm build:esm && pnpm build:umd",
     "prepublishOnly": "pnpm build"
   },
@@ -40,13 +55,14 @@
     "url": "https://github.com/ffmpegwasm/ffmpeg.wasm/issues"
   },
   "engines": {
-    "node": ">=18.x"
+    "node": ">=22"
   },
   "homepage": "https://github.com/ffmpegwasm/ffmpeg.wasm#readme",
   "publishConfig": {
     "access": "public"
   },
   "devDependencies": {
+    "@types/node": "^22.20.4",
     "@typescript-eslint/eslint-plugin": "^6.1.0",
     "@typescript-eslint/parser": "^6.1.0",
     "eslint": "^8.45.0",
