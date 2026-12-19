@@ -93,6 +93,8 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
+      - name: Check FFmpegWorker TLA+ spec (tla-ts)
+        run: npx --yes -p tla-ts@0.0.22 tla specs/FFmpegWorker.tla
   tests:
     # Node 22 (the oldest LTS release), 24 and 26.
     runs-on: ubuntu-latest
