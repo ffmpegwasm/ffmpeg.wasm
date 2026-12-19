@@ -19,8 +19,9 @@ ENV INSTALL_DIR=/opt
 # doesn't support wasm ones, wasm exceptions for the others (JSPI can't
 # suspend through the JavaScript frames of JavaScript exceptions).
 ARG FFMPEG_EXCEPTIONS
+ARG FFMPEG_SJLJ
 ENV FFMPEG_EXCEPTIONS=$FFMPEG_EXCEPTIONS
-ENV CFLAGS="-I$INSTALL_DIR/include ${FFMPEG_MT:+-pthread} $EXTRA_CFLAGS"
+ENV CFLAGS="-I$INSTALL_DIR/include ${FFMPEG_MT:+-pthread} $FFMPEG_SJLJ $EXTRA_CFLAGS"
 ENV CXXFLAGS="$CFLAGS"
 ENV LDFLAGS="-L$INSTALL_DIR/lib $CFLAGS $FFMPEG_EXCEPTIONS $EXTRA_LDFLAGS"
 ENV EM_PKG_CONFIG_PATH=$INSTALL_DIR/lib/pkgconfig:/emsdk/upstream/emscripten/system/lib/pkgconfig

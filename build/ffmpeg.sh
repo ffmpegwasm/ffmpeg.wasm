@@ -29,5 +29,5 @@ CONF_FLAGS=(
   --extra-ldflags="-sDEFAULT_TO_CXX"   # x265, zimg and harfbuzz are C++
 )
 
-emconfigure ./configure "${CONF_FLAGS[@]}" $@
+emconfigure ./configure "${CONF_FLAGS[@]}" $@ || { tail -n 100 ffbuild/config.log; exit 1; }
 emmake make -j"$(nproc)"
