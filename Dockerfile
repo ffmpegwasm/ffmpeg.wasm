@@ -13,15 +13,16 @@ ARG FFMPEG_MT
 ENV FFMPEG_ST=$FFMPEG_ST
 ENV FFMPEG_MT=$FFMPEG_MT
 ENV INSTALL_DIR=/opt
-# zimg reports errors with C++ exceptions it catches itself, so everything is
-# built with exception support (and the matching setjmp/longjmp), chosen per
+# zimg reports errors with C++ exceptions it catches itself, so only zimg and
+# the final link enable exception support (matching setjmp/longjmp), chosen per
 # core by the Makefile: JavaScript exceptions for the Asyncify core, which
 # doesn't support wasm ones, wasm exceptions for the others (JSPI can't
 # suspend through the JavaScript frames of JavaScript exceptions).
 ARG FFMPEG_EXCEPTIONS
-ENV CFLAGS="-I$INSTALL_DIR/include ${FFMPEG_MT:+-pthread} $FFMPEG_EXCEPTIONS $EXTRA_CFLAGS"
+ENV FFMPEG_EXCEPTIONS=$FFMPEG_EXCEPTIONS
+ENV CFLAGS="-I$INSTALL_DIR/include ${FFMPEG_MT:+-pthread} $EXTRA_CFLAGS"
 ENV CXXFLAGS="$CFLAGS"
-ENV LDFLAGS="-L$INSTALL_DIR/lib $CFLAGS $EXTRA_LDFLAGS"
+ENV LDFLAGS="-L$INSTALL_DIR/lib $CFLAGS $FFMPEG_EXCEPTIONS $EXTRA_LDFLAGS"
 ENV EM_PKG_CONFIG_PATH=$INSTALL_DIR/lib/pkgconfig:/emsdk/upstream/emscripten/system/lib/pkgconfig
 ENV EM_TOOLCHAIN_FILE=$EMSDK/upstream/emscripten/cmake/Modules/Platform/Emscripten.cmake
 ENV PKG_CONFIG_PATH=$EM_PKG_CONFIG_PATH
@@ -137,12 +138,12 @@ ADD https://github.com/libass/libass.git#4a05d8127f525943ebf45fdc6497c9e665947f0
 COPY build/libass.sh /src/build.sh
 RUN bash -x /src/build.sh
 
-# Build zimg
+# Build zimg (only library that catches C++ exceptions internally)
 FROM emsdk-base AS zimg-builder
 # release-3.0.6
 ADD https://github.com/sekrit-twc/zimg.git#f819b14e8f39d1282400b0d9543e8ef73c1b2bbd /src
 COPY build/zimg.sh /src/build.sh
-RUN bash -x /src/build.sh
+RUN CFLAGS="$CFLAGS $FFMPEG_EXCEPTIONS" CXXFLAGS="$CXXFLAGS $FFMPEG_EXCEPTIONS" bash -x /src/build.sh
 
 # Build dav1d (AV1 decoder)
 FROM emsdk-base AS dav1d-builder
