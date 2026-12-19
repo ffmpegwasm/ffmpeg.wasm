@@ -27,7 +27,6 @@ ENV EM_TOOLCHAIN_FILE=$EMSDK/upstream/emscripten/cmake/Modules/Platform/Emscript
 ENV PKG_CONFIG_PATH=$EM_PKG_CONFIG_PATH
 RUN apt-get update && \
       apt-get install -y pkg-config autoconf automake libtool ragel meson ninja-build
-COPY build/meson-cross.ini /meson-cross.ini
 
 # Build x264
 FROM emsdk-base AS x264-builder
@@ -113,6 +112,7 @@ RUN bash -x /src/build.sh
 
 # Build fribidi
 FROM emsdk-base AS fribidi-builder
+COPY build/meson-cross.ini /meson-cross.ini
 # v1.0.17
 ADD https://github.com/fribidi/fribidi.git#b93119f5fdc7ea47672cc304c1455ffa6dfe7536 /src
 COPY build/fribidi.sh /src/build.sh
@@ -120,6 +120,7 @@ RUN bash -x /src/build.sh
 
 # Build harfbuzz (with FreeType, for FFmpeg's drawtext)
 FROM emsdk-base AS harfbuzz-builder
+COPY build/meson-cross.ini /meson-cross.ini
 COPY --from=freetype2-builder $INSTALL_DIR $INSTALL_DIR
 # 14.5.0
 ADD https://github.com/harfbuzz/harfbuzz.git#863d3f7787c6df18d20e4535c5906bf3eb803bd5 /src
@@ -145,6 +146,7 @@ RUN bash -x /src/build.sh
 
 # Build dav1d (AV1 decoder)
 FROM emsdk-base AS dav1d-builder
+COPY build/meson-cross.ini /meson-cross.ini
 # 1.5.4
 ADD https://code.videolan.org/videolan/dav1d.git#54706fc6bc0cdecab7e9593974a4039cc038fca7 /src
 COPY build/dav1d.sh /src/build.sh
