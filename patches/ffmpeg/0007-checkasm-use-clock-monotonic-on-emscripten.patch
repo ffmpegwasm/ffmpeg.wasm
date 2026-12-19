@@ -1,0 +1,29 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Lucas Gelfond <lucasgelfond@gmail.com>
+Date: Sat, 19 Dec 2026 15:22:00 -0800
+Subject: [PATCH] checkasm: use CLOCK_MONOTONIC on Emscripten
+
+Emscripten defines CLOCK_MONOTONIC_RAW (4), but clock_gettime returns -1
+(errno 28 / EINVAL) at runtime under Node.js. Fall back to CLOCK_MONOTONIC
+so `checkasm --bench` runs on WebAssembly.
+
+Drop this patch once merged upstream in videolan/checkasm.
+---
+ tests/checkasm/ext/src/utils.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/tests/checkasm/ext/src/utils.c b/tests/checkasm/ext/src/utils.c
+index 768d302..acec060 100644
+--- a/tests/checkasm/ext/src/utils.c
++++ b/tests/checkasm/ext/src/utils.c
+@@ -88,7 +88,7 @@ static ALWAYS_INLINE uint64_t gettime_nsec(int is_seed)
+     struct timespec ts;
+     clockid_t id;
+     if (!is_seed) {
+-  #ifdef CLOCK_MONOTONIC_RAW
++  #if defined(CLOCK_MONOTONIC_RAW) && !defined(__EMSCRIPTEN__)
+       id = CLOCK_MONOTONIC_RAW;
+   #else
+       id = CLOCK_MONOTONIC;
+-- 
+2.45.0
