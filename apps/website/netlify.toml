@@ -1,3 +1,10 @@
+[build]
+  command = "corepack enable && pnpm install --frozen-lockfile && pnpm --filter website build"
+  publish = "build"
+
+[build.environment]
+  NODE_VERSION = "22"
+
 [[headers]]
   for = "/*"
   [headers.values]
