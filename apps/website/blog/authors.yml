@@ -1,5 +1,17 @@
 jeromewu:
   name: Jerome Wu
-  title: Maintainer of ffmpeg.wasm
+  title: Creator of ffmpeg.wasm
   url: https://github.com/jeromewu
   image_url: /img/jeromewu.png
+
+lucasgelfond:
+  name: Lucas Gelfond
+  title: Maintainer of ffmpeg.wasm
+  url: https://github.com/lucasgelfond
+  image_url: /img/lucasgelfond.jpg
+
+rinarjn:
+  name: Rina
+  title: Maintainer of ffmpeg.wasm
+  url: https://github.com/rinarjn
+  image_url: /img/rinarjn.jpg

@@ -83,7 +83,12 @@ const config = {
             position: "left",
             label: "Docs",
           },
-          { to: "/playground", label: "Playground", position: "left" },
+          {
+            href: "https://ffmpegwasm.lucasgelfond.online/",
+            label: "Demo",
+            position: "left",
+          },
+          { to: "/playground", label: "Command Playground", position: "left" },
           { to: "/blog", label: "Blog", position: "left" },
           {
             href: "https://github.com/ffmpegwasm/ffmpeg.wasm",

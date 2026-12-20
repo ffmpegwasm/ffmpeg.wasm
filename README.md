@@ -23,6 +23,12 @@ Join us on Discord!
 
 [![Discord](https://dcbadge.vercel.app/api/server/NjGMaqqfm5)](https://discord.gg/NjGMaqqfm5)
 
+## Demo
+
+Try the [in-browser converter demo](https://ffmpegwasm.lucasgelfond.online/) powered by `ffmpeg.wasm`:
+
+[![ffmpeg.wasm demo](https://ffmpegwasm.lucasgelfond.online/og-preview.gif)](https://ffmpegwasm.lucasgelfond.online/)
+
 ## Documentation
 
 - [Introduction](https://ffmpegwasm.netlify.app/docs/overview)
