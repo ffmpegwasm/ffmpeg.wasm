@@ -41,16 +41,49 @@ static gthread *timed[256];
 static int n_timed, next_id = 1;
 
 #ifdef GREEN_JSPI
+// Records the main thread pointer and its stack limits so a crash in any
+// other green thread can restore main's stack limits and reject the command
+// instead of hanging forever.
+EM_JS(void, green_set_main, (void *main_t), {
+  Module.greenMain = main_t;
+  Module.greenMainStack = {
+    base: _emscripten_stack_get_base(),
+    end: _emscripten_stack_get_end(),
+  };
+});
+
 // Runs `next` once the current wasm stack has suspended or returned: a new
 // thread starts on its own C stack, a suspended one resumes.
 EM_JS(void, green_run, (void *next, int start, void *top, void *limit), {
-  queueMicrotask(() => {
+  queueMicrotask(async () => {
+    if (Module.greenAborted) return;
     if (start) {
       _emscripten_stack_set_limits(top, limit);
       stackRestore(top);
-      _green_entry(next);
+      try {
+        await _green_entry(next);
+      } catch (e) {
+        Module.greenAborted = true;
+        const main = Module.greenResume?.get(Module.greenMain);
+        Module.greenResume?.clear();
+        try {
+          if (Module.greenMainStack) {
+            _emscripten_stack_set_limits(Module.greenMainStack.base, Module.greenMainStack.end);
+          }
+        } catch {}
+        // Any uncaught exception in a green thread leaves the cooperative
+        // scheduler wedged, so always report it as a RuntimeError to trigger
+        // crash teardown in callers (#563).
+        const err = e instanceof WebAssembly.RuntimeError
+          ? e
+          : new WebAssembly.RuntimeError(e instanceof Error ? e.message : String(e));
+        if (Module.onGreenError) Module.onGreenError(err);
+        else if (main) main.reject(err);
+        else console.error("green thread failed:", err);
+      }
     } else {
-      Module.greenResume.get(next)();
+      const entry = Module.greenResume?.get(next);
+      if (entry) entry.resolve();
     }
   });
 });
@@ -58,20 +91,25 @@ EM_JS(void, green_run, (void *next, int start, void *top, void *limit), {
 // Suspends the current thread until green_run() resumes it, then puts its
 // stack pointer back.
 EM_ASYNC_JS(void, green_switch, (void *prev, void *next, int start, void *top, void *limit), {
+  if (Module.greenAborted) throw new WebAssembly.RuntimeError("green thread aborted");
   const sp = stackSave(), base = _emscripten_stack_get_base(), end = _emscripten_stack_get_end();
-  Module.greenResume ??= new Map();
-  const resumed = new Promise((resolve) => Module.greenResume.set(prev, resolve));
+  if (!Module.greenResume) Module.greenResume = new Map();
+  const resumed = new Promise((resolve, reject) => Module.greenResume.set(prev, { resolve, reject }));
   green_run(next, start, top, limit);
-  await resumed;
-  Module.greenResume.delete(prev);
-  _emscripten_stack_set_limits(base, end);
-  stackRestore(sp);
+  try {
+    await resumed;
+  } finally {
+    Module.greenResume.delete(prev);
+    _emscripten_stack_set_limits(base, end);
+    stackRestore(sp);
+  }
 });
 
 static void init(void) {
   if (current) return;
   main_thread.started = 1;
   current = &main_thread;
+  green_set_main(&main_thread);
 }
 
 static void run(gthread *prev, gthread *next) {

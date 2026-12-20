@@ -41,10 +41,10 @@ test("the next job runs normally after a timeout and reset()", async ({ core }) 
   expect(result.ret).to.equal(0);
 });
 
-test("stops a long ffprobe job and returns 1", ({ core }) => {
+test("stops a long ffprobe job and returns 1", async ({ core }) => {
   core.setTimeout(50);
   const start = performance.now();
-  const ret = core.ffprobe("-f", "lavfi", "-count_frames", "-i", "testsrc=d=600:s=320x240");
+  const ret = await core.ffprobe("-f", "lavfi", "-count_frames", "-i", "testsrc=d=600:s=320x240");
   const elapsed = performance.now() - start;
   core.reset();
   expect(ret).to.equal(1);

@@ -43,28 +43,20 @@ interface ImportedFFmpegCoreModuleFactory {
 
 let ffmpeg: FFmpegCoreModule;
 
-// Without a coreURL, the fastest core that works here: @ffmpeg/core-mt on a
-// cross-origin isolated page, else @ffmpeg/core's JSPI build where
-// WebAssembly.Suspending exists, else @ffmpeg/core.
-const defaultCoreURL = (): string => {
-  if (self.crossOriginIsolated) return CORE_MT_URL;
-  if (typeof (WebAssembly as { Suspending?: unknown }).Suspending === "function") return CORE_JSPI_URL;
-  return CORE_URL;
-};
-
 const load = async ({
   coreURL: _coreURL,
   wasmURL: _wasmURL,
 }: FFMessageLoadConfig): Promise<IsFirst> => {
   const first = !ffmpeg;
 
-  const defaultCore = !_coreURL;
-  _coreURL = _coreURL ?? defaultCoreURL();
+  const isBuiltinCore =
+    !_coreURL || _coreURL === CORE_URL || _coreURL === CORE_JSPI_URL || _coreURL === CORE_MT_URL;
+  _coreURL = _coreURL ?? CORE_URL;
   try {
     // when web worker type is `classic`.
     importScripts(_coreURL);
   } catch {
-    if (defaultCore) _coreURL = _coreURL.replace('/umd/', '/esm/');
+    if (isBuiltinCore) _coreURL = _coreURL.replace('/umd/', '/esm/');
     // when web worker type is `module`.
     (self as WorkerGlobalScope).createFFmpegCore = (
       (await import(
