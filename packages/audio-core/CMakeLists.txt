@@ -12,7 +12,21 @@ endif()
 set(CMAKE_C_STANDARD 17)
 set(THREADS_PREFER_PTHREAD_FLAG ON)
 
-add_library(core STATIC src/core.c src/features.c src/layout.c)
+add_library(core STATIC
+  src/core/analyser.c
+  src/core/context.c
+  src/core/encoder.c
+  src/core/extractor.c
+  src/core/graph.c
+  src/core/input.c
+  src/core/open.c
+  src/core/output.c
+  src/core/queue.c
+  src/core/reader.c
+  src/core/segment.c
+  src/core/writer.c
+  src/features.c
+  src/layout.c)
 target_include_directories(core PUBLIC ${FFMPEG_BUILD} ${FFMPEG_SOURCE} ${FDK_AAC}/include)
 target_compile_options(core PRIVATE -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare)
 target_link_libraries(core PUBLIC

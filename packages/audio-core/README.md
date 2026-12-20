@@ -80,8 +80,8 @@ worker event loop (never blocks)
 
 One AAC encoder cannot use several threads, so several encode different parts of
 the audio. Each starts 1.5 s early and throws that away, which makes the joins
-as good as the rest: `test/joins.py` measures that. [src/core.c](src/core.c)
-has the details.
+as good as the rest: `test/joins.py` measures that. [src/core/context.h](src/core/context.h)
+has the details, and each thread has a file of its own next to it.
 
 AAC has two decoders: FFmpeg's own, and fdk-aac's for what that one lacks, which
 is all xHE-AAC and some rare kinds such as ELD with SBR. The level and dynamics
