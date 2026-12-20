@@ -10,9 +10,11 @@ static void request_input(ACContext *c, InputSlot *slot, int64_t pos)
 
     if (c->input_size >= 0)
         size = FFMIN(size, c->input_size - pos);
+
     slot->state = SLOT_PENDING;
     slot->pos   = pos;
     slot->size  = 0;
+
     pthread_mutex_unlock(&c->lock);
     c->host.read(c->host.opaque, slot - c->slots, pos, slot->data, size);
     pthread_mutex_lock(&c->lock);

@@ -61,6 +61,7 @@ int segment_block(ACContext *c, AVFrame *block)
         s->seq   = c->next_segment++;
         s->start = block->pts;
         c->segment = s;
+
         for (int i = 0; i < LEAD_IN_BLOCKS; i++)
             if (c->lead_in[i] && (ret = add_to_segment(s, c->lead_in[i])) < 0)
                 return ret;
@@ -69,7 +70,9 @@ int segment_block(ACContext *c, AVFrame *block)
     av_frame_free(&c->lead_in[0]);
     memmove(&c->lead_in[0], &c->lead_in[1], (LEAD_IN_BLOCKS - 1) * sizeof(c->lead_in[0]));
     c->lead_in[LEAD_IN_BLOCKS - 1] = av_frame_clone(block);
+
     if (!c->lead_in[LEAD_IN_BLOCKS - 1])
         return AVERROR(ENOMEM);
+
     return add_to_segment(c->segment, block);
 }

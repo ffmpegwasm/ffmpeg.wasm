@@ -42,9 +42,11 @@ static int append(Buffer *b, const uint8_t *data, int size)
 
     if (!grown)
         return AVERROR(ENOMEM);
+
     b->data = grown;
     memcpy(b->data + b->size, data, size);
     b->size += size;
+
     return 0;
 }
 
@@ -80,32 +82,41 @@ static int write_held(Layout *l, int padding)
     const uint8_t *in = l->held.data;
     const int size = l->held.size, added = FRAGMENT_GAP + padding;
     int traf, traf_end, trun, ret;
+
     uint8_t *out;
 
     if (!size)
         return 0;
+
     if ((traf = find_box(in, BOX_HEADER, AV_RB32(in), MKBETAG('t','r','a','f'))) < 0)
         return AVERROR_INVALIDDATA;
+
     traf_end = traf + AV_RB32(in + traf);
     trun = find_box(in, traf + BOX_HEADER, traf_end, MKBETAG('t','r','u','n'));
+
     /* Its flags have to say that it gives the offset of the samples. */
     if (trun < 0 || AV_RB32(in + trun) < 20 || !(in[trun + 11] & 1))
         return AVERROR_INVALIDDATA;
 
     if (!(out = av_mallocz(size + added)))
         return AVERROR(ENOMEM);
+
     memcpy(out, in, traf_end);
     memcpy(out + traf_end + added, in + traf_end, size - traf_end);
     put_free(out + traf_end, FRAGMENT_GAP);
+
     if (padding)
         put_free(out + traf_end + FRAGMENT_GAP, padding);
+
     grow(out, added);
     grow(out + traf, added);
     grow(out + trun + 16, added);
 
     ret = l->write(l->opaque, out, size + added);
+
     av_free(out);
     l->held.size = 0;
+
     return ret;
 }
 
@@ -123,13 +134,17 @@ static int take_fragment(Layout *l)
     if (!fits(size, l->room)) {
         if (!l->held.size || !fits(size, l->part_size))
             return AVERROR(ERANGE);
+
         padding = l->room;
         l->room = l->part_size;
     }
+
     if ((ret = write_held(l, padding)) < 0)
         return ret;
+
     l->room -= size;
     FFSWAP(Buffer, l->held, l->next);
+
     return 0;
 }
 
@@ -139,9 +154,12 @@ static int take_head(Layout *l, uint32_t type)
     int ret;
 
     put_free(gap, HEAD_GAP);
+
     if (type == MKBETAG('m','o','o','v') && (ret = append(&l->next, gap, HEAD_GAP)) < 0)
         return ret;
+
     l->room -= l->next.size;
+
     return l->write(l->opaque, l->next.data, l->next.size);
 }
 
@@ -156,22 +174,28 @@ static int take_box(Layout *l)
         return AVERROR_INVALIDDATA;
 
     switch (type) {
-    case MKBETAG('f','t','y','p'):
-    case MKBETAG('m','o','o','v'):
-        ret = take_head(l, type);
-        break;
-    case MKBETAG('m','o','o','f'):
-        l->box = l->next.size;
-        return 0;
-    case MKBETAG('m','d','a','t'):
-        ret = take_fragment(l);
-        break;
-    case MKBETAG('m','f','r','a'):
-        break;          /* its offsets are no longer true, and nobody reads it */
-    default:
-        return AVERROR_INVALIDDATA;
+        case MKBETAG('f','t','y','p'):
+        case MKBETAG('m','o','o','v'):
+            ret = take_head(l, type);
+            break;
+
+        case MKBETAG('m','o','o','f'):
+            l->box = l->next.size;
+            return 0;
+
+        case MKBETAG('m','d','a','t'):
+            ret = take_fragment(l);
+            break;
+
+        case MKBETAG('m','f','r','a'):
+            break;          /* its offsets are no longer true, and nobody reads it */
+
+        default:
+            return AVERROR_INVALIDDATA;
     }
+
     l->next.size = l->box = 0;
+
     return ret;
 }
 
@@ -181,9 +205,11 @@ Layout *layout_open(int part_size, LayoutWrite write, void *opaque)
 
     if (!l)
         return NULL;
+
     l->write     = write;
     l->opaque    = opaque;
     l->part_size = l->room = part_size;
+
     return l;
 }
 
@@ -197,6 +223,7 @@ int layout_write(Layout *l, const uint8_t *data, int size)
 
         if ((ret = append(&l->next, data, part)) < 0)
             return ret;
+
         data += part;
         size -= part;
         have += part;
@@ -206,6 +233,7 @@ int layout_write(Layout *l, const uint8_t *data, int size)
 
             if (box_size < BOX_HEADER || box_size > MAX_BOX)
                 return AVERROR_INVALIDDATA;
+
             if (have == box_size && (ret = take_box(l)) < 0)
                 return ret;
         }
@@ -222,6 +250,7 @@ void layout_free(Layout **l)
 {
     if (!*l)
         return;
+
     av_free((*l)->held.data);
     av_free((*l)->next.data);
     av_freep(l);

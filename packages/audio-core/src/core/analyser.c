@@ -40,7 +40,7 @@ static int read_results(ACContext *c, AVFilterGraph *graph)
     return 0;
 }
 
-static int analyse(ACContext *c)
+static int analyze(ACContext *c)
 {
     AVFilterGraph *graph = NULL;
     AVFilterContext *src, *sink;
@@ -53,6 +53,7 @@ static int analyse(ACContext *c)
 
     if (c->opt.points)
         av_strlcatf(filters, sizeof(filters), "adumpwave=w=%d", c->opt.points);
+
     if (c->opt.measure)
         av_strlcatf(filters, sizeof(filters), "%sebur128=peak=true:framelog=quiet", *filters ? "," : "");
 
@@ -64,10 +65,13 @@ static int analyse(ACContext *c)
 
         ret = c->stop ? AVERROR_EXIT : av_buffersrc_add_frame(src, block);
         av_frame_free(&block);
+
         while (ret >= 0 && (ret = av_buffersink_get_frame(sink, frame)) >= 0)
             av_frame_unref(frame);
+
         c->analysed += nb_samples;
     } while (ret == AVERROR(EAGAIN));
+
     if (ret == AVERROR_EOF)
         ret = read_results(c, graph);
 
@@ -79,7 +83,7 @@ end:
 
 void run_analyser(ACContext *c)
 {
-    int ret = analyse(c);
+    int ret = analyze(c);
 
     if (ret < 0)
         fail(c, AC_FAILED, ret);

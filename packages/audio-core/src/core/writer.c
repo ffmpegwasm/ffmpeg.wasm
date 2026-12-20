@@ -33,10 +33,12 @@ static int open_muxer(ACContext *c, Layout *layout, AVFormatContext **out, const
 
     if ((ret = avformat_alloc_output_context2(&mux, NULL, "mp4", NULL)) < 0)
         return ret;
+
     *out = mux;
 
     if (!(buffer = av_malloc(IO_BUFFER)))
         return AVERROR(ENOMEM);
+
     /* Without a seek function the muxer knows it can only go forward. */
     mux->pb = layout ? avio_alloc_context(buffer, IO_BUFFER, 1, layout, NULL, write_to_layout, NULL)
                      : avio_alloc_context(buffer, IO_BUFFER, 1, c, NULL, write_audio, NULL);
@@ -44,17 +46,25 @@ static int open_muxer(ACContext *c, Layout *layout, AVFormatContext **out, const
         av_free(buffer);
         return AVERROR(ENOMEM);
     }
+
     if (!(st = avformat_new_stream(mux, NULL)))
         return AVERROR(ENOMEM);
+
     st->time_base = (AVRational){ 1, c->rate };
+
     if ((ret = avcodec_parameters_copy(st->codecpar, par)) < 0)
         return ret;
+
     st->codecpar->codec_tag = 0;
 
-    if ((ret = av_dict_set(&opts, "movflags", "cmaf", 0)) >= 0 &&
-        (ret = av_dict_set_int(&opts, "frag_duration", FRAGMENT_US, 0)) >= 0)
+    if (
+        (ret = av_dict_set(&opts, "movflags", "cmaf", 0)) >= 0 &&
+        (ret = av_dict_set_int(&opts, "frag_duration", FRAGMENT_US, 0)) >= 0
+    )
         ret = avformat_write_header(mux, &opts);
+
     av_dict_free(&opts);
+
     return ret;
 }
 
