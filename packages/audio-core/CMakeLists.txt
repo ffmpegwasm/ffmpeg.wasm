@@ -13,7 +13,7 @@ set(CMAKE_C_STANDARD 17)
 set(THREADS_PREFER_PTHREAD_FLAG ON)
 
 add_library(core STATIC
-  src/core/analyser.c
+  src/core/analyzer.c
   src/core/context.c
   src/core/encoder.c
   src/core/extractor.c
@@ -51,7 +51,7 @@ if(EMSCRIPTEN)
     # Memory grows as needed. Browsers may reserve the maximum at once.
     -sINITIAL_MEMORY=64MB -sALLOW_MEMORY_GROWTH -sMAXIMUM_MEMORY=512MB
     -sSTACK_SIZE=1MB
-    # The threads of one job: the encoders, reader, writer, analyser, extractor.
+    # The threads of one job: the encoders, reader, writer, analyzer, extractor.
     "-sPTHREAD_POOL_SIZE=Module['encoders']+4" -sPTHREAD_POOL_SIZE_STRICT=0
     # noExitRuntime is not used, but unless it is listed the runtime exits after
     # the first call from a thread.

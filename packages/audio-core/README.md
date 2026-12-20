@@ -74,7 +74,7 @@ definitions do. Do not mix versions in one training set.
 worker event loop (never blocks)
    | chunks in                                          ^ chunks out
  reader: demux, decode, resample -+-> encoders, 10 s each -> writer: MP4, its layout
-                                  +-> analyser: waveform, loudness
+                                  +-> analyzer: waveform, loudness
                                   `-> extractor: features
 ```
 

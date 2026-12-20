@@ -231,7 +231,7 @@ int ac_start(ACContext *c, const ACOptions *options)
         ret = start_thread(c, writer_thread);
 
     if ((c->opt.points || c->opt.measure) && ret >= 0)
-        ret = start_thread(c, analyser_thread);
+        ret = start_thread(c, analyzer_thread);
 
     if (c->opt.features && ret >= 0)
         ret = start_thread(c, extractor_thread);
@@ -309,7 +309,7 @@ int ac_progress(ACContext *c)
         done = FFMIN(done, c->encoded);
 
     if (c->opt.points || c->opt.measure)
-        done = FFMIN(done, c->analysed);
+        done = FFMIN(done, c->analyzed);
 
     if (c->opt.features)
         done = FFMIN(done, c->extracted);

@@ -1,4 +1,4 @@
-/* Analyser: waveform, loudness */
+/* Analyzer: waveform, loudness */
 #include <string.h>
 
 #include <libavfilter/buffersink.h>
@@ -69,7 +69,7 @@ static int analyze(ACContext *c)
         while (ret >= 0 && (ret = av_buffersink_get_frame(sink, frame)) >= 0)
             av_frame_unref(frame);
 
-        c->analysed += nb_samples;
+        c->analyzed += nb_samples;
     } while (ret == AVERROR(EAGAIN));
 
     if (ret == AVERROR_EOF)
@@ -81,7 +81,7 @@ end:
     return ret;
 }
 
-void run_analyser(ACContext *c)
+void run_analyzer(ACContext *c)
 {
     int ret = analyze(c);
 

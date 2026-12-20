@@ -4,7 +4,7 @@
  *   reader    demuxes, decodes and resamples the input into blocks
  *     |- segments -> encoders -> writer     AAC, in fragmented MP4, laid out
  *     |- blocks   -> writer                 PCM
- *     |- blocks   -> analyser               waveform, loudness
+ *     |- blocks   -> analyzer               waveform, loudness
  *     `- blocks   -> extractor              features
  *
  * A block is a refcounted AVFrame of BLOCK_SAMPLES planar floats, so every
@@ -132,7 +132,7 @@ struct ACContext {
 
     /* Progress, read without the lock */
     atomic_int read_ppm;        /* share of the input read, -1 when unknown */
-    atomic_llong decoded, encoded, analysed, extracted;
+    atomic_llong decoded, encoded, analyzed, extracted;
     atomic_int percent;
 
     float *points;
@@ -186,7 +186,7 @@ int open_graph(ACContext *c, const char *filters, AVFilterGraph **out,
 void run_reader(ACContext *c);
 void run_encoder(ACContext *c);
 void run_writer(ACContext *c);
-void run_analyser(ACContext *c);
+void run_analyzer(ACContext *c);
 void run_extractor(ACContext *c);
 
 #endif

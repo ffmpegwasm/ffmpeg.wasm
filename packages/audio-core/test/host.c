@@ -4,7 +4,7 @@
  *   host [options] <input> [<output>]
  *
  *   --pcm s16|f32        write PCM instead of MP4
- *   --none               only analyse
+ *   --none               only analyze
  *   --rate N             output sample rate (44100)
  *   --encoders N         AAC encoder threads (4)
  *   --part-size N        lay the MP4 out for encryption in such parts
