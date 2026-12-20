@@ -1,4 +1,5 @@
 /* Input: chunks asked of the host, and read by the demuxer */
+#include <stdio.h>
 #include <string.h>
 
 #include "context.h"
@@ -99,8 +100,29 @@ int64_t seek_input(void *opaque, int64_t offset, int whence)
     if (whence == AVSEEK_SIZE)
         return c->input_size >= 0 ? c->input_size : AVERROR(ENOSYS);
 
-    if (!c->input_seekable)
-        return AVERROR(EPIPE);
+    /* avio_size() tries SEEK_END when the size is unknown. */
+    if (whence != SEEK_SET)
+        return AVERROR(EINVAL);
+
+    /*
+     * A stream can still go back to what it holds: APE's demuxer steps back a
+     * few bytes before most frames, which is a seek whenever that crosses the
+     * edge of the AVIOContext's buffer. The host is still asked for positions
+     * in order only.
+     */
+    if (!c->input_seekable) {
+        int held = 0;
+
+        pthread_mutex_lock(&c->lock);
+        for (int i = 0; i < 2; i++)
+            if (c->slots[i].state == SLOT_READY &&
+                offset >= c->slots[i].pos && offset < c->slots[i].pos + c->slots[i].size)
+                held = 1;
+        pthread_mutex_unlock(&c->lock);
+
+        if (!held)
+            return AVERROR(EPIPE);
+    }
 
     return c->input_pos = offset;
 }
