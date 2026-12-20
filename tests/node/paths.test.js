@@ -18,13 +18,11 @@ test("load() accepts a filesystem path as coreURL", async () => {
   expect(ret).toBe(0);
 });
 
-test("fetchFile() reads a path, a file: URL string and a URL object", async () => {
+test("fetchFile() reads a file: URL object, not arbitrary path or file: strings", async () => {
   const fromURL = await fetchFile(wav);
-  const fromPath = await fetchFile(wav.pathname);
-  const fromString = await fetchFile(wav.href);
   expect(fromURL.length).toBeGreaterThan(44);
-  expect(fromPath).toEqual(fromURL);
-  expect(fromString).toEqual(fromURL);
+  await expect(fetchFile(wav.pathname)).rejects.toThrow();
+  await expect(fetchFile(wav.href)).rejects.toThrow();
 });
 
 test("fetchFile() reads a Blob without FileReader", async () => {
