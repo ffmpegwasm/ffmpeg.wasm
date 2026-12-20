@@ -13,7 +13,7 @@ Hi all! This is a big release, probably the largest yet. We have:
 
 - Upgraded from FFmpeg 5 → FFmpeg 9, adding ~120 codecs, formats, and filters
 - Fixed 90 GitHub issues-worth of correctness bugs — reproduced and added tests (with many fixed by the new architecture)
-- Added a WebAssembly JSPI single-threaded build, 14% smaller raw and 9.5% faster (by wall time) than the previous single-threaded release
+- Added an opt-in WebAssembly JSPI single-threaded build (`@ffmpeg/core/jspi`) that avoids Asyncify instrumentation (~14% smaller raw)
 - Raised the max WASM memory ceiling from 2 GB → 4 GB for handling larger files
 - Modernized the package: upgraded from Emscripten 3 → Emscripten 6 (giving us usable Apple Silicon builds), Mocha → Vitest and Playwright, and pnpm throughout
 - Swapped to 7 patches on a pinned FFmpeg commit instead of vendoring, letting us delete ~30k LOC of vendored upstream code

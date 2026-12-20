@@ -68,7 +68,14 @@ function() {
 
 :::caution
 As SharedArrayBuffer is required for multithread version, make sure
-you have have fulfilled [Security Requirements](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer#security_requirements).
+you have fulfilled [Security Requirements](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer#security_requirements).
+
+`@ffmpeg/core-mt` starts a fixed pool of 64 threads and fails commands that
+need more. Because FFmpeg 9 allocates threads per demuxer, decoder, filter,
+encoder, and muxer, commands with many inputs can hit the limit. Pass
+`load({ ..., threads: 1 })` (default `Math.min(navigator.hardwareConcurrency, 4)`)
+or `-threads 1` in FFmpeg arguments to reduce thread usage, or increase
+`threads` on machines with many cores for simpler pipelines.
 :::
 
 ```jsx live
