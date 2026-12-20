@@ -1,11 +1,12 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: "ffmpeg.wasm" <ffmpeg.wasm@users.noreply.github.com>
-Date: Mon, 28 Sep 2026 22:13:50 -0400
-Subject: [PATCH 3/5] fftools: stop ffmpeg after Module.timeout
+Date: Sun, 20 Dec 2026 13:37:42 -0800
+Subject: [PATCH] fftools: stop ffmpeg and ffprobe after Module.timeout
 
 ---
- fftools/ffmpeg.c | 15 ++++++++++++++-
- 1 file changed, 14 insertions(+), 1 deletion(-)
+ fftools/ffmpeg.c  | 15 ++++++++++++++-
+ fftools/ffprobe.c | 35 ++++++++++++++++++++++++++++++++++-
+ 2 files changed, 48 insertions(+), 2 deletions(-)
 
 diff --git a/fftools/ffmpeg.c b/fftools/ffmpeg.c
 index 7cab05f..d053c5d 100644
@@ -47,3 +48,89 @@ index 7cab05f..d053c5d 100644
  
  finish:
      if (ret == AVERROR_EXIT)
+diff --git a/fftools/ffprobe.c b/fftools/ffprobe.c
+index f7473f9..6d77e39 100644
+--- a/fftools/ffprobe.c
++++ b/fftools/ffprobe.c
+@@ -56,6 +56,7 @@
+ #include "libavutil/intreadwrite.h"
+ #include "libavutil/libm.h"
+ #include "libavutil/parseutils.h"
++#include "libavutil/time.h"
+ #include "libavutil/timecode.h"
+ #include "libavutil/timestamp.h"
+ #include "libavdevice/avdevice.h"
+@@ -1688,6 +1689,22 @@ static void log_read_interval(const ReadInterval *interval, void *log_ctx, int l
+     av_log(log_ctx, log_level, "\n");
+ }
+ 
++int is_timeout(double elapsed_ms);
++static int64_t probe_timer_start;
++static int probe_timed_out;
++
++static int check_probe_timeout(void)
++{
++    if (!probe_timed_out && is_timeout((av_gettime_relative() - probe_timer_start) / 1000.0))
++        probe_timed_out = 1;
++    return probe_timed_out;
++}
++
++static int ffprobe_interrupt_cb(void *ctx)
++{
++    return check_probe_timeout();
++}
++
+ static int read_interval_packets(AVTextFormatContext *tfc, InputFile *ifile,
+                                  const ReadInterval *interval, int64_t *cur_ts)
+ {
+@@ -1736,6 +1753,10 @@ static int read_interval_packets(AVTextFormatContext *tfc, InputFile *ifile,
+         goto end;
+     }
+     while (!av_read_frame(fmt_ctx, pkt)) {
++        if (check_probe_timeout()) {
++            ret = AVERROR_EXIT;
++            break;
++        }
+         if (fmt_ctx->nb_streams > nb_streams) {
+             REALLOCZ_ARRAY_STREAM(nb_streams_frames,  nb_streams, fmt_ctx->nb_streams);
+             REALLOCZ_ARRAY_STREAM(nb_streams_packets, nb_streams, fmt_ctx->nb_streams);
+@@ -1793,6 +1814,10 @@ static int read_interval_packets(AVTextFormatContext *tfc, InputFile *ifile,
+         av_packet_unref(pkt);
+     }
+     av_packet_unref(pkt);
++    if (check_probe_timeout()) {
++        ret = AVERROR_EXIT;
++        goto end;
++    }
+     //Flush remaining frames that are cached in the decoder
+     for (int i = 0; i < ifile->nb_streams; i++) {
+         pkt->stream_index = i;
+@@ -2565,6 +2590,12 @@ static int open_input_file(InputFile *ifile, const char *filename,
+     fmt_ctx = avformat_alloc_context();
+     if (!fmt_ctx)
+         return AVERROR(ENOMEM);
++    if (check_probe_timeout()) {
++        avformat_free_context(fmt_ctx);
++        return AVERROR_EXIT;
++    }
++    fmt_ctx->interrupt_callback.callback = ffprobe_interrupt_cb;
++    fmt_ctx->interrupt_callback.opaque = NULL;
+ 
+     err = set_decoders(fmt_ctx);
+     if (err < 0)
+@@ -3380,6 +3411,8 @@ int ffprobe(int argc, char **argv)
+     av_log_set_flags(AV_LOG_SKIP_REPEATED);
+ 
+     options = real_options;
++    probe_timer_start = av_gettime_relative();
++    probe_timed_out = 0;
+     parse_loglevel(argc, argv, options);
+     avformat_network_init();
+ #if CONFIG_AVDEVICE
+@@ -3540,5 +3573,5 @@ end:
+ 
+     avformat_network_deinit();
+ 
+-    return ret < 0;
++    return probe_timed_out || ret < 0;
+ }
