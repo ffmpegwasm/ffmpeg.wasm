@@ -41,3 +41,7 @@ test("passes the URL through in events", async () => {
   const { events } = await download("/testdata/audio-1s.wav");
   expect(events[0].url).toBe("/testdata/audio-1s.wav");
 });
+
+test("rejects on HTTP error responses", async () => {
+  await expect(downloadWithProgress("/__test/status/404")).rejects.toThrow(/404/);
+});

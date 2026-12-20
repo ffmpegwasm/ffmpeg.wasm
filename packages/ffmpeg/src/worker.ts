@@ -122,8 +122,9 @@ const exec = async ({ args, timeout = -1, abortFlag }: FFMessageExecData): Promi
   }
 };
 
-const ffprobe = async ({ args, timeout = -1 }: FFMessageExecData): Promise<ExitCode> => {
+const ffprobe = async ({ args, timeout = -1, abortFlag }: FFMessageExecData): Promise<ExitCode> => {
   ffmpeg.setTimeout(timeout);
+  if (abortFlag) ffmpeg.setAbortFlag(abortFlag);
   try {
     await ffmpeg.ffprobe(...args); // a Promise with the JSPI core
     return ffmpeg.ret;
@@ -217,11 +218,16 @@ const ERRNO: Record<number, string> = {
   55: "ENOTEMPTY: directory not empty",
   63: "EPERM: operation not permitted",
 };
-const errorMessage = (e: unknown): string => {
+const toError = (e: unknown): Error => {
   const errno = (e as { errno?: number })?.errno;
-  if (errno !== undefined) return `ErrnoError: ${ERRNO[errno] ?? `errno ${errno}`}`;
-  if (e instanceof Error) return e.toString();
-  return String(e);
+  if (errno !== undefined) return new Error(`ErrnoError: ${ERRNO[errno] ?? `errno ${errno}`}`);
+  if (e instanceof Error) {
+    // Structured clone resets custom Error names like WebAssembly.RuntimeError
+    // to "Error" in browsers, so preserve the RuntimeError prefix in message.
+    if (e.name === "RuntimeError") return new Error(`RuntimeError: ${e.message}`);
+    return e;
+  }
+  return new Error(String(e));
 };
 
 const handleMessage = async ({
@@ -284,11 +290,23 @@ const handleMessage = async ({
         throw ERROR_UNKNOWN_MESSAGE_TYPE;
     }
   } catch (e) {
-    self.postMessage({
-      id,
-      type: FFMessageType.ERROR,
-      data: errorMessage(e),
-    });
+    const error = toError(e);
+    try {
+      self.postMessage({
+        id,
+        type: FFMessageType.ERROR,
+        data: error,
+      });
+    } catch {
+      // Fall back to a string if the runtime cannot structured-clone the Error
+      // (e.g. an older browser or an uncloneable error.cause); classes.ts wraps
+      // it back into an Error so the call never hangs.
+      self.postMessage({
+        id,
+        type: FFMessageType.ERROR,
+        data: error.message || error.toString(),
+      });
+    }
     return;
   }
   self.postMessage({ id, type, data }, toTransferList(data));

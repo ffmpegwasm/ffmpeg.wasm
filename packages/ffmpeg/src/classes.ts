@@ -93,12 +93,19 @@ export class FFmpeg {
               f(data as ProgressEvent)
             );
             break;
-          case FFMessageType.ERROR:
-            this.#rejects[id](data);
+          case FFMessageType.ERROR: {
+            const error =
+              data instanceof Error
+                ? data
+                : new Error(typeof data === "string" ? data : JSON.stringify(data));
+            this.#rejects[id](error);
             // A trap (e.g. "memory access out of bounds") can leave the core's
             // memory corrupt, so don't run anything else on it (#563).
-            if (typeof data === "string" && data.startsWith("RuntimeError")) this.#terminate(ERROR_CRASHED);
+            if (error.name === "RuntimeError" || error.message.startsWith("RuntimeError")) {
+              this.#terminate(ERROR_CRASHED);
+            }
             break;
+          }
         }
         delete this.#resolves[id];
         delete this.#rejects[id];
@@ -309,15 +316,19 @@ export class FFmpeg {
      */
     timeout = -1,
     { signal }: FFMessageOptions = {}
-  ): Promise<number> =>
-    this.#send(
+  ): Promise<number> => {
+    const abortFlag =
+      signal && canShareMemory() ? new Int32Array(new SharedArrayBuffer(4)) : undefined;
+    return this.#send(
       {
         type: FFMessageType.FFPROBE,
-        data: { args, timeout },
+        data: { args, timeout, abortFlag },
       },
       undefined,
-      signal
+      signal,
+      abortFlag ? () => Atomics.store(abortFlag, 0, 1) : undefined
     ) as Promise<number>;
+  };
 
   /**
    * Terminate all ongoing API calls and terminate web worker.

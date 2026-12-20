@@ -5,17 +5,28 @@
 import { expect } from "vitest";
 import { test } from "../../helpers/ffmpeg.js";
 
-const trappingWorker = URL.createObjectURL(new Blob([`
+const trappingWorker = (payload) => URL.createObjectURL(new Blob([`
   self.onmessage = ({ data: { id, type } }) =>
     postMessage(type === "LOAD"
       ? { id, type, data: true }
-      : { id, type: "ERROR", data: "RuntimeError: memory access out of bounds" });
+      : { id, type: "ERROR", data: ${payload} });
 `], { type: "text/javascript" }));
 
-test("a trap unloads the instance", async ({ unloaded }) => {
-  await unloaded.load({ classWorkerURL: trappingWorker });
+test("a trap unloads the instance (Error object)", async ({ unloaded }) => {
+  await unloaded.load({ classWorkerURL: trappingWorker('new Error("RuntimeError: memory access out of bounds")') });
   const running = unloaded.exec(["-version"]);
-  await expect(running).rejects.toMatch(/RuntimeError/);
+  await expect(running).rejects.toBeInstanceOf(Error);
+  await expect(running).rejects.toThrow(/RuntimeError/);
+  expect(unloaded.loaded).toBe(false);
+  const listing = unloaded.listDir("/");
+  await expect(listing).rejects.toThrow(/not loaded/);
+});
+
+test("a trap unloads the instance (string error)", async ({ unloaded }) => {
+  await unloaded.load({ classWorkerURL: trappingWorker('"RuntimeError: memory access out of bounds"') });
+  const running = unloaded.exec(["-version"]);
+  await expect(running).rejects.toBeInstanceOf(Error);
+  await expect(running).rejects.toThrow(/RuntimeError/);
   expect(unloaded.loaded).toBe(false);
   const listing = unloaded.listDir("/");
   await expect(listing).rejects.toThrow(/not loaded/);

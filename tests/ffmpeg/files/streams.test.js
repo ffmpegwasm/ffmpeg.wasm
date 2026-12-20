@@ -37,10 +37,10 @@ test("reads and writes at a position", async ({ ffmpeg, dir }) => {
 
 test("rejects an unknown file descriptor, saying why", async ({ ffmpeg }) => {
   const reading = ffmpeg.read(12345, 1);
-  await expect(reading).rejects.toMatch(/EBADF/);
+  await expect(reading).rejects.toThrow(/EBADF/);
 });
 
 test("rejects opening a missing file for reading", async ({ ffmpeg, dir }) => {
   const opening = ffmpeg.open(`${dir}/missing`, "r");
-  await expect(opening).rejects.toMatch(/ENOENT/);
+  await expect(opening).rejects.toThrow(/ENOENT/);
 });

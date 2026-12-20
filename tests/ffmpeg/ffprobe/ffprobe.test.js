@@ -21,3 +21,19 @@ test("returns non-zero for a missing file", async ({ ffmpeg, dir }) => {
   const ret = await ffmpeg.ffprobe([`${dir}/missing.mp4`]);
   expect(ret).to.not.equal(0);
 });
+
+test("stops a long ffprobe job when timeout expires", async ({ ffmpeg }) => {
+  const ret = await ffmpeg.ffprobe(["-f", "lavfi", "-count_frames", "-i", "testsrc=d=600:s=320x240"], 50);
+  expect(ret).to.equal(1);
+});
+
+test("rejects ffprobe() with AbortError when signal aborts", async ({ ffmpeg }) => {
+  const controller = new AbortController();
+  const running = ffmpeg.ffprobe(
+    ["-f", "lavfi", "-count_frames", "-i", "testsrc=d=600:s=320x240"],
+    500,
+    { signal: controller.signal }
+  );
+  controller.abort();
+  await expect(running).rejects.toHaveProperty("name", "AbortError");
+});

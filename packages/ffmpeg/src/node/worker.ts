@@ -28,11 +28,20 @@ parentPort!.on("message", (data: FFMessageEvent["data"]) => {
       };
       scope.onmessage({ data: next });
     } catch (e) {
-      parentPort!.postMessage({
-        id: data.id,
-        type: FFMessageType.ERROR,
-        data: e instanceof Error ? e.toString() : String(e),
-      });
+      const error = e instanceof Error ? e : new Error(String(e));
+      try {
+        parentPort!.postMessage({
+          id: data.id,
+          type: FFMessageType.ERROR,
+          data: error,
+        });
+      } catch {
+        parentPort!.postMessage({
+          id: data.id,
+          type: FFMessageType.ERROR,
+          data: error.message || error.toString(),
+        });
+      }
     }
     return;
   }

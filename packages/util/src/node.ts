@@ -18,5 +18,5 @@ export const fetchFile = async (
   if (file instanceof Blob) {
     return new Uint8Array(await file.arrayBuffer());
   }
-  return fetchFileBrowser(file as string | File | Blob);
+  return fetchFileBrowser(file);
 };
