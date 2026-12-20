@@ -188,6 +188,12 @@ jobs:
       - name: Benchmarks
         if: always()
         run: pnpm bench --reporter=default --reporter=json --outputFile.json=tests/heavy/results/bench.json
+      - name: Compare published @ffmpeg/core@0.12.10 vs 0.13 (same runner)
+        if: always()
+        run: |
+          mkdir -p /tmp/core-012
+          npm --prefix /tmp/core-012 install --no-save --ignore-scripts @ffmpeg/core@0.12.10 @ffmpeg/core-mt@0.12.10
+          node tests/heavy/compare-012.mjs
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         if: always()
         with:
