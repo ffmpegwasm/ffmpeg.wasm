@@ -1,0 +1,2358 @@
+012v/sample.avi	ok	1	9b3fe5585de96427
+4xm/TimeGatep01s01n01a02_2.4xm	ok	94	e4ae218a509c4fc0
+4xm/dracula.4xm	ok	52	ef2356df031e92fd
+4xm/version1.4xm	ok	30	74ede732c157910b
+4xm/version2.4xm	ok	94	46195cdac2f699bd
+8bps/full9iron-partial.mov	ok	35	e106c2ea055ef883
+CCITT_fax/G31D.TIF	ok	1	61779a507c5a545a
+CCITT_fax/G31DS.TIF	ok	1	61779a507c5a545a
+CCITT_fax/G4.TIF	ok	1	61779a507c5a545a
+CCITT_fax/G4S.TIF	ok	1	61779a507c5a545a
+CSCD/sample_video.avi	ok	326	aa1fac1fe354e68a
+KMVC/LOGO1.AVI	ok	251	71d1aa4318cc04df
+SIFF/INTRO_B.VB	ok	65	da2349d3e096c74e
+VMnc/VS2k5DebugDemo-01-partial.avi	ok	14	3a92a86b8a23c84f
+VMnc/test.avi	ok	25	8e2b280aedcabbd3
+aa/bush.aa	ok	277	0815a62f4af01d2d
+aac/CT_DecoderCheck/File1.aac	ok	108	75f66999d12520c8
+aac/CT_DecoderCheck/File1_fixed.aac	ok	108	6e3d37c79507f954
+aac/CT_DecoderCheck/File2.mp4	ok	108	6e3d37c79507f954
+aac/CT_DecoderCheck/File3.mp4	ok	108	6e3d37c79507f954
+aac/CT_DecoderCheck/File4.mp4	ok	108	6e3d37c79507f954
+aac/CT_DecoderCheck/File5.mp4	ok	108	6e3d37c79507f954
+aac/CT_DecoderCheck/File6.3gp	ok	108	6e3d37c79507f954
+aac/CT_DecoderCheck/File7.3gp	ok	108	6e3d37c79507f954
+aac/CT_DecoderCheck/aacPlusv2.wav	ok	54	1d8940ee8e6f4e57
+aac/CT_DecoderCheck/sbr_bc-ps_bc.mp4	ok	108	6e3d37c79507f954
+aac/CT_DecoderCheck/sbr_bc-ps_i.3gp	ok	108	6e3d37c79507f954
+aac/CT_DecoderCheck/sbr_bc-ps_i.mp4	ok	108	6e3d37c79507f954
+aac/CT_DecoderCheck/sbr_bic-ps_i.3gp	ok	108	6e3d37c79507f954
+aac/CT_DecoderCheck/sbr_i-ps_bic.mp4	ok	108	6e3d37c79507f954
+aac/CT_DecoderCheck/sbr_i-ps_i.aac	ok	108	6e3d37c79507f954
+aac/CT_DecoderCheck/sbr_i-ps_i.mp4	ok	108	6e3d37c79507f954
+aac/Fd_2_c1_Ms_0x01.mp4	ok	431	ed46d8c35a90b691
+aac/Fd_2_c1_Ms_0x04.mp4	ok	216	a2caa6fb88af048e
+aac/aac-sce-in-stereo.mp4	ok	216	
+aac/al04_44.mp4	ok	216	a80787dc1a74cb03
+aac/al04sf_48.mp4	ok	250	a32676274ab55577
+aac/al05_44.mp4	ok	216	44341bbdd3b80762
+aac/al06_44.mp4	ok	216	bc25fc7b37e550f3
+aac/al07_96.mp4	ok	469	f37c6276770dae2c
+aac/al15_44.mp4	ok	130	daf87f933a460bed
+aac/al17_44.mp4	ok	216	54c1232ab4bd5277
+aac/al18_44.mp4	ok	216	748525e241a8642e
+aac/al22_chCfg0PCE_44.mp4	ok	52	1a258fec609cb413
+aac/al_sbr_cm_48_2.mp4	ok	118	5d20c1b6bc1d6d16
+aac/al_sbr_cm_48_5.1.mp4	ok	118	c0728c8941cd0ec2
+aac/al_sbr_ps_04_new.mp4	ok	79	80637fedf5e07ce0
+aac/al_sbr_ps_06_new.mp4	ok	79	1e0edd1b52e9937b
+aac/al_sbr_sr_48_2_fsaac48.mp4	ok	235	deaa85ca8da6353b
+aac/am00_88.mp4	ok	431	5518e4e80dad41d9
+aac/am05_44.mp4	ok	130	eaaa783c432f1e20
+aac/ap05_48.mp4	ok	235	ecaf029c0c8b5b6f
+aac/ct_faac-adts.aac	ok	215	04cf42cf1556af35
+aac/er_ad6000np_44_ep0.mp4	ok	302	d3acf8a692330681
+aac/er_eld1001np_44_ep0.mp4	ok	431	550d02367e9c6a9b
+aac/er_eld2000np_48_ep0.mp4	ok	469	b810d470f2565cf6
+aac/er_eld2100np_48_ep0.mp4	ok	500	bf3827b34ab72d48
+aac/foo.aac	ok	85	96ad21c6d3bdc76c
+aac/id3v1.aac	ok	5	7b0802d4a6eccb20
+aac/id3v2.aac	ok	234	dddab5ab375abd03
+aac/id3v2_two_tags.aac	ok	235	c676a0461c464be0
+aac/latm_000000001180bc60.mpg	ok	118	32e83acf6009bd4a
+aac/latm_stereo_to_51.ts	ok	235	027ff663f9617cb7
+aac/usac/Ext_2_c1_Ln_0x03.mp4	ok	95	881cd96edc5bba3e
+aac/usac/Fd_1_c1_0x03.mp4	ok	235	6a86b683f82f7b9f
+aac/usac/Fd_1_c1_0x04.mp4	ok	216	df2bbd328fed5ffe
+aac/usac/Fd_2_c1_0x03.mp4	ok	235	de2c843ae87c10cd
+aac/usac/Fd_2_c1_0x05.mp4	ok	157	78d212738640f051
+aac/usac/Fd_2_c1_Tns_0x04.mp4	ok	216	e25d48fcb27cef87
+aac/usac/xhe_target_level.m4a	ok	47	99558713f7ba7a38
+aasc/AASC-1.5MB.AVI	ok	24	f19500534c9dfd22
+ac3/diatonis_invisible_order_anfos_ac3-small.wav	ok	42	5341c4be7b788bbb
+ac3/millers_crossing_4.0.ac3	ok	62	3d32c420705090c6
+ac3/millers_crossing_4.0.pcm	error		
+ac3/millers_crossing_4.0_mono.pcm	error		
+ac3/millers_crossing_4.0_mono_v2.pcm	error		
+ac3/millers_crossing_4.0_stereo.pcm	error		
+ac3/millers_crossing_4.0_stereo_v2.pcm	error		
+ac3/millers_crossing_4.0_v2.pcm	error		
+ac3/monsters_inc_2.0_192_small.ac3	ok	131	bdc47990dba191ce
+ac3/monsters_inc_2.0_192_small.pcm	error		
+ac3/monsters_inc_2.0_192_small_v2.pcm	error		
+ac3/monsters_inc_5.1_448_small.ac3	ok	56	1f1688bc0bfc879c
+ac3/monsters_inc_5.1_448_small.pcm	error		
+ac3/monsters_inc_5.1_448_small_mono.pcm	error		
+ac3/monsters_inc_5.1_448_small_mono_v2.pcm	error		
+ac3/monsters_inc_5.1_448_small_stereo.pcm	error		
+ac3/monsters_inc_5.1_448_small_stereo_v2.pcm	error		
+ac3/monsters_inc_5.1_448_small_v2.pcm	error		
+ac3/mp3ac325-4864-small.ts	ok	18	1e645dd72b74d3f9
+act/REC03.act	ok	500	32480f2b61f29acb
+act/REC05.act	ok	500	d2bb715aeda02c78
+adp/shakespr_partial.adp	ok	32	2b30d43f70ded208
+aea/chirp.aea	ok	431	3a6d81bb5d0f3919
+aic/aic_odd_dimensions.mov	ok	57	7080c22686ee7721
+aic/small_apple_intermediate_codec.mov	ok	89	bda3ca94a2daddf7
+alg-mm/ibmlogo.mm	ok	71	33b6bfcb053b80a8
+aliaspix/first.pix	ok	1	50fc7ee3d35fdbec
+aliaspix/firstgray.pix	ok	1	b34b208769631875
+alp/AD_P11.PCM	ok	2	37dc230c31e51e0f
+alp/theme-cut.tun	ok	18	41e39ca0b7c0f905
+amrnb/10.2k.amr	ok	250	2176604137b2ea7c
+amrnb/10.2k.pcm	error		
+amrnb/12.2k.amr	ok	250	38a3f6ded560d702
+amrnb/12.2k.pcm	error		
+amrnb/4.75k.amr	ok	250	f4fabaa87cbf0d5b
+amrnb/4.75k.pcm	error		
+amrnb/5.15k.amr	ok	250	a7bb5c60045fe6da
+amrnb/5.15k.pcm	error		
+amrnb/5.9k.amr	ok	250	0b7d851998ef4cc2
+amrnb/5.9k.pcm	error		
+amrnb/6.7k.amr	ok	250	a45d3c927c3126d1
+amrnb/6.7k.pcm	error		
+amrnb/7.4k.amr	ok	250	ba07b9f2eb31cb36
+amrnb/7.4k.pcm	error		
+amrnb/7.95k.amr	ok	250	ec350c727c30be7a
+amrnb/7.95k.pcm	error		
+amrwb/deus-23k85.awb	ok	250	a290e1efc7c27dc1
+amrwb/deus-23k85.pcm	error		
+amrwb/seed-12k65.awb	ok	250	42ed132203d5f8f6
+amrwb/seed-12k65.pcm	error		
+amrwb/seed-14k25.awb	ok	250	bd34ea9255f8cf57
+amrwb/seed-14k25.pcm	error		
+amrwb/seed-15k85.awb	ok	250	f6dda02ee27ac047
+amrwb/seed-15k85.pcm	error		
+amrwb/seed-18k25.awb	ok	250	f6ad98a5fff3c3cc
+amrwb/seed-18k25.pcm	error		
+amrwb/seed-19k85.awb	ok	250	8776cc1f582be71c
+amrwb/seed-19k85.pcm	error		
+amrwb/seed-23k05.awb	ok	250	62cf44e73ce28643
+amrwb/seed-23k05.pcm	error		
+amrwb/seed-23k85.awb	ok	250	2e99b443e8f8318f
+amrwb/seed-23k85.pcm	error		
+amrwb/seed-6k60.awb	ok	250	df50173779017a9e
+amrwb/seed-6k60.pcm	error		
+amrwb/seed-8k85.awb	ok	250	3d0b3c844255ccd8
+amrwb/seed-8k85.pcm	error		
+amv/MTV_high_res_320x240_sample_Penguin_Joke_MTV_from_WMV.amv	ok	160	0241356300bd84cd
+ansi/TRE-IOM5.ANS	ok	124	15aba0a4ef3626ff
+ansi/ansi256.ans	ok	54	b1e2a5594644d4db
+apm/AS01.apm	ok	17	4bce3c6069635658
+apm/outro1.apm	ok	5	e4dfed280e5a67d7
+apng/015.png	ok	3	7b6b01282e02f286
+apng/alogo.png	ok	20	2bd41424042a4ba3
+apng/apng_out_of_order_frames.png	ok	50	42bc0080ed6c7df4
+apng/clock.png	ok	40	b8fb049238726704
+apng/o_sample.png	ok	6	11d075181b41d7c9
+apv/profile_400-10.apv	ok	3	db6d1bb1b25bf403
+apv/profile_422-10.apv	ok	3	63104f7c389b5ee1
+argo-asf/CBK2_cut.asf	ok	216	662e09ce716458fe
+argo-asf/PWIN22M.ASF	ok	108	e088aea12ceac266
+asf/bug821-2.asf	ok	14	c5b3135da85c4b6c
+ast/demo11_02_partial.ast	ok	12	d5f8535e1aa2d311
+atrac1/chirp_tone_10-16000.aea	ok	431	0203551898e3ba88
+atrac1/chirp_tone_10-16000.pcm	ok	268	80d300a06f410e57
+atrac1/test_tones_small.aea	ok	231	735b18e19e736c32
+atrac1/test_tones_small.pcm	ok	268	b2e6ca5e0b3d7719
+atrac1/test_tones_small_fixed_delay.pcm	ok	268	3315964bcc781581
+atrac3/mc_sich_at3_066_small.pcm	error		
+atrac3/mc_sich_at3_066_small.wav	ok	216	110cfd758afe276f
+atrac3/mc_sich_at3_066_small_with_band_fix.pcm	error		
+atrac3/mc_sich_at3_105_small.pcm	error		
+atrac3/mc_sich_at3_105_small.wav	ok	164	fceed66c065001d3
+atrac3/mc_sich_at3_105_small_with_band_fix.pcm	error		
+atrac3/mc_sich_at3_132_small.pcm	error		
+atrac3/mc_sich_at3_132_small.wav	ok	130	50e9c2814dbfeb2f
+atrac3p/at3p_sample1.oma	ok	108	740bd0c919ce08b1
+atrac3p/at3p_sample1.pcm	error		
+atrac3p/sonateno14op27-2-cut.aa3	ok	108	9d674d595a9d74f9
+atrac3p/sonateno14op27-2-cut.pcm	error		
+audio-reference/als_07_2ch192k32bF.f32	error		
+audio-reference/chorusnoise_2ch_44kHz_s16.wav	ok	23	ffdab87534b0b64e
+audio-reference/divertimenti_2ch_96kHz_s24.wav	ok	59	b4e4e4ab9b1a189d
+audio-reference/drums_2ch_44kHz_s32_wastedbits.wav	ok	11	a0535675fa20daef
+audio-reference/luckynight_2ch_44kHz_s16.wav	ok	54	476033d15330cee3
+audio-reference/yo.raw-short.wav	ok	12	a55c6ec9aa7ff8bc
+audiomatch/square3.m4a	ok	44	f5f2a8e99fb56f13
+audiomatch/square3.mp3	ok	40	9b15974a434645d6
+audiomatch/square3.wav	ok	11	be83ef73255389af
+audiomatch/tones_16000_mono.wav	ok	32	755e7a07aac7ed29
+audiomatch/tones_16000_stereo.wav	ok	32	f2c465c019dd4df8
+audiomatch/tones_44100_mono.wav	ok	22	844fc4be8386dc5f
+audiomatch/tones_44100_stereo.wav	ok	22	e3ec966b8a630934
+audiomatch/tones_afconvert_16000_mono_aac_he.adts	ok	34	2217587aa1f929e5
+audiomatch/tones_afconvert_16000_mono_aac_he.m4a	ok	32	2b12836309b199ef
+audiomatch/tones_afconvert_16000_mono_aac_lc.adts	ok	34	a5e8aa6ec8c582e5
+audiomatch/tones_afconvert_16000_mono_aac_lc.m4a	ok	32	f294bf40f3d03c53
+audiomatch/tones_afconvert_16000_stereo_aac_he.adts	ok	34	b7fcfd56a8beeb5d
+audiomatch/tones_afconvert_16000_stereo_aac_he.m4a	ok	32	2bfdb7922d1fac57
+audiomatch/tones_afconvert_16000_stereo_aac_he2.adts	ok	34	7940f47836761303
+audiomatch/tones_afconvert_16000_stereo_aac_he2.m4a	ok	32	20e225ba5461d41b
+audiomatch/tones_afconvert_16000_stereo_aac_lc.adts	ok	34	16eb63a4f84df9de
+audiomatch/tones_afconvert_16000_stereo_aac_lc.m4a	ok	32	40ff8c5212ac6c21
+audiomatch/tones_afconvert_44100_mono_aac_he.adts	ok	46	f72682697da2fc46
+audiomatch/tones_afconvert_44100_mono_aac_he.m4a	ok	44	6f8eb457c592a322
+audiomatch/tones_afconvert_44100_mono_aac_lc.adts	ok	89	2647aa1df6537052
+audiomatch/tones_afconvert_44100_mono_aac_lc.m4a	ok	87	5fcee89adb7dd5e9
+audiomatch/tones_afconvert_44100_stereo_aac_he.adts	ok	46	bc45b4784fab748e
+audiomatch/tones_afconvert_44100_stereo_aac_he.m4a	ok	44	8f352e773a126e85
+audiomatch/tones_afconvert_44100_stereo_aac_he2.adts	ok	46	3b5e92028fcf2fd0
+audiomatch/tones_afconvert_44100_stereo_aac_he2.m4a	ok	44	bfd519f0e1d7e7e4
+audiomatch/tones_afconvert_44100_stereo_aac_lc.adts	ok	89	5347b14db7ec3f42
+audiomatch/tones_afconvert_44100_stereo_aac_lc.m4a	ok	87	b10dd35c5a4f96e5
+audiomatch/tones_dolby_44100_mono_aac_he.mp4	ok	45	67aa6207950837ce
+audiomatch/tones_dolby_44100_mono_aac_lc.mp4	ok	89	f69e4feed849acb5
+audiomatch/tones_dolby_44100_stereo_aac_he.mp4	ok	45	3c870cc86ebaaa80
+audiomatch/tones_dolby_44100_stereo_aac_he2.mp4	ok	47	5b7934222a326275
+audiomatch/tones_dolby_44100_stereo_aac_lc.mp4	ok	88	838cc3afd5bc1a9d
+audiomatch/tones_faac_16000_mono_aac_lc.adts	ok	32	296a31bd5c85e5de
+audiomatch/tones_faac_16000_mono_aac_lc.m4a	ok	32	6bf8ae380c0de3b2
+audiomatch/tones_faac_16000_stereo_aac_lc.adts	ok	32	09275e4399453711
+audiomatch/tones_faac_16000_stereo_aac_lc.m4a	ok	32	d0d5fd1d6c9669d8
+audiomatch/tones_faac_44100_mono_aac_lc.adts	ok	87	4dde88b9920c4d00
+audiomatch/tones_faac_44100_mono_aac_lc.m4a	ok	87	3f1b2813fe1e77c4
+audiomatch/tones_faac_44100_stereo_aac_lc.adts	ok	87	b3b8a7543dc65542
+audiomatch/tones_faac_44100_stereo_aac_lc.m4a	ok	87	555d4f90abb3f636
+audiomatch/tones_fdkaac_44100_stereo_aac_he.m4a	ok	44	fadc82906f562c09
+audiomatch/tones_fdkaac_44100_stereo_aac_he2.m4a	ok	44	5087b89cc7d5c1c0
+audiomatch/tones_fdkaac_44100_stereo_aac_lc.m4a	ok	87	e8ef60bd3076ccce
+audiomatch/tones_nero_16000_mono_aac_he.m4a	ok	16	e176fdb7ac6aafb8
+audiomatch/tones_nero_16000_mono_aac_lc.m4a	ok	32	c4f0d68bbe6dc7fe
+audiomatch/tones_nero_16000_stereo_aac_he.m4a	ok	16	7555218f2c840baa
+audiomatch/tones_nero_16000_stereo_aac_he2.m4a	ok	17	9beae850b14ea4f9
+audiomatch/tones_nero_16000_stereo_aac_lc.m4a	ok	32	c633bddb0144b86b
+audiomatch/tones_nero_44100_mono_aac_he.m4a	ok	44	7d232d9daf44840b
+audiomatch/tones_nero_44100_mono_aac_lc.m4a	ok	87	b90b40ed92684d36
+audiomatch/tones_nero_44100_stereo_aac_he.m4a	ok	44	9594a237b6ecc216
+audiomatch/tones_nero_44100_stereo_aac_he2.m4a	ok	44	530846665d17a565
+audiomatch/tones_nero_44100_stereo_aac_lc.m4a	ok	87	e28968d09be4b3d4
+audiomatch/tones_opus_48000_stereo.mka	ok	101	206bbf738ceda3b8
+audiomatch/tones_opus_48000_stereo.opus	ok	101	145e9d5f18276b8d
+audiomatch/tones_quicktime7_44100_stereo_aac_lc.mp4	ok	87	f82139e66c5d992c
+audiomatch/tones_quicktimeX_44100_stereo_aac_lc.m4a	ok	87	0ab52093be9ce728
+auravision/SOUVIDEO.AVI	ok	25	040c0d72699e1361
+auravision/salma-hayek-in-ugly-betty-partial-avi	ok	2	b4c3bb439fc57ce4
+av1-test-vectors/av1-1-b10-23-film_grain-50.ivf	error		
+av1-test-vectors/av1-1-b8-02-allintra.ivf	error		
+av1-test-vectors/av1-1-b8-03-sizedown.ivf	error		
+av1-test-vectors/av1-1-b8-03-sizeup.ivf	error		
+av1-test-vectors/av1-1-b8-04-cdfupdate.ivf	error		
+av1-test-vectors/av1-1-b8-05-mv.ivf	error		
+av1-test-vectors/av1-1-b8-06-mfmv.ivf	error		
+av1-test-vectors/av1-1-b8-22-svc-L1T2.ivf	error		
+av1-test-vectors/av1-1-b8-22-svc-L2T1.ivf	error		
+av1-test-vectors/av1-1-b8-22-svc-L2T2.ivf	error		
+av1-test-vectors/av1-1-b8-23-film_grain-50.ivf	error		
+av1/annexb.obu	error		
+av1/decode_model.ivf	error		
+av1/film_grain.ivf	error		
+av1/frames_refs_short_signaling.ivf	error		
+av1/non_uniform_tiling.ivf	error		
+av1/seq_hdr_op_param_info.ivf	error		
+av1/switch_frame.ivf	error		
+avid/avid_ntsc_interlaced.avi	ok	2	748ae6e1b7687015
+avid/avidmeridianntsc.mov	ok	10	d55abb8b9f60318f
+avif/still_image.avif	error		
+avif/still_image_exif.avif	error		
+bethsoft-vid/ANIM0001.VID	ok	141	ff9ea8e06617133c
+bfi/2287.bfi	ok	88	8ae56940db164b36
+bfstm/loz-mm-mikau.bcstm	ok	5	717974ce1fe5c076
+bfstm/spl-forest-day.bfstm	ok	12	7a46f9deb90bca12
+bink/RISE.BIK	ok	75	9d85b5d3aeff81f9
+bink/RazOnBull.bik	ok	55	505e2e2ad403d428
+bink/SW_Limon_01.binka	error		
+bink/Snd0a7d9b58.dee	ok	16	af956dc81cd4ccd3
+bink/binkaudio_dct.bik	ok	174	36eda90b86d6f131
+bink/binkaudio_dct.pcm	error		
+bink/binkaudio_rdft.bik	ok	91	5b58cd4a35370465
+bink/binkaudio_rdft.pcm	error		
+bink/hol2br.bik	ok	20	38736e8c89a85d30
+bmp/numbers.bmp	ok	4	0fa7bcb0f7f42008
+bmp/test1.bmp	ok	1	af4a6327506169f7
+bmp/test16.bmp	ok	1	dc0acd304e2b4f61
+bmp/test16bf555.bmp	ok	1	dc0acd304e2b4f61
+bmp/test16bf565.bmp	ok	1	a2322e5ac2d7f59c
+bmp/test24.bmp	ok	1	6bd21a0a23c17e3d
+bmp/test32.bmp	ok	1	9d397b93d8e2bfcf
+bmp/test32bf.bmp	ok	1	9d397b93d8e2bfcf
+bmp/test32bfv4.bmp	ok	1	88200a750ef63d02
+bmp/test32v5.bmp	ok	1	8bea92b322f2a832
+bmp/test4.bmp	ok	1	af73d70f7d82047d
+bmp/test4os2v2.bmp	ok	1	9ea522e4b7d6838d
+bmp/test8.bmp	ok	1	fcfd24444ef76ad0
+bmp/test8os2.bmp	ok	1	fcfd24444ef76ad0
+bmp/testcompress4.bmp	ok	1	af73d70f7d82047d
+bmp/testcompress8.bmp	ok	1	fcfd24444ef76ad0
+bmv/SURFING-partial.BMV	ok	42	47e22b9b532b2f7e
+brenderpix/gears.pix	ok	1	99789e8f2cef01d2
+brenderpix/maximafront.pix	ok	1	0ba5688b1a58e4bb
+brenderpix/rivrock1.pix	ok	1	931f7dd1b1f79cab
+brenderpix/sbwheel.pix	ok	1	d102e89e055fe592
+brenderpix/testtex.pix	ok	1	0402c6c3186855df
+brstm/lozswd_partial.brstm	ok	4	462434ffd0d13c86
+caf/aac.caf	ok	235	e1e41f9f5fb29519
+caf/caf-pcm16.caf	ok	10	9369e77ba80de0b6
+caf/opus.caf	ok	251	9da12f247b66e2b0
+canopus/hq.avi	ok	8	a88f4171dd406f52
+canopus/hq25i.avi	ok	1	b2b714f23cf2c78d
+canopus/hqa.avi	ok	1	220876a344166c11
+canopus/hqx422.avi	ok	1	b76ce4f59e9cacdc
+canopus/hqx422a.avi	ok	1	9419f3d96dbe0865
+cavs/bunny.mp4	ok	60	18b8f5e140c33e75
+cavs/cavs.mpg	ok	334	21eb09f2661cdad0
+cdgraphics/BrotherJohn.cdg	ok	398	47b8787c28c725cb
+cdxl/bitline.cdxl	ok	10	8ed342200250c2d3
+cdxl/cat.cdxl	ok	32	768b48c12c4a8e9c
+cdxl/fruit.cdxl	ok	92	e35e434b301f4373
+cdxl/maku.cdxl	ok	11	7feec861d89096f6
+cdxl/mirage.cdxl	ok	18	eb3694791657631b
+cfhd/cfhd_422.avi	ok	10	87e87db36afdb2c9
+cfhd/cfhd_444.avi	ok	10	0fed3398ccc5dbb2
+cfhd/cfhd_odd.mov	ok	10	c3f75c983998ad73
+chronomaster-dfa/0000.dfa	ok	25	85551d0606ff5e24
+chronomaster-dfa/0001.dfa	ok	17	1c8df46adfef3651
+chronomaster-dfa/0002.dfa	ok	10	1a7581b92fe0dc62
+chronomaster-dfa/0003.dfa	ok	14	c023f60b3fbf8d2c
+chronomaster-dfa/0004.dfa	ok	15	fdcc42f70b116456
+chronomaster-dfa/0005.dfa	ok	12	522aae2270e3e296
+chronomaster-dfa/0006.dfa	ok	12	0b4247fd2e0f03d3
+chronomaster-dfa/0007.dfa	ok	36	236ff46809aded79
+chronomaster-dfa/0008.dfa	ok	6	b03bc3c4c186794a
+chronomaster-dfa/0009.dfa	ok	8	3674c21366e3ed1a
+chronomaster-dfa/0010.dfa	ok	9	cff5f798f5c22fe2
+cine/bayer_gbrg8.cine	ok	1	55c813bd1a776cc2
+cineform/cineform_yuv10b_hd.mov	ok	3	ca2f1ea88870e4d5
+cljr/testcljr-partial.avi	ok	36	426abf214e1b8f0c
+cllc/sample-cllc-argb.avi	ok	5	551e02937289b478
+cllc/sample-cllc-rgb.avi	ok	15	331565a592ba9f2b
+cllc/sample-cllc-yuy2-noblock.avi	ok	16	2da5f27aa87e29e4
+cover_art/Californication_cover.wma	ok	10	207830310f892de1
+cover_art/Owner-iTunes_9.0.3.15.m4a	ok	217	924ba5e9607bc5fe
+cover_art/cover_art.flac	ok	2	071871fdaa8f47a6
+cover_art/luckynight_cover.ape	error		
+cover_art/luckynight_cover.wv	error		
+cover_art/ogg_vorbiscomment_cover.opus	ok	101	336ff2836264210f
+cover_art/wma_with_ID3_APIC_trimmed.wma	ok	17	13ab27df38d56fdf
+cover_art/wma_with_metadata_library_object_tag_trimmed.wma	error		
+cram/clock-cram16.avi	ok	30	ebbf8ac8260ee4e2
+cram/skating.avi	ok	150	ba89503b8e5d1c0c
+cram/toon.avi	ok	80	bd0610ec095cdf81
+creative/BBC_2BIT.VOC	ok	7	c34e7ea068fdf489
+creative/BBC_3BIT.VOC	ok	10	238c73e7908d1053
+creative/BBC_4BIT.VOC	ok	14	f38290bdb50dd5c8
+creative/intro-partial.wav	ok	54	30c613cb73c29128
+creatureshock-avs/OUTATIME.AVS	ok	92	86c8d8332de0b4d4
+cryo-apc/cine007.APC	ok	27	c19792225ee40dd8
+cvid/catfight-cvid-pal8-partial.mov	ok	110	c6eede37444dbdd5
+cvid/laracroft-cinepak-partial.avi	ok	65	b96605751d5a1f6d
+cvid/pcitva15.avi	ok	35	a858ee8596bcb70f
+cyberia-c93/intro1.c93	ok	69	b7ceacff08159af9
+cyuv/cyuv.avi	ok	150	e29a5070d1cff68e
+d-cinema/THX_Science_FLT_1920-partial.302	ok	4	7f3981b9c9ee229b
+dds/fate_alpha8.dds	ok	1	974dd77b7d9611bd
+dds/fate_argb-aexp.dds	ok	1	c71998964dcb88b4
+dds/fate_argb.dds	ok	1	5e2ac95a70199aa7
+dds/fate_dx10-bc1.dds	ok	1	3046d65a94097087
+dds/fate_dx10-bc1a.dds	ok	1	d592b0ea3d98ab2b
+dds/fate_dx10-bc2.dds	ok	1	15b24ef268691f2f
+dds/fate_dx10-bc3.dds	ok	1	b73c0728ee64731e
+dds/fate_dx10-bc4.dds	ok	1	a27211c44602b740
+dds/fate_dx10-bc5.dds	ok	1	4436f7cdb942405a
+dds/fate_dxt1-normalmap.dds	ok	1	60cfce6be80bbff9
+dds/fate_dxt1.dds	ok	1	d75c1cbfac290a89
+dds/fate_dxt1a.dds	ok	1	338ec16047de6fc3
+dds/fate_dxt2.dds	ok	1	a1a562a2428cc928
+dds/fate_dxt3.dds	ok	1	eb659170a9ca7e45
+dds/fate_dxt4.dds	ok	1	c7f1176e272ba4a5
+dds/fate_dxt5-aexp.dds	ok	1	eb97ecf13605e517
+dds/fate_dxt5-normalmap-ati.dds	ok	1	0d1862859550c84b
+dds/fate_dxt5-normalmap.dds	ok	1	bb2df2b037b53255
+dds/fate_dxt5-rbxg.dds	ok	1	c230bd74973b818d
+dds/fate_dxt5-rgxb.dds	ok	1	063dcd55b3bf6165
+dds/fate_dxt5-rxbg.dds	ok	1	e854e32136345bd4
+dds/fate_dxt5-rxgb.dds	ok	1	fee8e698b18cbb60
+dds/fate_dxt5-xgbr.dds	ok	1	7bd6480389839f03
+dds/fate_dxt5-xgxr.dds	ok	1	57cf497fd0b60bb9
+dds/fate_dxt5-xrbg.dds	ok	1	5309f8850aad1d97
+dds/fate_dxt5-ycocg-scaled.dds	ok	1	c80c70700604ef63
+dds/fate_dxt5-ycocg.dds	ok	1	d21209cd6ef498e5
+dds/fate_dxt5.dds	ok	1	8ff13767a6eb1cb1
+dds/fate_monob.dds	ok	1	a3a39c218aebf9b7
+dds/fate_pal-ati.dds	ok	1	13f5539fab5b17c5
+dds/fate_pal.dds	ok	1	9aa3a4b3362623e6
+dds/fate_rgb1555.dds	ok	1	1ca5e75cfbf58631
+dds/fate_rgb16.dds	ok	1	35d8b2961d62f792
+dds/fate_rgb24.dds	ok	1	f059cf1257c98ef1
+dds/fate_rgb555.dds	ok	1	0cfe6aaaab12a318
+dds/fate_rgba.dds	ok	1	92d767f7654dfc5c
+dds/fate_rgtc1s.dds	ok	1	0db9a3134badcf35
+dds/fate_rgtc1u.dds	ok	1	8e37454e027e50a0
+dds/fate_rgtc2s.dds	ok	1	b17a840bdb06de92
+dds/fate_rgtc2u-xy.dds	ok	1	4436f7cdb942405a
+dds/fate_rgtc2u.dds	ok	1	029e01d9eafe6d8e
+dds/fate_uyvy.dds	ok	1	5f0a6e6df9402958
+dds/fate_xbgr.dds	ok	1	c97aa050ed48b167
+dds/fate_xrgb.dds	ok	1	13bae9077f68de68
+dds/fate_y.dds	ok	1	2de76e39a13d2083
+dds/fate_ya.dds	ok	1	67e74022ff10a931
+dds/fate_ycocg.dds	ok	1	1e6e1df7088305dd
+dds/fate_yuyv.dds	ok	1	fa908334fcff6c48
+delphine-cin/LOGO-partial.CIN	ok	73	f9ac51d7e42d9880
+deluxepaint-anm/INTRO1.ANM	ok	117	24a8090c411d794d
+dirac/vts.profile-main.drc	ok	30	683deeb496234439
+dirac/vts.profile-vc2-low-delay.drc	ok	30	e30b4db0ecce6a30
+dnn_processing/halve_first_channel_float.model	error		
+dnn_processing/halve_gray_float.model	error		
+dnxhd/dnxhd100_cid1260.mov	ok	1	995d493634123860
+dnxhd/dnxhr444_cid1270.mov	ok	1	0567a8399f29b562
+dnxhd/dnxhr_cid1271_12bit.mov	ok	1	c838f22cac44f415
+dnxhd/dnxhr_cid1274.dnxhr	ok	4	a69daeb70911e94b
+dnxhd/prefix-256x1536.dnxhr	ok	5	9d8f25641cd572d1
+dnxhd/prefix-256x1716.dnxhr	ok	5	7550cdd064fa99c5
+dnxhd/prefix-256x2048.dnxhr	ok	5	fa8182644f6948fd
+dnxhd/prefix-256x2160.dnxhr	ok	5	22bb5fde2a72accc
+dnxhd/prefix-256x3212.dnxhr	ok	5	3929e8ece5df0c7e
+dnxuc/cb_rgb_10.mxf	error		
+dnxuc/cb_rgb_12.mxf	error		
+dnxuc/cb_rgb_8.mxf	error		
+dnxuc/cb_rgb_float.mxf	error		
+dnxuc/cb_rgb_half.mxf	error		
+dnxuc/cb_yuv422_10.mxf	error		
+dnxuc/cb_yuv422_12.mxf	error		
+dnxuc/cb_yuv422_8.mxf	error		
+dnxuc/ramp_rgb_10.mxf	error		
+dnxuc/ramp_rgb_12.mxf	error		
+dnxuc/ramp_rgb_8.mxf	error		
+dnxuc/ramp_rgb_float.mxf	error		
+dnxuc/ramp_rgb_half.mxf	error		
+dnxuc/ramp_yuv422_10.mxf	error		
+dnxuc/ramp_yuv422_12.mxf	error		
+dnxuc/ramp_yuv422_8.mxf	error		
+dolby_e/16-11	ok	125	247d05ada66ec1cd
+dolby_e/16-11.pcm	error		
+dpx/cyan.dpx	ok	1	a5635813c706d0e9
+dpx/lena_4x_concat.dpx	ok	4	aad9b37c488001d6
+dpx/lighthouse_rgb48.dpx	ok	1	004dce63783f7dfe
+dss/lp.dss	ok	167	5db5ed3547ac60ce
+dss/sp.dss	ok	209	6569574e9feed623
+dst/dst-64fs44-2ch.dff	ok	10	4f513659549f1ea6
+dst/dst-64fs44-2ch.pcm	ok	184	005fe1520fea39f0
+dts/dcadec-suite/core_51_24_48_768_0.dtshd	ok	4	9a0a080bf849153a
+dts/dcadec-suite/core_51_24_48_768_0.f32	error		
+dts/dcadec-suite/core_51_24_48_768_1-dmix_2.f32	error		
+dts/dcadec-suite/core_51_24_48_768_1.dtshd	ok	4	a8354716fa48f12e
+dts/dcadec-suite/core_51_24_48_768_1.f32	error		
+dts/dcadec-suite/x96_51_24_96_1509.dtshd	ok	4	b0fa691c42816412
+dts/dcadec-suite/x96_51_24_96_1509.f32	error		
+dts/dcadec-suite/x96_xch_61_24_96_3840.dtshd	ok	4	d603ad288d4acbb2
+dts/dcadec-suite/x96_xch_61_24_96_3840.f32	error		
+dts/dcadec-suite/x96_xxch_71_24_96_3840-dmix_6.f32	error		
+dts/dcadec-suite/x96_xxch_71_24_96_3840.dtshd	ok	4	90679d216b06ee48
+dts/dcadec-suite/x96_xxch_71_24_96_3840.f32	error		
+dts/dcadec-suite/xbr_51_24_48_3840.dtshd	ok	4	9d9746b12a7b7e7b
+dts/dcadec-suite/xbr_51_24_48_3840.f32	error		
+dts/dcadec-suite/xbr_xch_61_24_48_3840.dtshd	ok	4	ce19825013b16b4f
+dts/dcadec-suite/xbr_xch_61_24_48_3840.f32	error		
+dts/dcadec-suite/xbr_xxch_71_24_48_3840.dtshd	ok	4	d4ac28a5c2072fa0
+dts/dcadec-suite/xbr_xxch_71_24_48_3840.f32	error		
+dts/dcadec-suite/xch_61_24_48_768-dmix_6.f32	error		
+dts/dcadec-suite/xch_61_24_48_768.dtshd	ok	4	af63da39380a600d
+dts/dcadec-suite/xch_61_24_48_768.f32	error		
+dts/dcadec-suite/xll_51_16_192_768_0.dtshd	ok	4	a08415d908527a10
+dts/dcadec-suite/xll_51_16_192_768_1.dtshd	ok	4	a08415d908527a10
+dts/dcadec-suite/xll_51_24_48_768.dtshd	ok	4	7327f12c68c3beb9
+dts/dcadec-suite/xll_51_24_48_none.dtshd	ok	2	3f672ebbd413a8b4
+dts/dcadec-suite/xll_71_24_48_768_0.dtshd	ok	4	294a0b2bdd5f068a
+dts/dcadec-suite/xll_71_24_48_768_1.dtshd	ok	4	294a0b2bdd5f068a
+dts/dcadec-suite/xll_71_24_96_768.dtshd	ok	4	7b1fa92a8332fe19
+dts/dcadec-suite/xll_x96_51_24_96_1509.dtshd	ok	4	ca2571bedf874d27
+dts/dcadec-suite/xll_xch_61_24_48_768.dtshd	ok	4	b94a9c7b77b06173
+dts/dcadec-suite/xxch_71_24_48_2046.dtshd	ok	4	06a5d202c5c19933
+dts/dcadec-suite/xxch_71_24_48_2046.f32	error		
+dts/dts.pcm	error		
+dts/dts.ts	ok	253	cf0c9cb87d941aa5
+dts/dts_es.dts	ok	250	cb8415a9ba31a4b0
+dts/dts_es.pcm	error		
+dts/dts_es_2.pcm	error		
+dts/master_audio_7.1_24bit.dts	ok	469	3149329ca3249482
+dts/master_audio_7.1_24bit.pcm	error		
+dts/master_audio_7.1_24bit_2.pcm	error		
+duck/phant2-940.duk	ok	157	2eebeb682fcebe98
+duck/salsa-audio-only.avi	ok	109	032f75b6babfe808
+duck/sonic3dblast_intro-partial.avi	ok	44	9ad451fc3d8e017b
+duck/sop-audio-only.avi	ok	82	23553577edc021a6
+duck/tm20.avi	ok	30	2f7125628994dc4f
+duck/tr20_high.avi	ok	1	f58e8af53a584a93
+duck/tr20_low.avi	ok	1	a3fb62888bef110e
+duck/tr20_mid.avi	ok	1	04a254a80863110d
+duck/vf2end-partial.avi	ok	209	2750bacd9d2f8db4
+dv/dvcprohd_1080i50.mov	ok	1	dbf6af124ef2dd72
+dv/dvcprohd_1080p25.mov	ok	1	3f0a0773376523f4
+dv/dvcprohd_720p50.mov	ok	1	56df6d88650e6a83
+dxa/meetsquid.dxa	ok	161	a992c10022fe6461
+dxa/scummvm.dxa	ok	12	9ae3d4801f6bc4d9
+dxtory/dxtory_mic.avi	ok	1	13644ba05dedd9bb
+dxv/dxv-na.mov	ok	1	cf950fec54b24ab2
+dxv/dxv-wa.mov	ok	1	cf950fec54b24ab2
+dxv/dxv3-hqna.mov	ok	1	2d371386c34adf8c
+dxv/dxv3-hqwa.mov	ok	1	6d479e5c106e5c0c
+dxv/dxv3-nqna.mov	ok	1	98bc0a6f256b6e7a
+dxv/dxv3-nqwa.mov	ok	1	cf950fec54b24ab2
+ea-cdata/166b084d.46410f77.0009b440.24be960c.cdata	ok	600	7afdd9bc06f7bb2d
+ea-cmv/TITLE.CMV	ok	50	5155a7fafe53fcac
+ea-dct/NFS2Esprit-partial.dct	ok	150	8010b7e400a35c1b
+ea-mad/NFS4T0_00.mad	ok	167	1d779234e350fdee
+ea-mad/NFS6LogoE.mad	ok	191	7a79fd954586b614
+ea-mad/xeasport.mad	ok	287	6e546ed0f86a103f
+ea-mpc/THX_logo.mpc	ok	299	4c44608ef4c46994
+ea-tgq/v27.tgq	ok	150	3e4055dd43d59b2b
+ea-tgv/INTEL_S.TGV	ok	87	45fbf8dc4be1e093
+ea-tgv/INTRO8K-partial.TGV	ok	94	dd3392284281f540
+ea-vp6/MovieSkirmishGondor.vp6	ok	150	efc0aeb1a401959e
+ea-vp6/SmallRing.vp6	ok	48	8d6efffa786acd35
+ea-vp6/THX_logo.vp6	ok	250	23eaaf787b9fd5a9
+ea-vp6/g36.vp6	ok	133	61ba2aaccade9742
+ea-wve/networkBackbone-partial.wve	ok	52	c52a4fef80a24cbe
+eac3/csi_miami_5.1_256_spx_small.eac3	ok	47	9ac0a8af17441eb3
+eac3/csi_miami_5.1_256_spx_small.pcm	error		
+eac3/csi_miami_5.1_256_spx_small_v2.pcm	error		
+eac3/csi_miami_stereo_128_spx.eac3	ok	156	cb034e179d99f979
+eac3/csi_miami_stereo_128_spx_small.eac3	ok	157	6734cbe60390dbf4
+eac3/csi_miami_stereo_128_spx_small.pcm	error		
+eac3/csi_miami_stereo_128_spx_small_v2.pcm	error		
+eac3/matrix2_commentary1_stereo_192_small.eac3	ok	130	0ff63ce7f9428ba1
+eac3/matrix2_commentary1_stereo_192_small.pcm	error		
+eac3/matrix2_commentary1_stereo_192_small_v2.pcm	error		
+eac3/serenity_english_5.1_1536_small.eac3	ok	97	53813dbc674dea8e
+eac3/serenity_english_5.1_1536_small.pcm	error		
+eac3/serenity_english_5.1_1536_small_v2.pcm	error		
+eac3/the_great_wall_7.1.eac3	ok	157	010835157a9d216d
+eac3/the_great_wall_7.1.pcm	error		
+evc/akiyo_cif.evc	error		
+exif/embedded_small.mp3	ok	22	b8ccc449e1c10955
+exif/image_small.jpg	ok	1	33b078e75b977ec9
+exif/image_small.tiff	ok	1	422a6fa55d4dc228
+exif/image_small.webp	ok	1	7f27b16d94fae998
+exr/rgb_b44a_half_negative_4x4.exr	ok	1	2494547a3f88a50f
+exr/rgb_scanline_b44_half_float_12x8.exr	ok	1	eb353ffeacc51375
+exr/rgb_scanline_b44_uint32.exr	ok	1	81e3af573300c7f2
+exr/rgb_scanline_dwab_half_float.exr	ok	1	a1bddbd657d29208
+exr/rgb_scanline_float_b44.exr	ok	1	3bd78c6a727df95a
+exr/rgb_scanline_float_piz_48x32.exr	ok	1	06d7428b4012009a
+exr/rgb_scanline_float_zip_dw_large.exr	ok	1	d6c263295d811b8a
+exr/rgb_scanline_half_b44_12x8.exr	ok	1	9dbe6cf856181817
+exr/rgb_scanline_half_b44_13x9.exr	ok	1	a3525a11bfbbb9a8
+exr/rgb_scanline_half_piz_bw.exr	ok	1	c665a918678d8ea1
+exr/rgb_scanline_half_piz_color.exr	ok	1	9a015d23a388e422
+exr/rgb_scanline_half_piz_dw_large.exr	ok	1	f7d9b2bec458c2ae
+exr/rgb_scanline_half_piz_dw_t01.exr	ok	1	4087aa373374248f
+exr/rgb_scanline_half_piz_dw_t08.exr	ok	1	a13dbf3bb868ff2c
+exr/rgb_scanline_half_zip_dw_large.exr	ok	1	f7d9b2bec458c2ae
+exr/rgb_scanline_half_zip_dw_outside.exr	ok	1	7cbcb796aaaceede
+exr/rgb_scanline_none_negative_red.exr	ok	1	c08873e3f4e268cb
+exr/rgb_scanline_pxr24_float_12x8.exr	ok	1	526ec96b7f7975a2
+exr/rgb_scanline_pxr24_float_half.exr	ok	1	85a532b809614ee4
+exr/rgb_scanline_pxr24_half_float.exr	ok	1	970432cdd5db3dfe
+exr/rgb_scanline_pxr24_half_uint32_13x9.exr	ok	1	d0f3a8d055de5ca7
+exr/rgb_scanline_pxr24_uint32.exr	ok	1	81e3af573300c7f2
+exr/rgb_scanline_raw_half_float.exr	ok	1	970432cdd5db3dfe
+exr/rgb_scanline_rle_half_float.exr	ok	1	970432cdd5db3dfe
+exr/rgb_scanline_uint32_piz_dw_large.exr	ok	1	97023f8f2f2824bc
+exr/rgb_scanline_zip1_half_float.exr	ok	1	970432cdd5db3dfe
+exr/rgb_scanline_zip1_half_float_zero_offsets.exr	ok	1	970432cdd5db3dfe
+exr/rgb_scanline_zip_half_float.exr	ok	1	970432cdd5db3dfe
+exr/rgb_scanline_zip_half_float_0x0_to_0xFFFF.exr	ok	1	4cb5e2f92147f29d
+exr/rgb_slice_pxr24.exr	ok	1	c68147d5a080ee5a
+exr/rgb_tile_float_raw_12x8.exr	ok	1	25431c31deac59cc
+exr/rgb_tile_float_raw_150x130.exr	ok	1	f0d6232c6f0fbcd0
+exr/rgb_tile_half_float_b44_12x8.exr	ok	1	eb353ffeacc51375
+exr/rgb_tile_half_piz_dw_large.exr	ok	1	f7d9b2bec458c2ae
+exr/rgb_tile_half_raw_12x8.exr	ok	1	39e69aefde2a557d
+exr/rgb_tile_half_zip.exr	ok	1	a13dbf3bb868ff2c
+exr/rgb_tile_half_zip_dw_outside.exr	ok	1	7cbcb796aaaceede
+exr/rgb_tile_pxr24_float_half.exr	ok	1	85a532b809614ee4
+exr/rgb_tile_pxr24_half_float.exr	ok	1	970432cdd5db3dfe
+exr/rgb_tile_raw_half_float.exr	ok	1	970432cdd5db3dfe
+exr/rgb_tile_rle_half_float.exr	ok	1	970432cdd5db3dfe
+exr/rgb_tile_uint32_piz_dw_large.exr	ok	1	97023f8f2f2824bc
+exr/rgb_tile_zip1_half_float.exr	ok	1	970432cdd5db3dfe
+exr/rgb_tile_zip_half_float.exr	ok	1	970432cdd5db3dfe
+exr/rgba_multiscanline_half_b44.exr	ok	1	99b0129e00ecb4e8
+exr/rgba_scanline_float_half_b44_12x8.exr	ok	1	a83d78cfc36fb24b
+exr/rgba_scanline_float_half_b44_13x9.exr	ok	1	d184a7af68d3033d
+exr/rgba_scanline_float_half_b44a_12x8.exr	ok	1	17911379167508a2
+exr/rgba_scanline_float_half_b44a_13x9.exr	ok	1	511f4ba5f2fd271b
+exr/rgba_slice_piz.exr	ok	1	e4e2c072d14c0698
+exr/rgba_slice_raw.exr	ok	1	e4e2c072d14c0698
+exr/rgba_slice_rle.exr	ok	1	e4e2c072d14c0698
+exr/rgba_slice_zip1.exr	ok	1	e4e2c072d14c0698
+exr/rgba_slice_zip16.exr	ok	1	e4e2c072d14c0698
+exr/rgba_zip16_16x32_flag4.exr	ok	1	bdc3c2aaee74457e
+exr/y_scanline_zip_half_12x8.exr	ok	1	913150f8814c348b
+exr/y_tile_zip_half_12x8.exr	ok	1	913150f8814c348b
+exr/ya_scanline_zip_half_12x8.exr	ok	1	682169294a1f8b9b
+ffmpeg-synthetic/asynth1.sw	ok	54	a4af4d6964c446be
+ffmpeg-synthetic/vsynth1/00.pgm	ok	1	535a91770e56b258
+ffmpeg-synthetic/vsynth1/01.pgm	ok	1	6132ce5e81db6d13
+ffmpeg-synthetic/vsynth1/02.pgm	ok	1	e52c078cbb547d0c
+ffmpeg-synthetic/vsynth1/03.pgm	ok	1	69185edf79c9988c
+ffmpeg-synthetic/vsynth1/04.pgm	ok	1	1cb30bceed050291
+ffmpeg-synthetic/vsynth1/05.pgm	ok	1	d50ad3e0f713560e
+ffmpeg-synthetic/vsynth1/06.pgm	ok	1	c678bb1c65c5f12d
+ffmpeg-synthetic/vsynth1/07.pgm	ok	1	57c6d086c0b09162
+ffmpeg-synthetic/vsynth1/08.pgm	ok	1	edaefecb3697e53e
+ffmpeg-synthetic/vsynth1/09.pgm	ok	1	66480695c9ad9c47
+ffmpeg-synthetic/vsynth1/10.pgm	ok	1	9f3814bdb9ba2458
+ffmpeg-synthetic/vsynth1/11.pgm	ok	1	463c9a3a7bf22f54
+ffmpeg-synthetic/vsynth1/12.pgm	ok	1	8b5a6feb0c3e1e7c
+ffmpeg-synthetic/vsynth1/13.pgm	ok	1	fa4a5e352f470c0f
+ffmpeg-synthetic/vsynth1/14.pgm	ok	1	ccc939f78f023bd1
+ffmpeg-synthetic/vsynth1/15.pgm	ok	1	fb8502faee4404d6
+ffmpeg-synthetic/vsynth1/16.pgm	ok	1	ee974322d7eb48b6
+ffmpeg-synthetic/vsynth1/17.pgm	ok	1	701952b132d9de40
+ffmpeg-synthetic/vsynth1/18.pgm	ok	1	9843ad6c339eba9e
+ffmpeg-synthetic/vsynth1/19.pgm	ok	1	8745219d37ac9f62
+ffmpeg-synthetic/vsynth1/20.pgm	ok	1	1babb240e8c8f77c
+ffmpeg-synthetic/vsynth1/21.pgm	ok	1	6be60366664214ca
+ffmpeg-synthetic/vsynth1/22.pgm	ok	1	e5d9950743ef98f8
+ffmpeg-synthetic/vsynth1/23.pgm	ok	1	92d2c10f4f6ffd7e
+ffmpeg-synthetic/vsynth1/24.pgm	ok	1	aeccdb43bd6f7bab
+ffmpeg-synthetic/vsynth1/25.pgm	ok	1	0b3b4bf3eb049994
+ffmpeg-synthetic/vsynth1/26.pgm	ok	1	f869a6d51db1eab2
+ffmpeg-synthetic/vsynth1/27.pgm	ok	1	281024df41019d72
+ffmpeg-synthetic/vsynth1/28.pgm	ok	1	6c8beee66a1f2bf0
+ffmpeg-synthetic/vsynth1/29.pgm	ok	1	1dda843c08e6f3e0
+ffmpeg-synthetic/vsynth1/30.pgm	ok	1	85b9213b37c55114
+ffmpeg-synthetic/vsynth1/31.pgm	ok	1	8a234bf3d416adc7
+ffmpeg-synthetic/vsynth1/32.pgm	ok	1	dbef9fa517dba04d
+ffmpeg-synthetic/vsynth1/33.pgm	ok	1	90a4ff25db0c3ac1
+ffmpeg-synthetic/vsynth1/34.pgm	ok	1	9dd4a8315edd89ef
+ffmpeg-synthetic/vsynth1/35.pgm	ok	1	54e175ef426ab60a
+ffmpeg-synthetic/vsynth1/36.pgm	ok	1	c4594badd4d54838
+ffmpeg-synthetic/vsynth1/37.pgm	ok	1	eb3ba9de2d46532f
+ffmpeg-synthetic/vsynth1/38.pgm	ok	1	ad283ef3bb8ff526
+ffmpeg-synthetic/vsynth1/39.pgm	ok	1	c31eb7b774aedb5a
+ffmpeg-synthetic/vsynth1/40.pgm	ok	1	8c4b49a700315f95
+ffmpeg-synthetic/vsynth1/41.pgm	ok	1	be1f1bdea9202509
+ffmpeg-synthetic/vsynth1/42.pgm	ok	1	1a8340ce444ea826
+ffmpeg-synthetic/vsynth1/43.pgm	ok	1	b22300490cfaf8d8
+ffmpeg-synthetic/vsynth1/44.pgm	ok	1	611e27546f1750d5
+ffmpeg-synthetic/vsynth1/45.pgm	ok	1	2ea23a67a6de4b95
+ffmpeg-synthetic/vsynth1/46.pgm	ok	1	6e3a8925d5e0ca0b
+ffmpeg-synthetic/vsynth1/47.pgm	ok	1	7d5cf92a7e12fdf0
+ffmpeg-synthetic/vsynth1/48.pgm	ok	1	f78ced4888a459a5
+ffmpeg-synthetic/vsynth1/49.pgm	ok	1	2eb724134b844662
+ffmpeg-synthetic/vsynth2/00.pgm	ok	1	5fac42e3a760251b
+ffmpeg-synthetic/vsynth2/01.pgm	ok	1	1c60f360dedd3895
+ffmpeg-synthetic/vsynth2/02.pgm	ok	1	5cde98a57c96b1e1
+ffmpeg-synthetic/vsynth2/03.pgm	ok	1	619693eb1328e8d5
+ffmpeg-synthetic/vsynth2/04.pgm	ok	1	dce49f19e9821d5c
+ffmpeg-synthetic/vsynth2/05.pgm	ok	1	e3d1081d0e2f1cfe
+ffmpeg-synthetic/vsynth2/06.pgm	ok	1	a14f880fcf070ca9
+ffmpeg-synthetic/vsynth2/07.pgm	ok	1	a1475b9ab5e6c796
+ffmpeg-synthetic/vsynth2/08.pgm	ok	1	9d0ccf37edcb146a
+ffmpeg-synthetic/vsynth2/09.pgm	ok	1	45520020f4acf57a
+ffmpeg-synthetic/vsynth2/10.pgm	ok	1	07cd8325be7930d9
+ffmpeg-synthetic/vsynth2/11.pgm	ok	1	1b45507fe3a6d605
+ffmpeg-synthetic/vsynth2/12.pgm	ok	1	26cd72259fe8b951
+ffmpeg-synthetic/vsynth2/13.pgm	ok	1	e13a288f25ff78c7
+ffmpeg-synthetic/vsynth2/14.pgm	ok	1	c8a2c3fbaf40cc97
+ffmpeg-synthetic/vsynth2/15.pgm	ok	1	275508335ce215aa
+ffmpeg-synthetic/vsynth2/16.pgm	ok	1	ddc3f3734c8fa5e5
+ffmpeg-synthetic/vsynth2/17.pgm	ok	1	8ce23148db64d9e3
+ffmpeg-synthetic/vsynth2/18.pgm	ok	1	4ac0d029d888e227
+ffmpeg-synthetic/vsynth2/19.pgm	ok	1	12aeb7f5978920e9
+ffmpeg-synthetic/vsynth2/20.pgm	ok	1	177259c4013550f5
+ffmpeg-synthetic/vsynth2/21.pgm	ok	1	349303f923e71e96
+ffmpeg-synthetic/vsynth2/22.pgm	ok	1	b7ae785e5a827184
+ffmpeg-synthetic/vsynth2/23.pgm	ok	1	0f454b6be23c04b3
+ffmpeg-synthetic/vsynth2/24.pgm	ok	1	5347994373093406
+ffmpeg-synthetic/vsynth2/25.pgm	ok	1	8466c3dc09903ccd
+ffmpeg-synthetic/vsynth2/26.pgm	ok	1	219444651f5b11bc
+ffmpeg-synthetic/vsynth2/27.pgm	ok	1	c9c80159e7044067
+ffmpeg-synthetic/vsynth2/28.pgm	ok	1	a36249843a204d06
+ffmpeg-synthetic/vsynth2/29.pgm	ok	1	03fdc56fbbb72496
+ffmpeg-synthetic/vsynth2/30.pgm	ok	1	184b690898f94d03
+ffmpeg-synthetic/vsynth2/31.pgm	ok	1	707c947bc81a9880
+ffmpeg-synthetic/vsynth2/32.pgm	ok	1	50b3f5c120d32a13
+ffmpeg-synthetic/vsynth2/33.pgm	ok	1	3bd8c6fe0ed9b450
+ffmpeg-synthetic/vsynth2/34.pgm	ok	1	106af6fce4a3655b
+ffmpeg-synthetic/vsynth2/35.pgm	ok	1	c12b54e1302a91b3
+ffmpeg-synthetic/vsynth2/36.pgm	ok	1	5209eb5ad5470886
+ffmpeg-synthetic/vsynth2/37.pgm	ok	1	1d379ef056710eec
+ffmpeg-synthetic/vsynth2/38.pgm	ok	1	e736bbf1e20d0e22
+ffmpeg-synthetic/vsynth2/39.pgm	ok	1	ebe547e00322ecc8
+ffmpeg-synthetic/vsynth2/40.pgm	ok	1	4ead4572b3c3a915
+ffmpeg-synthetic/vsynth2/41.pgm	ok	1	7d2450bda880a3a2
+ffmpeg-synthetic/vsynth2/42.pgm	ok	1	de64aa2b94c360e1
+ffmpeg-synthetic/vsynth2/43.pgm	ok	1	aa472d1c2a3b981f
+ffmpeg-synthetic/vsynth2/44.pgm	ok	1	99105a05300961b5
+ffmpeg-synthetic/vsynth2/45.pgm	ok	1	6daa2db233fa1ab4
+ffmpeg-synthetic/vsynth2/46.pgm	ok	1	28a6f7b8cc8feeca
+ffmpeg-synthetic/vsynth2/47.pgm	ok	1	d7c65465bba0ee63
+ffmpeg-synthetic/vsynth2/48.pgm	ok	1	cdd7a5aeae598a00
+ffmpeg-synthetic/vsynth2/49.pgm	ok	1	1aa33b6f6e78a3bc
+fic/fic-partial-2MB.avi	ok	328	f3a4abac1facdad7
+film/logo-capcom.cpk	ok	94	13aba4d1a1ded90d
+film/op-partial.cak	ok	1043	aebf21bf77d55796
+filter-reference/atempo.pcm	error		
+filter-reference/owdenoise-scenwin-jpeg.raw	error		
+filter-reference/owdenoise-scenwin.raw	error		
+filter/242_4.mkv	ok	617	f1289959c828518a
+filter/amix_first.pcm	error		
+filter/amix_simple.pcm	error		
+filter/amix_transition.pcm	error		
+filter/anim-palette.png	ok	1	f7d6eb65cf7b4a00
+filter/anim.mkv	ok	71	582dc9e118cf25ab
+filter/cropdetect.mp4	ok	81	e29aba7614b9e084
+filter/cropdetect1.mp4	ok	10	21f4750b518522d0
+filter/cropdetect2.mp4	ok	10	2d2045c1a1609ea9
+filter/hdcd-encoding-errors.flac	ok	54	edcd6ea40cba80ab
+filter/hdcd-fake20bit.flac	ok	10	23ab0ef874de2177
+filter/hdcd-false-positive.flac	ok	33	6af71c10f4828766
+filter/hdcd-mix.flac	ok	54	37ae6dc12c913159
+filter/hdcd.flac	ok	54	9a5911f656d9730d
+filter/out-of-phase-1000hz.flac	ok	11	3e0b47001c21db6d
+filter/pixelart0.png	ok	1	7df4e9c59c3adb33
+filter/pixelart1.png	ok	1	2eb2bb414720028f
+filter/sample-in-issue-505.mov	ok	256	396c61ba7847c4d1
+filter/sample-vitc.avi	ok	5	949126d28eaf0820
+filter/seq-3341-7_seq-3342-5-24bit.flac	ok	53	d30f301f043de1e6
+filter/tremolo.pcm	ok	80	84c76d62007a569c
+fits/file008.fits	ok	1	d1f592c3734f6ba4
+fits/tst0005.fits	ok	1	8abb9a8dcf6be04a
+fits/tst0006.fits	ok	1	e580f37f01359a2b
+fits/x0cj010ct_d0h.fit	ok	1	7e4a3177da3c0649
+flash-vp6/300x180-Scr-f8-056alpha.flv	ok	20	ad0183414bbbdef1
+flash-vp6/300x180-Scr-f8-056alpha.mov	ok	20	ad0183414bbbdef1
+flash-vp6/clip1024.flv	ok	50	02fc0f690dddfcb4
+fli/fli-engines.fli	ok	175	3757fa7743148ffe
+fli/intel.dat	ok	42	027f69f35efd7f47
+fli/jj00c2.fli	ok	27	d4068cfdb2de5e69
+flv/Enigma_Principles_of_Lust-part.flv	ok	257	ea09e3804cc2bd79
+flv/multitrack.flv	ok	110	79cf5c931b61e0ba
+flv/streamloop.flv	ok	25	741cfe3cc3f36f58
+fmvc/6-methyl-5-hepten-2-one-CC-db_small.avi	ok	6	26d28f535af19936
+fmvc/fmvcVirtualDub_small.avi	ok	28	81029b5051843172
+fraps/Griffin_Ragdoll01-partial.avi	ok	20	d131a2c7de099747
+fraps/WoW_2006-11-03_14-58-17-19-nosound-partial.avi	ok	7	c226f00959334dd8
+fraps/fraps-v5-bouncing-balls-partial.avi	ok	58	076a3ce973c1a7f8
+fraps/psclient-partial.avi	ok	7	8090b9096e579ff3
+fraps/sample-v1.avi	ok	5	4dfbbb26b9e7c9b6
+fraps/test3-nosound-partial.avi	ok	2	83ba7a232c8f395e
+frwu/frwu.avi	ok	10	92d887aa6df1ef05
+funcom-iss/0004010100.iss	ok	119	2cb91922b3929053
+g2m/g2m2.asf	ok	71	e527a981a9374733
+g2m/g2m3.asf	ok	33	8b5dea6af6f843ac
+g2m/g2m4.asf	ok	25	b0db596b34146688
+g722/conf-adminmenu-162.g722	ok	40	8a0d16653b92511c
+g723_1/dtx63b.tco	ok	11	1ede571fe47fe1f2
+g723_1/dtx63e.tco	ok	120	a02beeb4f0ad988c
+g723_1/ineqd53.tco	ok	2	65e37af662f9a71c
+g723_1/overd53.tco	ok	26	1adb6b4dcac0e929
+g723_1/overd63p.tco	ok	33	b3dc032fbb4b4f29
+g723_1/pathd53.tco	ok	4	3b30883690b69432
+g723_1/pathd63p.tco	ok	100	fd8d36be6b584858
+g723_1/tamed63p.tco	ok	100	6a3bb676ff4e0fdf
+g728/CW3.g728	ok	2	d69e34017bff6b56
+g728/OUTA3.BIN	ok	1	66c1f83143f7ca1b
+gapless/102400samples_qt-lc-aac.m4a	ok	101	df2bd589db5ceca1
+gapless/gapless-itunes.mp3	ok	192	1fc59e70c8e9c960
+gapless/gapless.mp3	ok	193	85c74d744293ab96
+gdv/ace.gdv	ok	21	c5cf1f9259fbc773
+gdv/chptr1.gdv	ok	120	ab6c1d15987c82b3
+gif/Newtons_cradle_animation_book_2.gif	ok	36	e3217ce6d0e2c1f7
+gif/banner2.gif	ok	3	daa1e44e212d27f2
+gif/deal.gif	ok	9	700d03ee7c5f919f
+gif/m4nb.gif	ok	5	6091b62098cc4d54
+gif/tc217.gif	ok	50	4e4dacccba740052
+gsm/ciao.wav	ok	89	39c444a56ee45045
+gsm/sample-gsm-8000.mov	ok	251	c800188186886fa9
+h264-444/444_10bit_cabac.h264	ok	10	119d714d98bd3b04
+h264-444/444_10bit_cavlc.h264	ok	10	5ea9ac67872e1d65
+h264-444/444_8bit_cabac.h264	ok	10	af396762db3ae406
+h264-444/444_8bit_cavlc.h264	ok	10	c4b6e33485506387
+h264-444/444_9bit_cabac.h264	ok	10	d589618078a35204
+h264-444/444_9bit_cavlc.h264	ok	10	64c52dfd2dc4ff99
+h264-444/i444_hybrid_+i8x8_+pcm.264	ok	23	003d996806cb0b76
+h264-444/old_i444_lossless_+i8x8_+pcm.264	ok	23	6c76df1a4602b822
+h264-conformance/AUD_MW_E.264	ok	100	43d17f4906b03716
+h264-conformance/BA1_FT_C.264	ok	125	02dc0af45be35704
+h264-conformance/BA1_Sony_D.jsv	ok	17	decdee16f683c5b0
+h264-conformance/BA2_Sony_F.jsv	ok	125	db46fc810fcaed8a
+h264-conformance/BA3_SVA_C.264	ok	33	121eaecf2620e3dc
+h264-conformance/BAMQ1_JVC_C.264	ok	30	0e7c821f3cfbbbb3
+h264-conformance/BAMQ2_JVC_C.264	ok	30	220bd406575905d6
+h264-conformance/BANM_MW_D.264	ok	100	f48dde187ff821aa
+h264-conformance/BASQP1_Sony_C.jsv	ok	4	f7966b55cb1294c9
+h264-conformance/BA_MW_D.264	ok	100	e89bacff3f368bd3
+h264-conformance/CABA1_SVA_B.264	ok	17	f81fc627d8d5d95e
+h264-conformance/CABA1_Sony_D.jsv	ok	50	7bf18d6f143f4e97
+h264-conformance/CABA2_SVA_B.264	ok	17	c4d9b2044292f000
+h264-conformance/CABA2_Sony_E.jsv	ok	125	ec346ab14f822ac1
+h264-conformance/CABA3_SVA_B.264	ok	33	261b4969bfb9b537
+h264-conformance/CABA3_Sony_C.jsv	ok	125	ebc640bd7483eb32
+h264-conformance/CABA3_TOSHIBA_E.264	ok	125	22dc5189da6144e0
+h264-conformance/CABACI3_Sony_B.jsv	ok	125	7f6b20e53ce1a1e4
+h264-conformance/CABAST3_Sony_E.jsv	ok	25	db1fea3d52168c1e
+h264-conformance/CABASTBR3_Sony_B.jsv	ok	25	cdb69963ad8b79a1
+h264-conformance/CABREF3_Sand_D.264	ok	50	e2d4f9afbc61806c
+h264-conformance/CACQP3_Sony_D.jsv	ok	50	3ce0c5e19b8af74f
+h264-conformance/CAFI1_SVA_C.264	ok	33	3ba22babe2553586
+h264-conformance/CAMA1_Sony_C.jsv	ok	5	4a0a8da72a160eee
+h264-conformance/CAMA1_TOSHIBA_B.264	ok	90	e630d49975864c13
+h264-conformance/CAMA3_Sand_E.264	ok	50	9bf7e898a13c7072
+h264-conformance/CAMACI3_Sony_C.jsv	ok	17	3a3b3507357fb8c3
+h264-conformance/CAMANL1_TOSHIBA_B.264	ok	90	50e14e7903b8fb20
+h264-conformance/CAMANL2_TOSHIBA_B.264	ok	90	98b3f8b30246492e
+h264-conformance/CAMANL3_Sand_E.264	ok	50	104496c68ed90c3c
+h264-conformance/CAMASL3_Sony_B.jsv	ok	17	912f145e3c9c06ad
+h264-conformance/CAMP_MOT_MBAFF_L30.26l	ok	30	277583bf7b780470
+h264-conformance/CAMP_MOT_MBAFF_L31.26l	ok	30	2f373cb5bda746e6
+h264-conformance/CANL1_SVA_B.264	ok	17	627f121eeacb21d1
+h264-conformance/CANL1_Sony_E.jsv	ok	50	7c1c6f222b5d34e3
+h264-conformance/CANL1_TOSHIBA_G.264	ok	125	af336118d6952d1f
+h264-conformance/CANL2_SVA_B.264	ok	17	627f121eeacb21d1
+h264-conformance/CANL2_Sony_E.jsv	ok	125	0ed3ae6987bdb1a6
+h264-conformance/CANL3_SVA_B.264	ok	17	9f3daefa32b498e7
+h264-conformance/CANL3_Sony_C.jsv	ok	125	b92786abee35ea79
+h264-conformance/CANL4_SVA_B.264	ok	33	e1dcfbffba95e42c
+h264-conformance/CANLMA2_Sony_C.jsv	ok	17	aa04e7552388625e
+h264-conformance/CANLMA3_Sony_C.jsv	ok	17	4d1165a11a8c84f2
+h264-conformance/CAPA1_TOSHIBA_B.264	ok	90	1e9acdc73e4f1320
+h264-conformance/CAPAMA3_Sand_F.264	ok	50	20da94efc0cb0daf
+h264-conformance/CAPCM1_Sand_E.264	ok	30	73b43363cf0c4f46
+h264-conformance/CAPCMNL1_Sand_E.264	ok	30	c735b8ba12a67322
+h264-conformance/CAPM3_Sony_D.jsv	ok	125	e9be841c905a8d28
+h264-conformance/CAQP1_Sony_B.jsv	ok	50	f045325342c3398c
+h264-conformance/CAWP1_TOSHIBA_E.264	ok	90	2973b7c178a74e3a
+h264-conformance/CAWP5_TOSHIBA_E.264	ok	90	33d09d978a303fa8
+h264-conformance/CI1_FT_B.264	ok	125	bc4dafb518cf8421
+h264-conformance/CI_MW_D.264	ok	100	9d3505cf12da5e2e
+h264-conformance/CVBS3_Sony_C.jsv	ok	125	2e694e1ace67e00f
+h264-conformance/CVCANLMA2_Sony_C.jsv	ok	17	aa04e7552388625e
+h264-conformance/CVFC1_Sony_C.jsv	ok	50	12794e053eb9a47d
+h264-conformance/CVFI1_SVA_C.264	ok	7	18a8aad0a08b27bc
+h264-conformance/CVFI1_Sony_D.jsv	ok	17	dc9d7426516c09d1
+h264-conformance/CVFI2_SVA_C.264	ok	13	97975e8fde042846
+h264-conformance/CVFI2_Sony_H.jsv	ok	17	3cacf06f55317321
+h264-conformance/CVMA1_Sony_D.jsv	ok	5	4a0a8da72a160eee
+h264-conformance/CVMA1_TOSHIBA_B.264	ok	90	e630d49975864c13
+h264-conformance/CVMANL1_TOSHIBA_B.264	ok	90	50e14e7903b8fb20
+h264-conformance/CVMANL2_TOSHIBA_B.264	ok	90	98b3f8b30246492e
+h264-conformance/CVMAPAQP3_Sony_E.jsv	ok	8	caeb984feccd5367
+h264-conformance/CVMAQP2_Sony_G.jsv	ok	17	d799d339b997fcd8
+h264-conformance/CVMAQP3_Sony_D.jsv	ok	17	d08bb998267d5658
+h264-conformance/CVMP_MOT_FLD_L30_B.26l	ok	30	3be6385f92fb354a
+h264-conformance/CVMP_MOT_FRM_L31_B.26l	ok	30	efc477deedf56997
+h264-conformance/CVNLFI1_Sony_C.jsv	ok	17	f60a609253d93067
+h264-conformance/CVNLFI2_Sony_H.jsv	ok	17	cf5ef78f677cd157
+h264-conformance/CVPA1_TOSHIBA_B.264	ok	90	6794e77d119e4559
+h264-conformance/CVPCMNL1_SVA_C.264	ok	30	a62ba7761159ee79
+h264-conformance/CVPCMNL2_SVA_C.264	ok	2	57fbd480dff2abee
+h264-conformance/CVSE2_Sony_B.jsv	ok	120	e9f44f194db5321f
+h264-conformance/CVSE3_Sony_H.jsv	ok	120	6a93a1c6585fde0f
+h264-conformance/CVSEFDFT3_Sony_E.jsv	ok	120	631bef6c8235853f
+h264-conformance/CVWP1_TOSHIBA_E.264	ok	90	e83be6bcdc411854
+h264-conformance/CVWP2_TOSHIBA_E.264	ok	90	0fdb0f68a46cb070
+h264-conformance/CVWP3_TOSHIBA_E.264	ok	90	54ec783e62c88e52
+h264-conformance/CVWP5_TOSHIBA_E.264	ok	90	33d09d978a303fa8
+h264-conformance/FI1_Sony_E.jsv	ok	17	21bffbd0ea1a0f76
+h264-conformance/FM1_BT_B.h264	error		
+h264-conformance/FM1_FT_E.264	ok	125	
+h264-conformance/FM2_SVA_B.264	error		
+h264-conformance/FM2_SVA_C.264	error		
+h264-conformance/FRext/FREXT01_JVC_D.264	ok	16	a9170d79a737b86a
+h264-conformance/FRext/FREXT02_JVC_C.264	ok	16	a9170d79a737b86a
+h264-conformance/FRext/FRExt1_Panasonic.avc	ok	8	e725961c6f4ad0f1
+h264-conformance/FRext/FRExt2_Panasonic.avc	ok	15	7e19a3ab394f0f50
+h264-conformance/FRext/FRExt3_Panasonic.avc	ok	11	bc936882508cd687
+h264-conformance/FRext/FRExt4_Panasonic.avc	ok	10	5273771885e45af4
+h264-conformance/FRext/FRExt_MMCO4_Sony_B.264	ok	60	ac2ef2fb44b7d330
+h264-conformance/FRext/Freh12_B.264	ok	100	081b2909ff78f572
+h264-conformance/FRext/Freh1_B.264	ok	100	0ed743aa45c6c189
+h264-conformance/FRext/Freh2_B.264	ok	100	dfb19ec661b9b1b9
+h264-conformance/FRext/Freh7_B.264	ok	100	5cd986cd0d317c50
+h264-conformance/FRext/HCAFF1_HHI.264	ok	10	2d8e72ee0c9ec691
+h264-conformance/FRext/HCAFR1_HHI.264	ok	10	15fa7f188e578974
+h264-conformance/FRext/HCAFR2_HHI.264	ok	10	6cd55092791f73a4
+h264-conformance/FRext/HCAFR3_HHI.264	ok	10	0bab158fa10968de
+h264-conformance/FRext/HCAFR4_HHI.264	ok	10	29575c91e24a6ae4
+h264-conformance/FRext/HCAMFF1_HHI.264	ok	10	ef029d99f9a5e852
+h264-conformance/FRext/HPCADQ_BRCM_B.264	ok	125	b503ee2f2bd17c46
+h264-conformance/FRext/HPCAFLNL_BRCM_C.264	ok	125	72d200451b4365f3
+h264-conformance/FRext/HPCAFL_BRCM_C.264	ok	125	ff1b1e4792dcfdc8
+h264-conformance/FRext/HPCALQ_BRCM_B.264	ok	125	b503ee2f2bd17c46
+h264-conformance/FRext/HPCAMAPALQ_BRCM_B.264	ok	125	f1075d2fdc65274e
+h264-conformance/FRext/HPCAMOLQ_BRCM_B.264	ok	100	007b8ad1b6a320e7
+h264-conformance/FRext/HPCANL_BRCM_C.264	ok	125	fd0234f2b4397c5c
+h264-conformance/FRext/HPCAQ2LQ_BRCM_B.264	ok	100	b7f8fc4c978dd11c
+h264-conformance/FRext/HPCA_BRCM_C.264	ok	125	aba15c56db9e8874
+h264-conformance/FRext/HPCVFLNL_BRCM_A.264	ok	125	72d200451b4365f3
+h264-conformance/FRext/HPCVFL_BRCM_A.264	ok	125	ff1b1e4792dcfdc8
+h264-conformance/FRext/HPCVMOLQ_BRCM_B.264	ok	100	c17484a446ab501d
+h264-conformance/FRext/HPCVNL_BRCM_A.264	ok	125	fd0234f2b4397c5c
+h264-conformance/FRext/HPCV_BRCM_A.264	ok	125	aba15c56db9e8874
+h264-conformance/FRext/Hi422FR10_SONY_B.264	ok	5	d621d73bf89dd847
+h264-conformance/FRext/Hi422FR13_SONY_B.264	ok	5	3978dde4ffb61811
+h264-conformance/FRext/Hi422FR1_SONY_A.jsv	ok	5	41e7172ade9737a9
+h264-conformance/FRext/Hi422FR6_SONY_A.jsv	ok	5	2d68cd7e9ffd1835
+h264-conformance/FRext/PPH10I1_Panasonic_A.264	ok	10	a9a02fe4a25ed1d2
+h264-conformance/FRext/PPH10I2_Panasonic_A.264	ok	10	f9d279437ce5a1b7
+h264-conformance/FRext/PPH10I3_Panasonic_A.264	ok	10	b1f31d735bcec661
+h264-conformance/FRext/PPH10I4_Panasonic_A.264	ok	10	5fa19dd7e07989fe
+h264-conformance/FRext/PPH10I5_Panasonic_A.264	ok	10	65a4e25039219d0a
+h264-conformance/FRext/PPH10I6_Panasonic_A.264	ok	10	b950ff9592abc6ea
+h264-conformance/FRext/PPH10I7_Panasonic_A.264	ok	10	11765ba0cbd1d91c
+h264-conformance/FRext/PPH422I1_Panasonic_A.264	ok	10	792d4e1874735f44
+h264-conformance/FRext/PPH422I2_Panasonic_A.264	ok	10	d2eeacc8dc441bb2
+h264-conformance/FRext/PPH422I3_Panasonic_A.264	ok	10	96a59943a8d5cfce
+h264-conformance/FRext/PPH422I4_Panasonic_A.264	ok	10	9173374a6c5cb79f
+h264-conformance/FRext/PPH422I5_Panasonic_A.264	ok	10	8c523edbf8ee3cea
+h264-conformance/FRext/PPH422I6_Panasonic_A.264	ok	10	3b7ebea56149c929
+h264-conformance/FRext/PPH422I7_Panasonic_A.264	ok	10	c7541c9ec6098b51
+h264-conformance/FRext/freh10.264	ok	100	2a11240340c0be11
+h264-conformance/FRext/freh11.264	ok	100	84c72e42361f72a5
+h264-conformance/FRext/freh3.264	ok	100	32ded2bf2070f5cf
+h264-conformance/FRext/freh4.264	ok	100	cb3e2616af0b0bf4
+h264-conformance/FRext/freh5.264	ok	100	901846c13428fb0f
+h264-conformance/FRext/freh6.264	ok	100	e067a3b0b43b918b
+h264-conformance/FRext/freh8.264	ok	100	d332cf71dfb452b9
+h264-conformance/FRext/freh9.264	ok	100	2cb7967fb286d6e4
+h264-conformance/FRext/test8b43.264	ok	43	79cd5efe295ff8c6
+h264-conformance/HCBP1_HHI_A.264	ok	125	17070a532b696c92
+h264-conformance/HCBP2_HHI_A.264	ok	125	6f6c583a214c2bb6
+h264-conformance/HCMP1_HHI_A.264	ok	125	a6218745377325a0
+h264-conformance/LS_SVA_D.264	ok	125	7902b47b47cfe677
+h264-conformance/MIDR_MW_D.264	ok	100	3d821e5ea64a60cc
+h264-conformance/MPS_MW_A.264	ok	125	95e35c9b9a0a5e08
+h264-conformance/MR1_BT_A.h264	ok	62	e9171c9c2000917e
+h264-conformance/MR1_MW_A.264	ok	125	fa9fdacf81b3ab7f
+h264-conformance/MR2_MW_A.264	ok	125	e9eb56b330d95113
+h264-conformance/MR2_TANDBERG_E.264	ok	125	23edb40d48060663
+h264-conformance/MR3_TANDBERG_B.264	ok	125	343564400499ffb3
+h264-conformance/MR4_TANDBERG_C.264	ok	125	507c9ef6da38d417
+h264-conformance/MR5_TANDBERG_C.264	ok	125	507c9ef6da38d417
+h264-conformance/MR6_BT_B.h264	ok	60	f5fa74953cb94db7
+h264-conformance/MR7_BT_B.h264	ok	60	48c22673dff30096
+h264-conformance/MR8_BT_B.h264	ok	58	9bfbce272ad2feaa
+h264-conformance/MR9_BT_B.h264	ok	58	11280ce51fcc10cd
+h264-conformance/NL1_Sony_D.jsv	ok	17	7ff7cedeb87937c0
+h264-conformance/NL2_Sony_H.jsv	ok	125	5b8612f8e3bf5f13
+h264-conformance/NL3_SVA_E.264	ok	33	db0717bf2395ac33
+h264-conformance/NLMQ1_JVC_C.264	ok	30	b9fafff25e1817b2
+h264-conformance/NLMQ2_JVC_C.264	ok	30	f8d56c8b97db4578
+h264-conformance/NRF_MW_E.264	ok	100	9a8306e56b76cfc1
+h264-conformance/SL1_SVA_B.264	ok	33	82d924874f3d123b
+h264-conformance/SVA_BA1_B.264	ok	17	1cd3cf93ae391aaf
+h264-conformance/SVA_BA2_D.264	ok	17	01bf0016e97e840b
+h264-conformance/SVA_Base_B.264	ok	17	58be894dc63c6f71
+h264-conformance/SVA_CL1_E.264	ok	50	7aae6e8f99faef4a
+h264-conformance/SVA_FM1_E.264	ok	17	2e4e8fff676c100d
+h264-conformance/SVA_NL1_B.264	ok	17	7e1834a006161734
+h264-conformance/SVA_NL2_E.264	ok	17	34d2b031b0441163
+h264-conformance/Sharp_MP_Field_1_B.jvt	ok	15	392b9430c519d9c2
+h264-conformance/Sharp_MP_Field_2_B.jvt	ok	15	7fc6be351e0eb294
+h264-conformance/Sharp_MP_Field_3_B.jvt	ok	15	0f93327b2af0fbc7
+h264-conformance/Sharp_MP_PAFF_1r2.jvt	ok	15	895542420d7f5d05
+h264-conformance/Sharp_MP_PAFF_2.jvt	ok	15	765ec805f227c276
+h264-conformance/cama1_vtc_c.avc	ok	4	903e1c5e7d3d32ae
+h264-conformance/cama2_vtc_b.avc	ok	4	6a28823bd0fc7b8d
+h264-conformance/cama3_vtc_b.avc	ok	4	9ba1ff9606b217f5
+h264-conformance/camp_mot_fld0_full.26l	ok	30	86bae17941e310fe
+h264-conformance/camp_mot_frm0_full.26l	ok	30	48da2e19cdc5f4f4
+h264-conformance/camp_mot_mbaff0_full.26l	ok	30	cb1a9a81257c3c39
+h264-conformance/camp_mot_picaff0_full.26l	ok	30	a2f7ef87ed726a05
+h264-conformance/cvmp_mot_fld0_full_B.26l	ok	30	13920106a2d0fe79
+h264-conformance/cvmp_mot_frm0_full_B.26l	ok	30	0f227c20496a80fa
+h264-conformance/cvmp_mot_mbaff0_full_B.26l	ok	30	643c1b5d97bb4e04
+h264-conformance/cvmp_mot_picaff0_full_B.26l	ok	30	0b711acbc9c8690f
+h264-conformance/slice2_field_aurora4.264	ok	50	abaa9cdf0053a887
+h264-conformance/sp1_bt_a.h264	ok	125	7d6b9e42718fb7ac
+h264-conformance/sp2_bt_b.h264	ok	125	2f6b24d610e925e8
+h264-conformance/src19td.IBP.264	ok	125	7ff92557cf582c8a
+h264-high-depth/high-qp.mkv	ok	5	c9208b66aba0a187
+h264-high-depth/lossless.h264	ok	5	66c61dd77877e530
+h264-high-depth/normal-10.h264	ok	10	0df1b3481d7f7abe
+h264-high-depth/normal-9.h264	ok	10	5c05dcb4c727b129
+h264/H264_might_overflow.mkv	ok	3	db4f256c3d9c1fb4
+h264/SonyXAVC_LongGOP_green_pixelation_early_Frames.MXF	ok	12	90cdd96747f7777d
+h264/attachment631-small.mp4	error		
+h264/bbc2.sample.h264	ok	47	ffd3963ae2cd46a3
+h264/brokensps.flv	ok	63	49de7ef53fe9c060
+h264/crew_cif.nal	ok	150	42d90a311ee29829
+h264/crew_cif_timecode-2.h264	ok	150	460c149f46bb7f29
+h264/crop-to-container-dims-canon.mov	ok	1	bd22048dcca48250
+h264/data_partitioning.h264	error		
+h264/data_partitioning_ab.h264	error		
+h264/data_partitioning_cip.h264	error		
+h264/direct-bff.mkv	ok	11	094ed9213534a5af
+h264/dts_5frames.mkv	ok	5	681da05c0d0effa7
+h264/extradata-reload-multi-stsd.mov	ok	4	e9ea89d5ed44e491
+h264/extreme-plane-pred.h264	ok	100	bd60c097a5b14f64
+h264/frame-packing-persistence.h264	ok	5	2011a9f219550bb8
+h264/h264_3bf_nopyramid_nobsrestriction.mp4	ok	25	3013cbceb1aad9f3
+h264/h264_3bf_pyramid_nobsrestriction.mp4	ok	25	824a1e2786ba35cd
+h264/h264_4bf_pyramid_nobsrestriction.mp4	ok	25	e18f904bfefdf78c
+h264/h264_intra_first-small.ts	ok	60	063fe3ad5c4a7020
+h264/h264refframeregression.mp4	ok	179	01c7019da63bd24b
+h264/interlaced_crop.mp4	ok	125	b79fffe0bed1cecd
+h264/intra_refresh.h264	ok	125	eac74d874f39de5c
+h264/lossless.h264	ok	10	073518d84eb6b86f
+h264/mixed-nal-coding.mp4	ok	5	df82dd69b313a626
+h264/nondeterministic_cut.h264	ok	30	d34687fd4add0de9
+h264/ps_prefix_first_idr.mp4	ok	10	e2cf72a1a3fbe50d
+h264/ref-pic-mod-overflow.h264	ok	20	9e31d6e0f85dec98
+h264/ref_10.avi	ok	72	ad9c67f1c66c3d6a
+h264/reinit-large_420_8-to-small_420_8.h264	ok	100	7cdbc343ade5a161
+h264/reinit-small_420_8-to-large_444_10.h264	ok	100	d894e7a85b6891e2
+h264/reinit-small_420_9-to-small_420_8.h264	ok	100	65db3beb2c3b7d23
+h264/reinit-small_422_9-to-small_420_9.h264	ok	100	7bc8efc0692fb851
+h264/sei-1.h264	ok	5	e72441d72e3a0754
+h264/test-4867.flv	ok	532	fee516f672d8d8ca
+h264/thezerotheorem-cut.mp4	ok	37	35519bad058f997b
+h264/twofields_packet.mp4	ok	376	fe77cf9a293cdc44
+h264/unescaped_extradata.mp4	ok	340	646ea41585e5c479
+h264/wwwq_cut.mp4	ok	272	974a1d4e60e7938c
+hap/HAPQA_NoSnappy_127x1.mov	ok	1	40b91c57a0ecb7aa
+hap/HAPQA_Snappy_16chunk_127x1.mov	ok	1	40b91c57a0ecb7aa
+hap/HAPQA_Snappy_1chunk_127x1.mov	ok	1	40b91c57a0ecb7aa
+hap/HapAlphaOnly_NoSnappy_128x72.mov	ok	1	4884606a7d0bcd1d
+hap/HapAlphaOnly_snappy1chunk_127x71.mov	ok	1	e61307dfb76386a8
+hap/hap1.mov	ok	1	5968d83f71f8d689
+hap/hap5.mov	ok	1	fdd40369c43f3a71
+hap/hapy-12-chunks.mov	ok	1	f8f8c7051a06bde5
+hap/hapy.mov	ok	1	c3cc5cdb2b67ea34
+heif-conformance/C002.heic	ok	1	61948b2005b45888
+heif-conformance/C003.heic	ok	1	61948b2005b45888
+heif-conformance/C007.heic	ok	1	61948b2005b45888
+heif-conformance/C015.heic	ok	1	61948b2005b45888
+heif-conformance/C021.heic	ok	1	61948b2005b45888
+heif-conformance/MIAF007.heic	ok	1	17f5b1ff4567526c
+heif/P1001091.HIF	ok	1	000d7f383cfb47d3
+hevc-conformance/ADJUST_IPRED_ANGLE_A_RExt_Mitsubishi_1.bit	ok	3	cecb2447f1cdef8c
+hevc-conformance/AMP_A_Samsung_4.bit	ok	60	0bdc8b7d7dce41a2
+hevc-conformance/AMP_A_Samsung_6.bit	ok	60	9d270761106cd806
+hevc-conformance/AMP_B_Samsung_4.bit	ok	60	8f1e93fd443e04c5
+hevc-conformance/AMP_B_Samsung_6.bit	ok	60	8d998093959a8439
+hevc-conformance/AMP_D_Hisilicon.bit	ok	100	d2347e489df9575a
+hevc-conformance/AMP_E_Hisilicon.bit	ok	100	1f3a4a2cf4d8217f
+hevc-conformance/AMP_F_Hisilicon_3.bit	ok	100	7855a8dadbe52f64
+hevc-conformance/AMVP_A_MTK_4.bit	ok	30	49f0f56830095a0b
+hevc-conformance/AMVP_B_MTK_4.bit	ok	41	d64980b6b66c5460
+hevc-conformance/AMVP_C_Samsung_4.bit	ok	60	a5f0f12398e068fa
+hevc-conformance/AMVP_C_Samsung_6.bit	ok	60	13cc9c1c6ca78a29
+hevc-conformance/BUMPING_A_ericsson_1.bit	ok	49	570be3b6ea5e58cb
+hevc-conformance/CAINIT_A_SHARP_4.bit	ok	50	96f3a3de94b5c1d2
+hevc-conformance/CAINIT_B_SHARP_4.bit	ok	50	d6fac342531d46ab
+hevc-conformance/CAINIT_C_SHARP_3.bit	ok	50	fc4b00df4a4a3528
+hevc-conformance/CAINIT_D_SHARP_3.bit	ok	50	eca1e8baa3cf8c89
+hevc-conformance/CAINIT_E_SHARP_3.bit	ok	50	f0edce07358a6ae0
+hevc-conformance/CAINIT_F_SHARP_3.bit	ok	50	a8d83866f058345d
+hevc-conformance/CAINIT_G_SHARP_3.bit	ok	50	6b895c1109ed9e82
+hevc-conformance/CAINIT_H_SHARP_3.bit	ok	50	f269b9b7335b1a0f
+hevc-conformance/CIP_A_Panasonic_3.bit	ok	2	b7e1a3b96c67bb77
+hevc-conformance/CIP_C_Panasonic_2.bit	ok	2	0f0177e3964e4937
+hevc-conformance/CONFWIN_A_Sony_1.bit	ok	60	15613bafb88a48ba
+hevc-conformance/DBLK_A_MAIN10_VIXS_2.bit	ok	8	00016f03ea950c74
+hevc-conformance/DBLK_A_MAIN10_VIXS_3.bit	ok	8	00016f03ea950c74
+hevc-conformance/DBLK_A_SONY_3.bit	ok	30	168bf3117eb8c216
+hevc-conformance/DBLK_B_SONY_3.bit	ok	30	735b37ada47220b2
+hevc-conformance/DBLK_C_SONY_3.bit	ok	30	a441240657456ddc
+hevc-conformance/DBLK_D_VIXS_1.bit	ok	8	c52a4cc24e59e337
+hevc-conformance/DBLK_D_VIXS_2.bit	ok	8	40cb9f60e4ed3824
+hevc-conformance/DBLK_E_VIXS_1.bit	ok	8	e59dec064d5a433a
+hevc-conformance/DBLK_E_VIXS_2.bit	ok	8	55bf298e863b6ced
+hevc-conformance/DBLK_F_VIXS_1.bit	ok	8	de0af29d2c53e3c2
+hevc-conformance/DBLK_F_VIXS_2.bit	ok	8	26e69ef5b32e2251
+hevc-conformance/DBLK_G_VIXS_1.bit	ok	8	41296fe2f43eecf7
+hevc-conformance/DBLK_G_VIXS_2.bit	ok	8	55bf298e863b6ced
+hevc-conformance/DELTAQP_A_BRCM_4.bit	ok	96	b2e4d75ec9ef6505
+hevc-conformance/DELTAQP_B_SONY_3.bit	ok	30	a380a9cdbe90ccea
+hevc-conformance/DELTAQP_C_SONY_3.bit	ok	30	a56c590707d48706
+hevc-conformance/DSLICE_A_HHI_5.bit	ok	50	cbd7a51ecd7c2f56
+hevc-conformance/DSLICE_B_HHI_5.bit	ok	50	0ced03944e7ff8aa
+hevc-conformance/DSLICE_C_HHI_5.bit	ok	50	fde196aed574f313
+hevc-conformance/ENTP_A_LG_2.bit	ok	50	c6d7352a4074e4fd
+hevc-conformance/ENTP_A_Qualcomm_1.bit	ok	24	3e9b06ff9357d4d7
+hevc-conformance/ENTP_B_LG_2.bit	ok	50	f9a07c95ce2ded7e
+hevc-conformance/ENTP_B_Qualcomm_1.bit	ok	24	9bd80eda50edb417
+hevc-conformance/ENTP_C_LG_3.bit	ok	50	7c8819188056966d
+hevc-conformance/ENTP_C_Qualcomm_1.bit	ok	24	b4bf882b0397fc46
+hevc-conformance/EXT_A_ericsson_3.bit	error		
+hevc-conformance/EXT_A_ericsson_4.bit	ok	3	059c04ada0e64d69
+hevc-conformance/FILLER_A_Sony_1.bit	ok	60	31063baa7dbd7fa9
+hevc-conformance/HRD_A_Fujitsu_2.bit	ok	96	d69b88314c61d9fa
+hevc-conformance/HRD_A_Fujitsu_3.bit	ok	96	516a0562d05b221b
+hevc-conformance/INITQP_A_Sony_1.bit	ok	60	662730486997abdb
+hevc-conformance/INITQP_B_Sony_1.bit	ok	90	748f177ea7570ac4
+hevc-conformance/IPCM_A_RExt_NEC.bit	ok	1	1a55e41d69a26df7
+hevc-conformance/IPCM_B_RExt_NEC.bit	ok	1	a861127c9cf9667e
+hevc-conformance/IPRED_A_docomo_2.bit	ok	20	2fe708c10d83aa8e
+hevc-conformance/IPRED_B_Nokia_3.bit	ok	1	e80dae3a539c9005
+hevc-conformance/IPRED_C_Mitsubishi_2.bit	ok	4	472ed69ca6d45978
+hevc-conformance/IPRED_C_Mitsubishi_3.bit	ok	4	048da9fe5c13e517
+hevc-conformance/LS_A_Orange_2.bit	ok	9	e8b889fab6ce0f69
+hevc-conformance/LS_B_ORANGE_3.bit	ok	25	fbe4849d1388b532
+hevc-conformance/LS_B_ORANGE_4.bit	ok	25	fbe4849d1388b532
+hevc-conformance/LTRPSPS_A_Qualcomm_1.bit	ok	125	a54ccd8512b342af
+hevc-conformance/MAXBINS_A_TI_4.bit	ok	2	086f9712e36ec05a
+hevc-conformance/MAXBINS_B_TI_4.bit	ok	3	adcb3a3897be2010
+hevc-conformance/MAXBINS_C_TI_4.bit	ok	3	b45e2fedb53fef9b
+hevc-conformance/MERGE_A_TI_3.bit	ok	8	358f2b582e8d09a5
+hevc-conformance/MERGE_B_TI_3.bit	ok	8	050268f76ba4e34c
+hevc-conformance/MERGE_C_TI_3.bit	ok	8	b1c62be80c5a2c08
+hevc-conformance/MERGE_D_TI_3.bit	ok	8	1cde1445144c1dd0
+hevc-conformance/MERGE_E_TI_3.bit	ok	8	8f5b89974429a368
+hevc-conformance/MERGE_F_MTK_4.bit	ok	41	051314a5b8570dc6
+hevc-conformance/MERGE_G_HHI_4.bit	ok	2	5080c71c77920738
+hevc-conformance/MVCLIP_A_qualcomm_3.bit	ok	5	c8e4d2e268525ded
+hevc-conformance/MVDL1ZERO_A_docomo_3.bit	ok	125	9e0ab4d96e5b9aa7
+hevc-conformance/MVEDGE_A_qualcomm_3.bit	ok	17	993a67b43f3c30cc
+hevc-conformance/MVHEVCS_A.bit	ok	48	9e7014ea27b75e22
+hevc-conformance/MVHEVCS_B.bit	ok	64	f71f302f10bf5cca
+hevc-conformance/MVHEVCS_E.bit	ok	48	006676acd4401630
+hevc-conformance/MVHEVCS_F.bit	ok	48	006676acd4401630
+hevc-conformance/Main_422_10_A_RExt_Sony_1.bin	ok	24	f8620094995f801d
+hevc-conformance/Main_422_10_B_RExt_Sony_1.bin	ok	17	4903df55f6c1800b
+hevc-conformance/NUT_A_ericsson_4.bit	ok	34	9db855525681ecbd
+hevc-conformance/NUT_A_ericsson_5.bit	ok	34	9db855525681ecbd
+hevc-conformance/NoOutPrior_A_Qualcomm_1.bit	ok	40	c6a3783501d7cfaf
+hevc-conformance/NoOutPrior_B_Qualcomm_1.bit	ok	47	a267e13fd92abf4a
+hevc-conformance/OPFLAG_A_Qualcomm_1.bit	ok	125	65dbc02515578b51
+hevc-conformance/OPFLAG_B_Qualcomm_1.bit	ok	98	2717dc96154c1edb
+hevc-conformance/OPFLAG_C_Qualcomm_1.bit	ok	96	b284054c3a10d807
+hevc-conformance/PERSIST_RPARAM_A_RExt_Sony_1.bit	ok	2	967a6a5d8391d6c5
+hevc-conformance/PERSIST_RPARAM_A_RExt_Sony_3.bit	ok	2	967a6a5d8391d6c5
+hevc-conformance/PICSIZE_A_Bossen_1.bit	ok	10	2e95a1a1e275ea1f
+hevc-conformance/PICSIZE_B_Bossen_1.bit	ok	10	fd156b52e16d063d
+hevc-conformance/PICSIZE_C_Bossen_1.bit	ok	10	7191f5360a8abcf8
+hevc-conformance/PICSIZE_D_Bossen_1.bit	ok	10	d81b3aead543546c
+hevc-conformance/PMERGE_A_TI_3.bit	ok	8	8f5b89974429a368
+hevc-conformance/PMERGE_B_TI_3.bit	ok	8	493f30a1bf89cb2f
+hevc-conformance/PMERGE_C_TI_3.bit	ok	8	826b4ef420a72ddd
+hevc-conformance/PMERGE_D_TI_3.bit	ok	8	f6d52c2c4b622ddb
+hevc-conformance/PMERGE_E_TI_3.bit	ok	8	14a9a5ec5dba260a
+hevc-conformance/POC_A_Bossen_3.bit	ok	5	d33b102d457471d7
+hevc-conformance/PPS_A_qualcomm_7.bit	ok	81	95b8a616a2c06267
+hevc-conformance/PS_A_VIDYO_3.bit	ok	25	f30ccefe613f71b3
+hevc-conformance/PS_B_VIDYO_3.bit	ok	25	f30ccefe613f71b3
+hevc-conformance/QMATRIX_A_RExt_Sony_1.bit	ok	20	fd977aa59eb95332
+hevc-conformance/RAP_A_docomo_4.bit	ok	86	b3eec9fec471eeab
+hevc-conformance/RAP_B_Bossen_1.bit	ok	80	cbc2bd125c46dc2e
+hevc-conformance/RPLM_A_qualcomm_4.bit	ok	125	6aae38cc5e434e03
+hevc-conformance/RPLM_B_qualcomm_4.bit	ok	125	84a172a1fd25d5a9
+hevc-conformance/RPS_A_docomo_4.bit	ok	44	6e008bca85332aad
+hevc-conformance/RPS_B_qualcomm_5.bit	ok	125	02e4370bc089d569
+hevc-conformance/RPS_C_ericsson_4.bit	ok	40	6db94ff5a64418c7
+hevc-conformance/RPS_C_ericsson_5.bit	ok	40	6db94ff5a64418c7
+hevc-conformance/RPS_D_ericsson_5.bit	ok	68	b2e96aecdeb50acf
+hevc-conformance/RPS_D_ericsson_6.bit	ok	68	b2e96aecdeb50acf
+hevc-conformance/RPS_E_qualcomm_5.bit	ok	125	b8c04465c9ba99a4
+hevc-conformance/RPS_F_docomo_1.bit	ok	50	ccc0c0a8875a1cac
+hevc-conformance/RQT_A_HHI_4.bit	ok	2	7f35908faa0acc32
+hevc-conformance/RQT_B_HHI_4.bit	ok	2	c7a60123ae1e2389
+hevc-conformance/RQT_C_HHI_4.bit	ok	2	5080c71c77920738
+hevc-conformance/RQT_D_HHI_4.bit	ok	2	b570bd3f2498da34
+hevc-conformance/RQT_E_HHI_4.bit	ok	2	0913521d3d20e41c
+hevc-conformance/RQT_F_HHI_4.bit	ok	2	f1375a8f5d822e92
+hevc-conformance/RQT_G_HHI_4.bit	ok	2	aff2f92d0753d09c
+hevc-conformance/SAO_A_MediaTek_4.bit	ok	60	4e4701dfd152f618
+hevc-conformance/SAO_A_RExt_MediaTek_1.bit	ok	8	00edee9824471ec1
+hevc-conformance/SAO_B_MediaTek_5.bit	ok	60	aed5851de484e0fc
+hevc-conformance/SAO_C_Samsung_4.bit	ok	60	a9a8f7f8f6e88f40
+hevc-conformance/SAO_C_Samsung_5.bit	ok	5	9dd3af9f3d5f4584
+hevc-conformance/SAO_D_Samsung_4.bit	ok	60	734dcb6e836ff765
+hevc-conformance/SAO_D_Samsung_5.bit	ok	5	45bfd9a6e4428a95
+hevc-conformance/SAO_E_Canon_4.bit	ok	16	41141de20167f414
+hevc-conformance/SAO_F_Canon_3.bit	ok	16	764e23d3bb84b1a4
+hevc-conformance/SAO_G_Canon_3.bit	ok	16	575dd986006c6a84
+hevc-conformance/SDH_A_Orange_3.bit	ok	2	73ca5ea9fe86a1e2
+hevc-conformance/SLICES_A_Rovi_3.bit	ok	9	8864d9140a21380f
+hevc-conformance/SLIST_A_Sony_4.bit	ok	65	690131a9f78816de
+hevc-conformance/SLIST_B_Sony_8.bit	ok	65	d84a6793b3247abf
+hevc-conformance/SLIST_C_Sony_3.bit	ok	65	910aa6fa86c70737
+hevc-conformance/SLIST_D_Sony_9.bit	ok	65	37b09c2faf854981
+hevc-conformance/SLPPLP_A_VIDYO_1.bit	ok	33	981eee35c1b952f6
+hevc-conformance/SLPPLP_A_VIDYO_2.bit	ok	33	981eee35c1b952f6
+hevc-conformance/STRUCT_A_Samsung_5.bit	ok	60	a4e1c962f494899b
+hevc-conformance/STRUCT_B_Samsung_4.bit	ok	60	13c8495ee2e6596a
+hevc-conformance/STRUCT_B_Samsung_6.bit	ok	60	1f3f743642512385
+hevc-conformance/TILES_A_Cisco_2.bit	ok	100	40f2c01c4c6bffb6
+hevc-conformance/TILES_B_Cisco_1.bit	ok	100	8f093b98ae0eb286
+hevc-conformance/TMVP_A_MS_2.bit	ok	17	2177d73f59350834
+hevc-conformance/TMVP_A_MS_3.bit	ok	17	b6b214f8ca8140cf
+hevc-conformance/TSCL_A_VIDYO_5.bit	ok	73	8910eb7a32600699
+hevc-conformance/TSCL_B_VIDYO_4.bit	ok	73	d7f12af174b8f229
+hevc-conformance/TSKIP_A_MS_2.bit	ok	17	dc3395814b52400f
+hevc-conformance/TSKIP_A_MS_3.bit	ok	17	be49b5aff6db4ed3
+hevc-conformance/TSUNEQBD_A_MAIN10_Technicolor_2.bit	error		
+hevc-conformance/TUSIZE_A_Samsung_1.bit	ok	5	5f781665608c8753
+hevc-conformance/VPSID_A_VIDYO_1.bit	ok	33	981eee35c1b952f6
+hevc-conformance/VPSID_A_VIDYO_2.bit	ok	33	981eee35c1b952f6
+hevc-conformance/WPP_A_ericsson_MAIN10_2.bit	ok	48	f29d15eff78fed73
+hevc-conformance/WPP_A_ericsson_MAIN_2.bit	ok	48	38f437e286801786
+hevc-conformance/WPP_B_ericsson_MAIN10_2.bit	ok	48	bd9e652e7c6f6b79
+hevc-conformance/WPP_B_ericsson_MAIN_2.bit	ok	48	c2952edfd36650a3
+hevc-conformance/WPP_C_ericsson_MAIN10_2.bit	ok	48	9919928ae9b9ef62
+hevc-conformance/WPP_C_ericsson_MAIN_2.bit	ok	48	962876f52839ac29
+hevc-conformance/WPP_D_ericsson_MAIN10_2.bit	ok	48	7a9fbd90ffbcd9b0
+hevc-conformance/WPP_D_ericsson_MAIN_2.bit	ok	48	e823f1318588f507
+hevc-conformance/WPP_E_ericsson_MAIN10_2.bit	ok	48	2e65b7edf50f8037
+hevc-conformance/WPP_E_ericsson_MAIN_2.bit	ok	48	4702264fb3e780b1
+hevc-conformance/WPP_F_ericsson_MAIN10_2.bit	ok	48	f48b60e97a812a25
+hevc-conformance/WPP_F_ericsson_MAIN_2.bit	ok	48	dc2dc59759dfa63b
+hevc-conformance/WPP_HIGH_TP_444_8BIT_RExt_Apple_2.bit	ok	3	514778e7a601c55e
+hevc-conformance/WP_A_MAIN10_Toshiba_3.bit	ok	125	89ea1e9e4d02481c
+hevc-conformance/WP_A_Toshiba_3.bit	ok	125	696a699ed2c48a96
+hevc-conformance/WP_B_Toshiba_3.bit	ok	125	ebf8d1d4b8a777dc
+hevc-conformance/WP_MAIN10_B_Toshiba_3.bit	ok	125	db249ebcff006090
+hevc-conformance/cip_B_NEC_2.bit	ok	5	676b07ce6cea484e
+hevc-conformance/cip_B_NEC_3.bit	ok	5	676b07ce6cea484e
+hevc-conformance/ipcm_A_NEC_2.bit	ok	1	60d32443734790a0
+hevc-conformance/ipcm_A_NEC_3.bit	ok	1	60d32443734790a0
+hevc-conformance/ipcm_B_NEC_2.bit	ok	1	2b107d107ae8ffc4
+hevc-conformance/ipcm_B_NEC_3.bit	ok	1	2b107d107ae8ffc4
+hevc-conformance/ipcm_C_NEC_2.bit	ok	1	eb32f5e0a85c26e5
+hevc-conformance/ipcm_C_NEC_3.bit	ok	1	eb32f5e0a85c26e5
+hevc-conformance/ipcm_D_NEC_2.bit	ok	1	b3d465679830c4cb
+hevc-conformance/ipcm_D_NEC_3.bit	ok	1	b3d465679830c4cb
+hevc-conformance/ipcm_E_NEC_2.bit	ok	1	53cb8e059685dac8
+hevc/alpha.mp4	ok	50	52d798b695bf4885
+hevc/cbf_cr_cb_TUDepth_4_circle.h265	ok	1	700ba4f5f3c51b8e
+hevc/dv84.mov	ok	244	7fef7ebb53a09dc4
+hevc/extradata-reload-multi-stsd.mov	ok	4	08f3d073a3a549a4
+hevc/food.hevc	ok	1	61434b14f443dc97
+hevc/frame-packing-persistence.hevc	ok	5	2011a9f219550bb8
+hevc/hdr10_plus_h265_sample.hevc	ok	1	c2dffc038b66a48e
+hevc/hdr_vivid_h265_sample.hevc	ok	1	e3b03148d50c529c
+hevc/hevc-monochrome.hevc	ok	1	30ed59aae0c1b4fa
+hevc/multiview.mov	ok	11	1963ca168b51c9ef
+hevc/mv_nuh_layer_id.bit	ok	5	f9084f3fe1eeb644
+hevc/paired_fields.hevc	ok	4	549d67160c9eb7bc
+hevc/paramchange_yuv420p_yuv420p10.hevc	ok	125	ca8ef81006e1ae91
+hevc/pico-mv-hevc.mp4	ok	63	ddf9c50e7e8f7bef
+hevc/pir.hevc	ok	10	1fcde6e54b3d6957
+hevc/tiles_nodeblock.hevc	ok	15	ec5599bbe8d6714f
+hevc/two_first_slice.mp4	ok	34	
+hxvs/A231130_171422_171436.bin	ok	310	db807861f89cf4db
+iamf/test_000059.iamf	ok	26	f2241bbce728ffc5
+iamf/test_000076.iamf	ok	24	a76dee5d74ce4cab
+iamf/test_000096.iamf	ok	235	b23c46ef5689ff35
+iamf/test_000113.iamf	ok	251	b09bafefbd158fc8
+id3v2/id3v2_priv.mp3	ok	43	3d5d73f0782d0251
+id3v2/invalid-tags.mp3	error		
+id3v2/lang_xxx.mp3	ok	3	652b2712a099ca95
+idcin/idlog-2MB.cin	ok	104	cdd9b4891cdb0d6d
+idroq/idlogo.roq	ok	291	99d187f798bd7f82
+iff-anim/Hammer2.sndanim	ok	21	8613a948fc63c6cf
+iff/8svx_fib.iff	ok	54	7f51f9d28d7b72fd
+iff/ASH.LBM	ok	1	23d895c294979366
+iff/Bells	ok	19	8933f958ef81953d
+iff/dasboot-in-compressed	ok	25	b3db0bba595eb11f
+iff/lms-matriks.ilbm	ok	1	038bfa62d7b0a33d
+imc/imc-201706.pcm	error		
+imc/imc.avi	ok	216	068f992e8b84ec02
+imc/imc.pcm	error		
+imf/countdown-audio/WAV_46067ede-b80b-40fd-b19c-7ea157e5b1d6.mxf	ok	25	ead423d9ee8dfc81
+imf/countdown-audio/countdown-small.mxf	ok	24	efb6aa885230a065
+imf/countdown/countdown-small.mxf	ok	24	efb6aa885230a065
+interplay-mve/descent3-level5-16bit-partial.mve	ok	129	921cae1c594abf67
+interplay-mve/interplay-logo-2MB.mve	ok	150	858cc9723dd730a4
+isom/vc1-wmapro.ism	ok	225	9454c06ff540426e
+isom/vc1-wmapro.pcm	error		
+iv32/OPENINGH.avi	ok	39	de37343c7eddb002
+iv32/cubes.mov	ok	40	6642c0370a7fb973
+iv41/indeo41-partial.avi	ok	150	1eb57a2ff1bc8297
+iv50/Educ_Movie_DeadlyForce.avi	ok	184	172a4d0d42a76444
+iv8/zzz-partial.mpg	ok	25	8e45cab7648f5ac8
+jpeg2000/chiens_dcinema2K.mxf	ok	2	f3a20bc5b8eb82a0
+jpeg2000/itu-iso/codestreams_profile0/p0_01.j2k	ok	1	94de7f71d21fb1c6
+jpeg2000/itu-iso/codestreams_profile0/p0_02.j2k	ok	1	70dce180a07f4af6
+jpeg2000/itu-iso/codestreams_profile0/p0_03.j2k	ok	1	d540ea0f4079c71f
+jpeg2000/itu-iso/codestreams_profile0/p0_04.j2k	ok	1	ba65111cb7e29341
+jpeg2000/itu-iso/codestreams_profile0/p0_05.j2k	ok	1	594dd6fb5182fc7d
+jpeg2000/itu-iso/codestreams_profile0/p0_07.j2k	ok	1	e573dde023edcf37
+jpeg2000/itu-iso/codestreams_profile0/p0_08.j2k	ok	1	73f63d28f4704863
+jpeg2000/itu-iso/codestreams_profile0/p0_09.j2k	ok	1	48b9b4d58526c62d
+jpeg2000/itu-iso/codestreams_profile0/p0_10.j2k	ok	1	84ad57a340db77d8
+jpeg2000/itu-iso/codestreams_profile0/p0_11.j2k	ok	1	ec63d572c42299d0
+jpeg2000/itu-iso/codestreams_profile0/p0_12.j2k	ok	1	199b1cc99c23d153
+jpeg2000/itu-iso/codestreams_profile0/p0_14.j2k	ok	1	ec6a90d8582efb1d
+jpeg2000/itu-iso/codestreams_profile0/p0_15.j2k	ok	1	d540ea0f4079c71f
+jpeg2000/itu-iso/codestreams_profile0/p0_16.j2k	ok	1	94de7f71d21fb1c6
+jpeg2000/itu-iso/codestreams_profile1/hifi_ht1_02.j2k	ok	1	2688b717a3831109
+jpeg2000/itu-iso/codestreams_profile1/hifi_p1_02.j2k	ok	1	3269c3b4dc8abf84
+jpeg2000/itu-iso/codestreams_profile1/p1_01.j2k	ok	1	4e40a1a4262b8839
+jpeg2000/itu-iso/codestreams_profile1/p1_02.j2k	ok	1	ba65111cb7e29341
+jpeg2000/itu-iso/codestreams_profile1/p1_03.j2k	ok	1	26de3dda453b59e6
+jpeg2000/itu-iso/codestreams_profile1/p1_04.j2k	ok	1	c5e1ad9003bd15c7
+jpeg2000/itu-iso/codestreams_profile1/p1_05.j2k	ok	1	530b089b0e8cad56
+jpeg2000/itu-iso/codestreams_profile1/p1_06.j2k	ok	1	23a8dbf47c6b269c
+jpeg2000/itu-iso/htj2k_bsets_profile0/ds0_ht_01_b11.j2k	ok	1	94de7f71d21fb1c6
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_01_bset/ds0_ht_01_b11.j2k	ok	1	94de7f71d21fb1c6
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_02_bset/ds0_ht_02_b11.j2k	ok	1	8d3521487973a8c4
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_02_bset/ds0_ht_02_b12.j2k	ok	1	70dce180a07f4af6
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_03_bset/ds0_ht_03_b11.j2k	ok	1	8aa9d6f0d0224662
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_03_bset/ds0_ht_03_b14.j2k	ok	1	196b0387c5a65ecf
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_04_bset/ds0_ht_04_b11.j2k	ok	1	b95c78c236ddde70
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_04_bset/ds0_ht_04_b12.j2k	ok	1	ba65111cb7e29341
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_05_bset/ds0_ht_05_b11.j2k	ok	1	c6de883e144783c2
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_05_bset/ds0_ht_05_b12.j2k	ok	1	594dd6fb5182fc7d
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_07_bset/ds0_ht_07_b11.j2k	ok	1	3bfb3e02bbcb1fb4
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_07_bset/ds0_ht_07_b15.j2k	ok	1	183b726ec4b134e9
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_07_bset/ds0_ht_07_b16.j2k	ok	1	e573dde023edcf37
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_08_bset/ds0_ht_08_b11.j2k	ok	1	60d48847b96e44b3
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_08_bset/ds0_ht_08_b15.j2k	ok	1	b0e7521a494810bf
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_08_bset/ds0_ht_08_b16.j2k	ok	1	73f63d28f4704863
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_09_bset/ds0_ht_09_b11.j2k	ok	1	48b9b4d58526c62d
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_10_bset/ds0_ht_10_b11.j2k	ok	1	84ad57a340db77d8
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_11_bset/ds0_ht_11_b10.j2k	ok	1	ec63d572c42299d0
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_12_bset/ds0_ht_12_b11.j2k	ok	1	199b1cc99c23d153
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_14_bset/ds0_ht_14_b11.j2k	ok	1	ec6a90d8582efb1d
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_15_bset/ds0_hm_15_b8.j2k	ok	1	d540ea0f4079c71f
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_15_bset/ds0_ht_15_b11.j2k	ok	1	8aa9d6f0d0224662
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_15_bset/ds0_ht_15_b14.j2k	ok	1	196b0387c5a65ecf
+jpeg2000/itu-iso/htj2k_bsets_profile0/p0_16_bset/ds0_ht_16_b11.j2k	ok	1	94de7f71d21fb1c6
+jpeg2000/itu-iso/htj2k_bsets_profile1/p1_01_bset/ds1_ht_01_b11.j2k	ok	1	0bc916241a8f268c
+jpeg2000/itu-iso/htj2k_bsets_profile1/p1_01_bset/ds1_ht_01_b12.j2k	ok	1	4e40a1a4262b8839
+jpeg2000/itu-iso/htj2k_bsets_profile1/p1_02_bset/ds1_ht_02_b11.j2k	ok	1	a5891a90533b4568
+jpeg2000/itu-iso/htj2k_bsets_profile1/p1_02_bset/ds1_ht_02_b12.j2k	ok	1	ba65111cb7e29341
+jpeg2000/itu-iso/htj2k_bsets_profile1/p1_03_bset/ds1_ht_03_b11.j2k	ok	1	c95548e511d2dc39
+jpeg2000/itu-iso/htj2k_bsets_profile1/p1_03_bset/ds1_ht_03_b12.j2k	ok	1	26de3dda453b59e6
+jpeg2000/itu-iso/htj2k_bsets_profile1/p1_04_bset/ds1_ht_04_b9.j2k	ok	1	c5e1ad9003bd15c7
+jpeg2000/itu-iso/htj2k_bsets_profile1/p1_05_bset/ds1_ht_05_b11.j2k	ok	1	530b089b0e8cad56
+jpeg2000/itu-iso/htj2k_bsets_profile1/p1_06_bset/ds1_ht_06_b11.j2k	ok	1	23a8dbf47c6b269c
+jpegls/128.jls	ok	1	8bb26c12c79aca17
+jpegls/32.jls	ok	1	6fa978819819fe1c
+jpegls/4.jls	ok	1	7d1b89a96f22e741
+jpegls/8.jls	ok	1	8bd9ce12d18d437c
+jpegls/ilv0_rst.jls	ok	1	41cb40c91f367d29
+jpegls/ilv1_rst.jls	ok	1	41cb40c91f367d29
+jpg/12bpp.jpg	ok	1	5916ae3f18d67fc5
+jpg/20242.jpg	ok	1	70f0ec682f12215e
+jpg/Landscape_5.jpg	ok	1	37c7a3aa44abac3a
+jpg/george-insect-rgb-baseline.jpg	ok	1	eba7d540c0c06b7d
+jpg/george-insect-rgb-progressive.jpg	ok	1	83c65e19eed349e1
+jpg/george-insect-rgb-xyb.jpg	ok	1	5618a732af6f46bd
+jpg/jpg-8930-1.jpg	ok	1	2fdd9e6647c684e8
+jpg/jpg-8930-2.jpg	ok	1	5e24ee121164bdf9
+jpg/jpg-8930-3.jpg	ok	1	0efe7dcdd24c773e
+jpg/jpg-8930-4.jpg	ok	1	747bddc0a2b3984e
+jpg/jpg-8930-5.jpg	ok	1	d715d8853c9293da
+jpg/ticket267.jpg	ok	1	ad4c5737b4f580fd
+jv/intro.jv	ok	8	0aa9eaf4eaa82120
+jxl/belgium.jxl	error		
+jxl/icos4d.jxl	error		
+jxl/l.jxl	error		
+jxl/lenna-256.jxl	error		
+jxl/newton.jxl	error		
+jxl/orange.jxl	error		
+jxs/lena.jxs	error		
+kega/kgv1.avi	ok	600	3b6c6305fb60e1f6
+kvag/credits_cut.vag	ok	27	3da910fbb8817b8f
+kvag/mull1_cut.vag	ok	14	9c299798574514bd
+lagarith/lag-rgb24.avi	ok	4	8977f42ebba395fa
+lagarith/lag-rgb32.avi	ok	25	1f687b0f294be2d4
+lagarith/lag-yuy2.avi	ok	1	11af73fc97ee655e
+lagarith/lag-yv12.avi	ok	2	7977e0853c906f6f
+lagarith/lagarith-1.3.27-black-frames-and-off-by-ones.avi	ok	3	0853299100eb968c
+lagarith/lagarith-red.avi	ok	25	4fbac3ae60176642
+lcevc/L_AV1_854x480p_8bit8bit_2D_dd.mkv	error		
+lcevc/L_H264_640x360p_8bit8bit_2D_dd.ts	ok	30	00aae36bdd225f31
+lcevc/L_H264_640x360p_8bit8bit_2D_dd_dualTrack.ts	ok	30	00aae36bdd225f31
+lcevc/L_HEVC_640x360p_8bit8bit_2D_dd.ts	ok	30	ee6fab0c07137d42
+lcevc/L_HEVC_640x360p_8bit8bit_2D_dd_dualTrack.ts	ok	30	6097577fa6e5765a
+lcevc/L_VVC_640x360p_8bit8bit_2D_dd.ts	ok	30	a26d6e444f95aaaf
+lcevc/L_VVC_640x360p_8bit8bit_2D_dd_dualTrack.ts	ok	30	4eb53849881ae467
+lcl/mszh-1frame.avi	ok	1	8ac4be6f0fbe7cd7
+lcl/zlib-1frame.avi	ok	1	8ac4be6f0fbe7cd7
+lead/BeforeEmboss1.avi	ok	1	8c434b956f9a6973
+lead/DaDa_CMP1.avi	ok	1	857469a059df646f
+lead/lead_0x0.avi	ok	1	5ef738502ea3af79
+lead/version320x240i1.avi	ok	1	a42c06d38bf6ca3d
+lena.pnm	ok	1	e1197d664746f83e
+lmlm4/LMLM4_CIFat30fps.divx	ok	358	186f6aa5f3af4362
+loco/pig-loco-0.avi	ok	3	3119e7fd99a0e211
+loco/pig-loco-rgb.avi	ok	5	de490ad1f73a7f01
+lossless-audio/Mega_Weird_Audio_Test_24bit.wma	ok	9	54d45897c34fd876
+lossless-audio/NoLegacy-cut.ape	ok	3	e27e6dccb9f8eeef
+lossless-audio/als_00_2ch48k16b.mp4	ok	118	8085f7d1b19354ab
+lossless-audio/als_01_2ch48k16b.mp4	ok	30	d66dda29fda41e6d
+lossless-audio/als_02_2ch48k16b.mp4	ok	118	8085f7d1b19354ab
+lossless-audio/als_03_2ch48k16b.mp4	ok	118	8085f7d1b19354ab
+lossless-audio/als_04_2ch48k16b.mp4	ok	118	8085f7d1b19354ab
+lossless-audio/als_05_2ch48k16b.mp4	ok	118	8085f7d1b19354ab
+lossless-audio/als_07_2ch192k32bF.mp4	ok	118	27980572d88a6068
+lossless-audio/als_09_512ch2k16b.mp4	ok	1	1c073dd8691676a0
+lossless-audio/encrypted.tta	error		
+lossless-audio/g2_24bit.wma	ok	5	877530154fef1697
+lossless-audio/inside.m4a	ok	55	0269bd343a4ef446
+lossless-audio/inside.tta	ok	5	94e6cbd936dec88a
+lossless-audio/luckynight-mac380-c2000.ape	ok	15	e1b140eb578e587b
+lossless-audio/luckynight-mac380-c4000.ape	ok	2	203efc0149c18c90
+lossless-audio/luckynight-mac388-c2000.ape	ok	16	731cbda77e11b831
+lossless-audio/luckynight-mac388-c4000.ape	ok	3	79d5e11151af59a3
+lossless-audio/luckynight-mac389b1-c2000.ape	ok	16	8812f6979b60b84d
+lossless-audio/luckynight-mac389b1-c4000.ape	ok	3	79d5e11151af59a3
+lossless-audio/luckynight-mac391b1-c2000.ape	ok	2	203efc0149c18c90
+lossless-audio/luckynight-mac391b1-c4000.ape	ok	2	203efc0149c18c90
+lossless-audio/luckynight-mac392b2-c2000.ape	ok	2	203efc0149c18c90
+lossless-audio/luckynight-mac392b2-c4000.ape	ok	2	203efc0149c18c90
+lossless-audio/luckynight-mac394b1-c2000.ape	ok	32	9489c8d8ebd2fd55
+lossless-audio/luckynight-mac394b1-c4000.ape	ok	32	9489c8d8ebd2fd55
+lossless-audio/luckynight-partial.ape	ok	48	0657f8a94e58cd66
+lossless-audio/luckynight-partial.mlp	ok	5513	707981d8742d537d
+lossless-audio/luckynight-partial.osq	ok	862	7481ecbd019b70d7
+lossless-audio/luckynight-partial.rka	ok	7	858b392afe055437
+lossless-audio/luckynight-partial.rmvb	ok	76	72cdc4c1c647be7a
+lossless-audio/luckynight-partial.shn	ok	862	4f4b99fb42c5c6ff
+lossless-audio/luckynight-partial.tak	ok	20	0c70042b0b4bb38d
+lossless-audio/luckynight-partial.tta	ok	5	a6a2083d92a5a63c
+lossless-audio/luckynight-partial.wma	ok	106	13807073222a1cf9
+lossless-audio/luckynight-partial.wv	ok	10	66fff0e7721b4c7c
+lossless-audio/master_audio_2.0_24bit.wma	ok	45	eeab69f72e3bbcd9
+lossless-audio/truehd_5.1.raw	ok	3410	ae3166094eaefef3
+lscr/lscr_compr9_short.avi	ok	16	2157259d5853c135
+magy/magy_rgb_median.avi	ok	1	c07590e2309be786
+magy/magy_rgba_gradient.avi	ok	1	556daf3a0b8dc860
+magy/magy_yuv400_gradient_interlaced.avi	ok	1	89a4998caed415b1
+magy/magy_yuv420_median.avi	ok	1	8f77de3e40aeea66
+magy/magy_yuv422_median_interlaced.avi	ok	1	8149bf4ede6e1969
+magy/magy_yuv4444_left_interlaced.avi	ok	1	2189bf0417e5be7d
+magy/magy_yuv444_left.avi	ok	1	bf1ce432bc2a62b3
+maxis-xa/SC2KBUG.XA	ok	3938	ca4d393423ac2225
+mimic/mimic2-womanloveffmpeg.cam	ok	8	93f772a3c7ee6fcd
+mjpeg/mjpeg_field_order.avi	ok	3	912981526730745d
+mjpegb/media100.mov	ok	1	0dbac538fa3a9e40
+mjpegb/mjpegb_part.mov	ok	10	e5169111b2d0da27
+mkv/1242-small.mkv	ok	36	3361ef83876a0ae8
+mkv/codec_delay_opus.mkv	ok	52	0c268364b64f2b06
+mkv/dovi-p7-hvce.mkv	ok	1	d3598082432b04d0
+mkv/flac_channel_layouts.mka	ok	12	f42b38fe6d8853f8
+mkv/h264_tta_undecodable.mkv	error		
+mkv/hdr10_plus_vp9_sample.webm	ok	1	2ab8bbe15d603c0c
+mkv/hdr10tags-both.mkv	ok	10	7048502bd252fa94
+mkv/lzo.mka	ok	4	423c42810fad1778
+mkv/prores_bz2.mkv	ok	2	c27924e9d524d161
+mkv/prores_zlib.mkv	ok	2	58891ca4b9a89ac3
+mkv/spherical.mkv	ok	120	5ef9f5c8498791b2
+mkv/subtitle_zlib.mks	error		
+mkv/test7_cut.mkv	ok	215	c30a91d3c09e32e2
+mkv/tts10.mkv	error		
+mkv/wavpack_missing_codecprivate.mka	ok	2	1447775dd882c42d
+mkv/xiph_lacing.mka	ok	83	7b47339a4774525f
+mkv/zero_length_block.mks	error		
+mlv/M19-0333-cut.MLV	ok	1	9a6ff4a0ffe21926
+motion-pixels/INTRO-partial.MVI	ok	139	5f8677c6bf1f2de4
+mov/440hz-10ms.m4a	ok	1	13a206ffd293c728
+mov/aac-2048-priming.mov	ok	215	577115456732c856
+mov/amve.mov	ok	24	a231d4def8b4c1a4
+mov/buck480p30_na.mp4	ok	150	607c0633749f96b2
+mov/displaymatrix.mov	ok	33	24c0d716d1b23ad8
+mov/dovi-p5.mp4	ok	10	5a9a2d9a686a0ce1
+mov/dovi-p7-hvce.mp4	ok	1	e6a3d3efae37cbd1
+mov/dovi-p7.mp4	ok	9	9cbbafd37bbfde1e
+mov/dovi-p81.mp4	ok	10	5a9a2d9a686a0ce1
+mov/elst_ends_betn_b_and_i.mp4	ok	24	2f07bbabe01485ff
+mov/empty_edit_5s.mp4	ok	50	
+mov/extended_atom_size_probe	ok	1	e131769898b185f8
+mov/fake-gp-media-with-real-gpmf.mp4	ok	125	9c342d5868c05de5
+mov/faststart-4gb-overflow.mov	error		
+mov/fcp_export8-236.mov	ok	12	1db3feb997e13eb1
+mov/frag_overlap.mp4	ok	96	a2651caad2a903df
+mov/invalid_elst_entry_count.mov	ok	48	0476c7cdfec8c314
+mov/mov-1elist-1ctts.mov	ok	48	d37c99696db03337
+mov/mov-1elist-ends-last-bframe.mov	ok	47	c83d783a2f8341d8
+mov/mov-1elist-noctts.mov	ok	48	d37c99696db03337
+mov/mov-2elist-elist1-ends-bframe.mov	ok	42	ace767aeb33342fd
+mov/mov-3elist-1ctts.mov	ok	48	d37c99696db03337
+mov/mov-3elist-encrypted.mov	error		
+mov/mov-3elist.mov	ok	48	e89751700a5dcf32
+mov/mov-elist-starts-ctts-2ndsample.mov	ok	48	c1b6d73ed0a18048
+mov/mov-frag-encrypted.mp4	ok	48	028d2aafe1fa467e
+mov/mov-piff-cenc-hybrid.mp4	ok	16	3e5fb8b1af75eaec
+mov/mov-piff-encrypted.mp4	ok	16	3e5fb8b1af75eaec
+mov/mov-t35-cdsc-track.mp4	error		
+mov/mov-t35-rndr-track.mp4	error		
+mov/mov-tenc-only-encrypted.mp4	error		
+mov/mov_alpha_premult.mov	ok	1	4edf4a7e9a3d9934
+mov/mov_alpha_straight.mov	ok	1	99116973c1872d57
+mov/mov_ibi_elst_starts_b.mov	ok	24	b2dfb22683a67e3a
+mov/mov_neg_first_pts_discard.mov	ok	15	a0a4648712adac87
+mov/mov_neg_first_pts_discard_vorbis.mp4	ok	216	f873a6e167801527
+mov/mov_stream_shorter_than_movie.mov	ok	72	7f44d510f10c034c
+mov/moviedispmat.mp4	ok	25	091d87682ab25655
+mov/mp4-init-nonkeyframe.mp4	ok	200	dd97b6486753cd00
+mov/mp4-with-mov-in24-ver.mp4	error		
+mov/mpegh_layout16.mp4	error		
+mov/spherical.mov	ok	120	5ef9f5c8498791b2
+mov/test_iibbibb.mp4	ok	5	506b12aa8dec71bb
+mov/test_iibbibb_neg_ctts.mp4	ok	5	506b12aa8dec71bb
+mov/vfr-7-12-1-sequence.mp4	ok	1	5aa047db665f1156
+mov/white_zombie_scrunch-part.mov	ok	65	626a02bb4bd89c14
+mp3-conformance/compl.bit	ok	209	ba2d508bf4265773
+mp3-conformance/compl.f32	error		
+mp3-conformance/compl.pcm	error		
+mp3-conformance/compl_2.pcm	error		
+mp3-conformance/he_32khz.bit	ok	139	2f58ae931fe7fc9e
+mp3-conformance/he_32khz.f32	error		
+mp3-conformance/he_32khz.pcm	error		
+mp3-conformance/he_44khz.bit	ok	192	2ed1cb99553669c7
+mp3-conformance/he_44khz.f32	error		
+mp3-conformance/he_44khz.pcm	error		
+mp3-conformance/he_48khz.bit	ok	150	71cbabdf507f281a
+mp3-conformance/he_48khz.f32	error		
+mp3-conformance/he_48khz.pcm	error		
+mp3-conformance/he_free.bit	error		
+mp3-conformance/he_free.pcm	error		
+mp3-conformance/he_mode.bit	ok	128	63453e96f9b5479d
+mp3-conformance/he_mode.pcm	error		
+mp3-conformance/hecommon.bit	ok	30	9f62e63297d58283
+mp3-conformance/hecommon.f32	error		
+mp3-conformance/hecommon.pcm	error		
+mp3-conformance/si.bit	ok	118	8cf1e8cfe684aa4e
+mp3-conformance/si.f32	error		
+mp3-conformance/si.pcm	error		
+mp3-conformance/si_block.bit	ok	64	fc2bc4ae7e6717ac
+mp3-conformance/si_block.f32	error		
+mp3-conformance/si_block.pcm	error		
+mp3-conformance/si_huff.bit	ok	75	27c5763cde2f70a5
+mp3-conformance/si_huff.pcm	error		
+mp3-conformance/sin1k0db.bit	ok	192	54c37dc9246d3795
+mp3-conformance/sin1k0db.pcm	error		
+mpeg2/dvd_single_frame.vob	ok	1	37b43f837489d6c9
+mpeg2/dvd_still_frame.vob	ok	158	521c56b26fe59f04
+mpeg2/hhi_burst_422_short.bits	ok	4	369f25fb20bbf61f
+mpeg2/matrixbench_mpeg2.lq1.mpg	ok	25	7954809d7191ca35
+mpeg2/mpeg2_field_encoding.ts	ok	31	35c1786f225cba8b
+mpeg2/sony-ct3.bs	ok	7	3e0eb1722b441384
+mpeg2/t.mpg	ok	317	e36537a2ce3a058a
+mpeg2/tcela-6.bits	ok	4	d6da25774ba6859a
+mpeg2/xdcam8mp2-1s_small.ts	ok	60	00f594664a9e7b4b
+mpeg4/demo.m4v	ok	25	06ad13a84fdd7559
+mpeg4/fragmented.mp4	ok	216	f8655f1a0e2ca12d
+mpeg4/mpeg4_sstp_dpcm.m4v	ok	1	2b94de4490de5bd9
+mpeg4/packed_bframes.avi	ok	15	b54ccab9ca6d6f82
+mpeg4/resize_down-down.h263	ok	125	f0dc2946cf0134f9
+mpeg4/resize_down-up.h263	ok	125	79f549376729376c
+mpeg4/resize_up-down.h263	ok	125	5a73ae3c8e6dfa22
+mpeg4/resize_up-up.h263	ok	125	bc9e5d4fe2a351c0
+mpeg4/xvid_vlc_trac7411.h263	ok	20	91fcdab524b7efd2
+mpegaudio/extra_overread.f32	error		
+mpegaudio/extra_overread.mp3	ok	192	d5eff1707164e2a0
+mpegaudio/extra_overread.pcm	error		
+mpegaudio/packed_maindata.mp3.mp4	ok	192	ffb2ebd1dcf42a2b
+mpegh3da/mpegh_config_change_cicp_2_14_6_lc_baseline_compatible_32kbps.mp4	error		
+mpegps/pcm_aud.mpg	ok	44	076f599f1a73a203
+mpegts/dovi-p7.ts	ok	10	394a583d560ed6d3
+mpegts/h264small.ts	ok	74	02e60eb356c27036
+mpegts/id3.ts	error		
+mpegts/loewe.ts	ok	22	eeda5f0e1e6145db
+mpegts/mpegts_sdt_data_stream.ts	ok	100	9189565cb18b593b
+mpegts/pmtchange.ts	error		
+msmpeg4v1/mpg4.avi	ok	50	7a036c2e2cf37545
+msnsiren/msnsiren2.pcm	error		
+msnsiren/msnsiren2.wav	ok	204	1502613023ccca23
+msrle/Search-RLE.avi	ok	29	53180c343f3e9468
+msrle/clock.avi	ok	172	2aad20bd39cca1fe
+mss1/screen_codec.wmv	ok	82	12a9a25e9f718f96
+mss2/mss2_2.wmv	ok	2	0930052dff8659ad
+mss2/msscreencodec.wmv	ok	174	04c9a03502b1bb3f
+mss2/rle555.wmv	ok	2	861fe00d5fa5c444
+mss2/rle555s.wmv	ok	2	861fe00d5fa5c444
+mss2/rlepal.wmv	ok	2	f20a26d3700c3e7c
+mss2/rlepals.wmv	ok	2	f20a26d3700c3e7c
+mts2/ScreenCapture.xesc	ok	74	67562324f06a7dd1
+mts2/sample.xesc	ok	17	8c1e4093f27603ff
+mtv/comedian_auto-partial.mtv	ok	135	1149a806cba813ae
+musepack/inside-mp7.mpc	ok	192	1e06ec56167bd316
+musepack/inside-mp7.pcm	error		
+musepack/inside-mp8.mpc	ok	192	3f7f08abbd1091dc
+musepack/inside-mp8.pcm	error		
+mv/12345.mv	ok	120	48286b336f83c59c
+mv/pet-rle.movie	ok	52	33211f315efefa6a
+mv/posture.mv	ok	50	b99a2c267934e0ae
+mxf/Avid-00005.mxf	ok	50	11eaefa912cb7862
+mxf/C0023S01.mxf	ok	97	
+mxf/Meridian-Apple_ProResProxy-HDR10.mxf	ok	10	bf1dfa72dc275943
+mxf/Sony-00001.mxf	ok	8	149dd679ee66d4d9
+mxf/multiple_components.mxf	ok	6	fcdc262b4ffdda5b
+mxf/omneon_8.3.0.0_xdcam_startc_footer.mxf	ok	36	53ea93068ccf3b26
+mxf/opatom_essencegroup_alpha_raw.mxf	ok	1	9328e11cbcd2368d
+mxf/opatom_missing_index.mxf	ok	3	cfff535a62363178
+mxf/track_01_v02.mxf	ok	10	406af9791c03d81e
+mxf/track_02_a01.mxf	ok	12	3d78790cb70f1506
+mxpeg/m1.mxg	ok	31	4dc236a2e787d2cc
+nc-camera/nc-sample-partial	ok	91	5c135b9a47577895
+nellymoser/nellymoser-discont-async-v2.pcm	error		
+nellymoser/nellymoser-discont-async-v3.pcm	error		
+nellymoser/nellymoser-discont-async.pcm	error		
+nellymoser/nellymoser-discont.flv	ok	120	997b190e36f6670a
+nellymoser/nellymoser-discont.pcm	error		
+nellymoser/nellymoser.flv	ok	174	17fd343302eb0a3a
+nellymoser/nellymoser.pcm	error		
+nistsphere/nist-ulaw.nist	ok	19	577551f8b2d7c802
+nsv/witchblade-51kbps.nsv	ok	143	4bd331840c0d2296
+nuv/Today.nuv	ok	26	90f2f0cc1ac0c3e8
+nuv/rtjpeg_frameheader.nuv	ok	160	21e1342300d1ba29
+ogg-flac/chained-meta.ogg	ok	4	607c3e6d2af0e093
+ogg-opus/chained-meta.ogg	ok	12	199d86af2edf5fb3
+ogg-vorbis/chained-meta.ogg	ok	5	528d614f9e94fbe4
+ogg-vorbis/tos.ogg	ok	233	f7861e797c44ab04
+ogg/bear.ogv	ok	89	6648b94f6cf25dab
+ogg/empty_theora_packets.ogv	ok	8	7bf69231cc4130f1
+ogg/intro-partial.opus	ok	41	3a2eac5db462a993
+ogg/videotest.ogv	ok	70	83e18924550ecc5c
+oki/test.wav	ok	54	ec9c71fe0065d775
+oma/01-Untitled-partial.oma	ok	216	1d422f0cfad866eb
+opus/silk-lbrr-mono.dec	error		
+opus/silk-lbrr-mono.mka	ok	47	aa8d40ba413ea1af
+opus/silk-lbrr.dec	error		
+opus/silk-lbrr.mka	ok	50	ee6522f960516edb
+opus/test-8-7.1.opus-small.ts	ok	250	3b2c741b6b7f107b
+opus/testvector01.dec	error		
+opus/testvector01.mka	ok	100	cfbfc5e316194ea4
+opus/testvector02.dec	ok	268	baa3495f51a47056
+opus/testvector02.mka	ok	99	da0b6c5f769ea529
+opus/testvector03.dec	ok	268	2e5ffda0d5d9e747
+opus/testvector03.mka	ok	103	806b40e8807ec94e
+opus/testvector04.dec	ok	268	8a0c98aa2ced116e
+opus/testvector04.mka	ok	97	e84ec2efa25ed59f
+opus/testvector05.dec	ok	268	fe67d78e17ce8f83
+opus/testvector05.mka	ok	250	d70922096f774713
+opus/testvector05_v2.dec	ok	268	839d1994143bf4b1
+opus/testvector06.dec	ok	268	55e1703324746efa
+opus/testvector06.mka	ok	250	954412ad90765489
+opus/testvector06_v2.dec	ok	268	411174e2c33771a7
+opus/testvector07.dec	ok	268	4ea80e91c56ceb48
+opus/testvector07.mka	ok	356	f34ec51f7695ef37
+opus/testvector08.dec	error		
+opus/testvector08.mka	ok	283	da2bb9d5c187f28d
+opus/testvector09.dec	error		
+opus/testvector09.mka	ok	278	419c9e415c94c447
+opus/testvector10.dec	error		
+opus/testvector10.mka	ok	202	e9aba167db6b72a6
+opus/testvector11.dec	error		
+opus/testvector11.mka	ok	90	49258c125ab2ad82
+opus/testvector12.dec	ok	268	808c52dd504be334
+opus/testvector12.mka	ok	250	54dc5f51b0a7398c
+opus/tron.6ch.tinypkts.dec	error		
+opus/tron.6ch.tinypkts.mka	ok	1529	1dddb91f28087a74
+paf/hod1-partial.paf	ok	52	e76985748385f7ad
+pcm-dvd/coolitnow-partial.vob	ok	140	d05178d99e7fc2af
+pcm-dvda/pcm_dvda-96k24bit.aob	error		
+pictor/MFISH.PIC	ok	1	3d163d9753f09c8a
+pixlet/pixlet_rgb.mov	ok	1	34b2f6f1a2aa48e8
+pmp/demo.pmp	ok	150	9e8a33c3e1011fa8
+png1/55c99e750a5fd6_50314226.png	ok	1	5a08e4464f39578c
+png1/corepng-partial.avi	ok	37	056d68db653832e5
+png1/feed_4x_concat.png	ok	4	a3b44baf89ce1697
+png1/lena-gray16.png	ok	1	930d0ac462d5efc1
+png1/lena-gray8.png	ok	1	83e3de085326159d
+png1/lena-int_rgb24.png	ok	1	051086197469ac2d
+png1/lena-rgb24.png	ok	1	54e1692b3e500292
+png1/lena-rgb48.png	ok	1	6fb4347def6cf680
+png1/lena-rgba.png	ok	1	44fcbb1f5f80168f
+png1/lena-rgba64.png	ok	1	1d8887ed6906cb07
+png1/lena-ya16.png	ok	1	0ac7e6ded126d1b4
+png1/lena-ya8.png	ok	1	1d69d722fd18e0fd
+pp_bnk/GD-cut.5c	ok	2	0f7c3d79638f2ea7
+pp_bnk/MOGODON2-cut.44c	ok	12	9aaaa69e85df65dc
+pp_bnk/VIDEOMOD-cut.11c	ok	4	253541099d7206a8
+pp_bnk/VIDEOMOD-trunc-h2.11c	ok	4	253541099d7206a8
+pp_bnk/VIDEOMOD-trunc-t1.11c	ok	4	f32523da426c809f
+pp_bnk/VIDEOMOD-trunc-t2.11c	ok	4	253541099d7206a8
+pp_bnk/VIDEOMOD-trunc-t2a.11c	ok	4	253541099d7206a8
+probe-format/codec-dts-in-wav	ok	14	2f0687e7d2c527c0
+probe-format/codec-trac11581	ok	6	df27b3f11df1c5bd
+probe-format/mp3-with-art	ok	9	a82d90bfe05d10b1
+probe-format/mpegts-png-prefix	ok	5	2011a9f219550bb8
+probe-format/roundup1383	ok	192	078a98d203700d11
+probe-format/roundup1414	ok	127	7ac4f1c55e62b102
+probe-format/roundup2015	ok	2	ae184ffce7301b5d
+probe-format/roundup997	ok	12	0ca84f1c82280de8
+probe-format/tiff-not-mpegts	error		
+prores/Sequence_1-Apple_ProRes_422.mov	ok	2	8e2b208e86b1e4cf
+prores/Sequence_1-Apple_ProRes_422_HQ.mov	ok	2	bba1991c8126f641
+prores/Sequence_1-Apple_ProRes_422_LT.mov	ok	2	65cffdb54f01d835
+prores/Sequence_1-Apple_ProRes_422_Proxy.mov	ok	2	6ec935e2c21dfd08
+prores/Sequence_1-Apple_ProRes_with_Alpha.mov	ok	2	e27ea873b8b69fae
+prores/gray.mov	ok	5	1dacf7e8e1b7dd7b
+prores/prores4444_with_transparency.mov	ok	3	0f215c0b19ff09f1
+psd/duotone-color.psd	ok	1	a7c6ad547eee50dc
+psd/lena-127x127_rgb24.psd	ok	1	49442e44e10e7183
+psd/lena-256c.psd	ok	1	523f6f454281d417
+psd/lena-bitmap.psd	ok	1	88a28447434cbb85
+psd/lena-gray16.psd	ok	1	fac131ba792eb4e7
+psd/lena-gray8.psd	ok	1	8b74f8ac70e43731
+psd/lena-rgb24.psd	ok	1	bff94a305cb18357
+psd/lena-rgb48.psd	ok	1	c5b114347a786bc9
+psd/lena-rgb_rle_127x127_16b.psd	ok	1	27fbab8d2074c465
+psd/lena-rgb_rle_127x127_8b.psd	ok	1	dc92f7edb26a4133
+psd/lena-rgba.psd	ok	1	b9671870edd81b82
+psd/lena-rgba64.psd	ok	1	9dcf646029d277e7
+psd/lena-rgba_rle_128x128_8b.psd	ok	1	fe916c8ccb711e29
+psd/lena-rgbxx.psd	ok	1	bff94a305cb18357
+psd/lena-ya16.psd	ok	1	477c27bbaeb62f31
+psd/lena-ya8.psd	ok	1	e46f4cdebd4feba9
+psx-str/abc000_cut.str	ok	96	3c9e9b5cc9c84a41
+psx-str/descent-partial.str	ok	169	65c4136851aa3b5b
+ptx/_113kw_pic.ptx	ok	1	21675918998cab5c
+pva/PVA_test-partial.pva	ok	121	6937c74939371d74
+qcp/0036580847.QCP	ok	250	75cfc5ce7dba4685
+qcp/0036580847.pcm	error		
+qcp/evrc.pcm	error		
+qcp/evrc.qcp	ok	220	8d989ca5dcf78160
+qoa/banjo_48_2_303.qoa	ok	30	8334161c52bec66c
+qoa/coin_48_1_152.qoa	ok	8	ce6a1d020fbc82ab
+qoa/vibra_44_2_278.qoa	ok	44	6669a8bc76d5afb4
+qpeg/Clock.avi	ok	200	dcc21829e2a21656
+qt-surge-suite/surge-1-16-B-alaw.mov	ok	220	868fbaee8d300ba8
+qt-surge-suite/surge-1-16-B-ima4.mov	ok	3446	dc326da8a4760983
+qt-surge-suite/surge-1-16-B-ulaw.mov	ok	220	24fbbf6ddb8b52a9
+qt-surge-suite/surge-1-8-MAC3.mov	ok	220	e0889c5cc3f7ccd0
+qt-surge-suite/surge-1-8-MAC6.mov	ok	220	7bf9383864f9fd0c
+qt-surge-suite/surge-1-8-raw.mov	ok	220	3573d2e96bf09bc7
+qt-surge-suite/surge-2-16-B-QDM2.mov	ok	54	c6fc781ed5df6b5c
+qt-surge-suite/surge-2-16-B-QDM2.pcm	error		
+qt-surge-suite/surge-2-16-B-alaw.mov	ok	220	f35b21318a30d6e8
+qt-surge-suite/surge-2-16-B-ima4.mov	ok	3446	8e48ed288b986faf
+qt-surge-suite/surge-2-16-B-twos.mov	ok	230	fac086cf480fe00e
+qt-surge-suite/surge-2-16-B-ulaw.mov	ok	220	22858c0f50d32e53
+qt-surge-suite/surge-2-16-L-ms02.mov	ok	904	7df957b3ad560087
+qt-surge-suite/surge-2-16-L-ms11.mov	ok	437	6a59cc3d2b5e6126
+qt-surge-suite/surge-2-16-L-sowt.mov	ok	220	14b1713e422e4d9a
+qt-surge-suite/surge-2-8-MAC3.mov	ok	220	b2cbe739671920eb
+qt-surge-suite/surge-2-8-MAC6.mov	ok	220	fb1b54be5491596e
+qt-surge-suite/surge-2-8-raw.mov	ok	220	4bf03408f8e0467c
+qtrle/Animation-16Greys.mov	ok	107	55f2f6e9944a9cd0
+qtrle/Animation-4Greys.mov	ok	107	e2fde66f42c04f2a
+qtrle/Animation-Monochrome.mov	ok	107	6a3b286564995c8a
+qtrle/aletrek-rle.mov	ok	34	07fcd1e898231c14
+qtrle/apple-animation-variable-fps-bug.mov	ok	5	32a298da6af333b1
+qtrle/criticalpath-credits.mov	ok	185	baa27cefb9621de1
+qtrle/mr-cork-rle.mov	ok	75	70c67b7b6314d952
+qtrle/ultra_demo_720_480_32bpp_rle.mov	ok	26	95605088953afdc8
+quickdraw/Airplane.mov	ok	12	a925217c4aad8a63
+quickdraw/TRU256.PCT	ok	1	460e2814af24f931
+r210/r210.avi	ok	3	ba79725c61ca3257
+r3d/4MB-sample.r3d	ok	4	f8a623e78bd803d6
+real/G2_with_SVT_320_240.rm	ok	75	97aa5afbc0e4771f
+real/ra3_in_rm_file.rm	ok	250	7fe53a46c8aa74cb
+real/ra_288.pcm	error		
+real/ra_288.rm	ok	250	e8e908c23e9f3609
+real/ra_cook.pcm	error		
+real/ra_cook.rm	ok	214	72fd55ed80aa9e30
+real/rv30.rm	ok	267	43559f7fc9409b8a
+real/spygames-2MB.rmvb	ok	334	5804bd79e8747d9e
+realaudio/RA5.0_16kbps_voice_wideband.ra	ok	500	2d261157baf272ff
+realaudio/ra3.ra	ok	50	eb8d837424500a89
+realaudio/ra4-288.ra	ok	72	3544f8c0ad8f71e3
+realaudio/ra4_288.pcm	error		
+realaudio/ra4_288.ra	ok	72	3544f8c0ad8f71e3
+redspark/jingle04_partial.rsd	ok	1760	933bd7cfa4f8d132
+rhetorex/rhetorex-mono-4bit-8000.wav	error		
+rl2/Z4915300.RL2	ok	95	0daa68e3fcb72838
+rpl/ESCAPE.RPL	ok	104	7eba65fdeefa7c28
+rpl/landing.rpl	ok	150	c2576b49adad41ea
+rpza/rpza2.mov	ok	75	1d0e25c0f67e4faa
+rscc/16bpp_555.avi	ok	15	b325b13506a55ba7
+rscc/24bpp.avi	ok	1	9dccdeb5dc43710d
+rscc/32bpp.avi	ok	8	09c52682bdc729f9
+rscc/8bpp.avi	ok	1	89413d681174c66a
+rscc/pip.avi	ok	5	ddc86b1c25b328d7
+rsd/hit_run_partial.rsd	ok	1000	0a915a37aac5909e
+rsd/hum01_partial.rsd	ok	3	b07af04ee019c677
+rt21/ISKATE.AVI	ok	151	b6d352936c6c0ac6
+rt21/VPAR0026.AVI	ok	75	0ba23d94a5889519
+rv60/test512x512.rmhd	ok	4	e1fcb5efc652b321
+rv60/test72x72.rmhd	ok	35	0f2ff42c72701eca
+sanyo/sanyo-mono-3bit-8000.wav	ok	31	777b47c54b5cf8de
+sanyo/sanyo-mono-4bit-8000.wav	ok	41	813953091889a4a4
+sanyo/sanyo-mono-5bit-8000.wav	ok	52	7a05ee4ededfad68
+sdr/am.sdr	error		
+sdr/fm.sdr	error		
+sgi/lena_gray.sgi	ok	1	14cb3f8cb1ae1458
+sgi/lena_gray16.sgi	ok	1	e606e4717483b1c1
+sgi/lena_rgb24.sgi	ok	1	0ee5935474a713f2
+sgi/lena_rgb48.sgi	ok	1	bd334825bcdbe199
+sgi/lena_rgba.sgi	ok	1	bba4f6599c40f862
+sgi/lena_rgba64.sgi	ok	1	76f7b15c4e18880c
+sgi/libav_gray16.sgi	ok	1	4a08c4c0096a5ed6
+sgi/libav_gray16_rle.sgi	ok	1	915bf38ae8af210d
+sgi/libav_gray8.sgi	ok	1	9e50c717175a8703
+sgi/libav_gray8_rle.sgi	ok	1	9e50c717175a8703
+sgi/libav_rgb24.sgi	ok	1	8725656b5589e53b
+sgi/libav_rgb24_rle.sgi	ok	1	59b696864bcc0da4
+sgi/libav_rgb48.sgi	ok	1	33d14403695d42d6
+sgi/libav_rgb48_rle.sgi	ok	1	02be29b91a4314c7
+sgi/libav_rgba.sgi	ok	1	932c12fad8d51030
+sgi/libav_rgba64.sgi	ok	1	afd2e9d4aa9b8856
+sgi/libav_rgba64_rle.sgi	ok	1	6c3f4eb742e81b93
+sgi/libav_rgba_rle.sgi	ok	1	932c12fad8d51030
+sgi/maya_rgba64_rle.sgi	ok	1	4040dce9ec6b9c07
+sgi/uvmap_rgb24_rle.sgi	ok	1	59b696864bcc0da4
+sgi/uvmap_rgb48_rle.sgi	ok	1	02be29b91a4314c7
+sgi/uvmap_rle_rgb24.sgi	ok	1	59b696864bcc0da4
+sgi/uvmap_rle_rgb48.sgi	ok	1	02be29b91a4314c7
+sipr/sipr_16k.pcm	error		
+sipr/sipr_16k.rm	ok	506	6fae7ecf7ff55490
+sipr/sipr_5k0.pcm	error		
+sipr/sipr_5k0.rm	ok	104	ca774c1ee06a06f2
+sipr/sipr_6k5.pcm	error		
+sipr/sipr_6k5.rm	ok	214	0e1843366902d7e5
+sipr/sipr_8k5.pcm	error		
+sipr/sipr_8k5.rm	ok	317	f55a1783b010827b
+smacker/wetlogo.smk	ok	127	917f5c7ba3f13581
+smc/cass_schi.qt	ok	50	27ec51921ab961e2
+smjpeg/scenwin.mjpg	ok	261	a73d58151b15521b
+smush/ronin_part.znm	ok	31	affc8e31f92a902c
+smv/clock.smv	ok	33	d2c8dc2279a9af8a
+sol/lsl7sample.sol	ok	54	09130eaf3728b821
+sp5x/sp5x_problem.avi	ok	19	74608127ece40d48
+speedhq/progressive.shq2	error		
+speedhq/singlefield.shq2	error		
+spv1/16bpp_555.avi	ok	8	93545bbe36760aa8
+spv1/24bpp.avi	ok	10	3febec958e35b90c
+spv1/32bpp.avi	ok	4	a42821c4871e07bf
+spv1/bunny.avi	ok	4	eca758d8a6e95aba
+sub/1ededcbd7b.ass	error		
+sub/AQTitle_capability_tester.aqt	error		
+sub/Closedcaption_rollup.m2v	ok	135	46ef09658418c044
+sub/JACOsub_capability_tester.jss	error		
+sub/MPSub_capability_tester.sub	error		
+sub/MPSub_capability_tester_frames.sub	error		
+sub/MicroDVD_capability_tester.srt	error		
+sub/MicroDVD_capability_tester.sub	error		
+sub/MovText_capability_tester.mp4	error		
+sub/PJS_capability_tester.pjs	error		
+sub/RealText_capability_tester.rt	error		
+sub/SAMI_capability_tester.smi	error		
+sub/SAMI_multilang_tweak_tester.smi	error		
+sub/STL_capability_tester.stl	error		
+sub/SubRip_capability_tester.srt	error		
+sub/SubViewer1_capability_tester.sub	error		
+sub/SubViewer_capability_tester.sub	error		
+sub/WebVTT_capability_tester.vtt	error		
+sub/WebVTT_extended_tester.vtt	error		
+sub/a9-misc.ssa	error		
+sub/badsyntax.srt	error		
+sub/cp1251-subtitles.sub	error		
+sub/dvbsubtest_filter.ts	error		
+sub/empty-events-2167.srt	error		
+sub/madness.srt	error		
+sub/pgs_sub.sup	error		
+sub/scte20.ts	ok	150	a6b238671b3894d9
+sub/test-lrc-ms.lrc	error		
+sub/test-lrc.lrc	error		
+sub/ticket5032-rrn.srt	error		
+sub/vobsub.idx	error		
+sub/vobsub.sub	error		
+sub/witch.scc	error		
+sunraster/gray.ras	ok	1	b33a84f6d347cb6b
+sunraster/lena-1bit-raw.sun	ok	1	99d4fee6eed0b489
+sunraster/lena-1bit-rle.sun	ok	1	99d4fee6eed0b489
+sunraster/lena-24bit-raw.sun	ok	1	e32b2acd7df4d584
+sunraster/lena-24bit-rle.sun	ok	1	e32b2acd7df4d584
+sunraster/lena-8bit-raw.sun	ok	1	0776d207de623cb6
+sunraster/lena-8bit-rle.sun	ok	1	0776d207de623cb6
+svq1/ct_ending_cut.mov	ok	20	ffd3b523841ea15d
+svq1/marymary-shackles.mov	ok	185	f703dfde3f381ec5
+svq3/Vertical400kbit.sorenson3.mov	ok	3596	063fd6d6ebfb51ea
+svq3/svq3_decoding_regression.mov	error		
+svq3/svq3_watermark.mov	ok	9	590a5807731c5fe6
+targa-conformance/CBW8.TGA	ok	1	34deada795f59cbf
+targa-conformance/CCM8.TGA	ok	1	d7f013af4e6db617
+targa-conformance/CTC16.TGA	ok	1	4b343b850c4d26cd
+targa-conformance/CTC24.TGA	ok	1	4db1cae4edc3d4c6
+targa-conformance/CTC32.TGA	ok	1	1e5c13c3201dbc47
+targa-conformance/UBW8.TGA	ok	1	34deada795f59cbf
+targa-conformance/UCM8.TGA	ok	1	d7f013af4e6db617
+targa-conformance/UTC16.TGA	ok	1	4b343b850c4d26cd
+targa-conformance/UTC24.TGA	ok	1	4db1cae4edc3d4c6
+targa-conformance/UTC32.TGA	ok	1	1e5c13c3201dbc47
+targa/lena-top-to-bottom.tga	ok	1	e94a0af0fa42c5ee
+tdsc/tdsc.asf	ok	140	fcc7475a76c05d97
+thp/pikmin2-opening1-partial.thp	ok	143	e14617e0e8051874
+tiertex-seq/Gameover.seq	ok	98	0b13ef8f8f74bf7b
+tiff/lzw_rgbaf32le.tif	ok	1	53f8443c8a73483a
+tiff/lzw_rgbf32le.tif	ok	1	0520c0f9ef252167
+tiff/uncompressed_rgbaf32le.tif	ok	1	53f8443c8a73483a
+tiff/uncompressed_rgbf32le.tif	ok	1	0520c0f9ef252167
+tiff/zip_rgbaf32le.tif	ok	1	53f8443c8a73483a
+tiff/zip_rgbf32le.tif	ok	1	0520c0f9ef252167
+tmv/pop-partial.tmv	ok	220	02b90b6dbc640575
+truehd/atmos.thd	ok	128	15d530138024d02f
+truehd/spdifenc-branch-padding.thd	ok	40	a80afdd5149356f5
+truehd/ticket-1726-monocut.thd	ok	805	25888b465d2bf62a
+truespeech/a6.pcm	error		
+truespeech/a6.wav	ok	84	34c6a40006b4535e
+tscc/2004-12-17-uebung9-partial.avi	ok	230	12aebeb0773297c0
+tscc/oneminute.avi	ok	26	696d0e9844347a83
+tscc/rec.trec	ok	5	ab9206f647c3ae85
+tscc/tsc2_16bpp.avi	ok	24	24b63e7cd2ebed0f
+txd/misc.txd	ok	11	64e15fb847200bb0
+txd/odd.txd	ok	1	e34a95c6a8ba3467
+txd/outro.txd	ok	1	d5327f5794ca9052
+ulti/hit12w.avi	ok	75	bae6e6f1155c9db1
+utvideo/utvideo_rgb_64x48_int_gradient.avi	ok	1	c6fd3bf3b915a89e
+utvideo/utvideo_rgb_64x48_int_median.avi	ok	1	c6fd3bf3b915a89e
+utvideo/utvideo_rgb_left.avi	ok	4	edf961d9bb328edd
+utvideo/utvideo_rgb_median.avi	ok	5	409b2203af34c6a9
+utvideo/utvideo_rgba_gradient.avi	ok	1	88411cdf509cc7fa
+utvideo/utvideo_rgba_left.avi	ok	5	7a58c8c1edefc1d6
+utvideo/utvideo_rgba_median.avi	ok	5	7a58c8c1edefc1d6
+utvideo/utvideo_rgba_single_symbol.avi	ok	1	e9395d645dcc6b7d
+utvideo/utvideo_yuv420_709_64x48_gradient.avi	ok	1	acc7a719462ce304
+utvideo/utvideo_yuv420_709_64x48_int_gradient.avi	ok	1	01e30fc4efb27694
+utvideo/utvideo_yuv420_709_64x48_int_median.avi	ok	1	01e30fc4efb27694
+utvideo/utvideo_yuv420_left.avi	ok	7	fcd9ea36a0a28301
+utvideo/utvideo_yuv420_median.avi	ok	4	34a0fb4db7ba28eb
+utvideo/utvideo_yuv422_709_64x48_gradient.avi	ok	1	e72a0b4ce4a93f5e
+utvideo/utvideo_yuv422_709_64x48_int_gradient.avi	ok	1	e72a0b4ce4a93f5e
+utvideo/utvideo_yuv422_709_64x48_int_median.avi	ok	1	e72a0b4ce4a93f5e
+utvideo/utvideo_yuv422_left.avi	ok	4	7e3f23fd5e126cc8
+utvideo/utvideo_yuv422_median.avi	ok	4	7e3f23fd5e126cc8
+utvideo/utvideo_yuv444_709_64x48_int_gradient.avi	ok	1	98dcb1d897ab42e1
+utvideo/utvideo_yuv444_709_64x48_int_median.avi	ok	1	98dcb1d897ab42e1
+utvideo/utvideo_yuv444_709_64x48_median.avi	ok	1	98dcb1d897ab42e1
+utvideo/utvideo_yuv444_709_gradient.avi	ok	1	f45dcff756909261
+v210/v210_720p-partial.avi	ok	2	55130854dd459da7
+v410/lenav410.mov	ok	1	157444d90df3f566
+vble/flowers-partial-2MB.avi	ok	4	64b24256def9e4cd
+vc1/SA00040.vc1	ok	15	ce36ff7b46594d2d
+vc1/SA00050.vc1	ok	30	565c91af25c09658
+vc1/SA10091.vc1	ok	30	01980f36fe586d38
+vc1/SA10143.vc1	ok	30	5c5732acffb91f83
+vc1/SA20021.vc1	ok	60	d74e934eeea1e8c2
+vc1/SMM0005.rcv	ok	5	ffa3d809dc2d0414
+vc1/SMM0015.rcv	ok	25	150ab1d4cad53651
+vc1/ilaced_twomv.vc1	ok	13	04028b79c6f51e52
+vcr1/VCR1test.avi	ok	130	6bc6943ac99681a5
+vcr2/VCR2test.avi	ok	129	8c389ccd615a04e9
+vixl/pig-vixl.avi	ok	35	5fbc9b8be5d0877d
+vmd/12.vmd	ok	73	a0b26018d33430d3
+vorbis/1.0-test_small.ogg	ok	237	09a8f5f309f631e7
+vorbis/1.0-test_small.pcm	ok	2560	4747da109fb45d65
+vorbis/1.0.1-test_small.ogg	ok	223	dc4d29fdb1fed3b5
+vorbis/1.0.1-test_small.pcm	error		
+vorbis/6.ogg	ok	333	68d7b98af55350f6
+vorbis/6.pcm	error		
+vorbis/beta3-test_small.ogg	ok	261	a1c8f7b5184a009c
+vorbis/beta3-test_small.pcm	error		
+vorbis/beta4-test_small.ogg	ok	295	3b9d58a0f3891652
+vorbis/beta4-test_small.pcm	error		
+vorbis/chain-test1_small.ogg	ok	216	5ce0867f8dc4a1dc
+vorbis/chain-test1_small.pcm	ok	7680	5062888e339277fa
+vorbis/chain-test2_small.ogg	ok	269	1bbafbe547c6ca47
+vorbis/chain-test2_small.pcm	error		
+vorbis/highrate-test_small.ogg	ok	205	297cd276db9732bb
+vorbis/highrate-test_small.pcm	error		
+vorbis/lsp-test2_small.ogg	ok	438	69094cfe5f909a0f
+vorbis/lsp-test2_small.pcm	error		
+vorbis/lsp-test3_small.ogg	ok	362	b2a714a3af1d15fd
+vorbis/lsp-test3_small.pcm	error		
+vorbis/lsp-test4_small.ogg	ok	295	5c2d1159cad8a70d
+vorbis/lsp-test4_small.pcm	error		
+vorbis/lsp-test_small.ogg	ok	290	55946de3de9a11f0
+vorbis/lsp-test_small.pcm	error		
+vorbis/mono_small.ogg	ok	504	276f876ee6c31160
+vorbis/mono_small.pcm	error		
+vorbis/moog_small.ogg	ok	236	77cbd4f80adaab87
+vorbis/moog_small.pcm	error		
+vorbis/rc1-test_small.ogg	ok	306	3e2c39bfa5762f78
+vorbis/rc1-test_small.pcm	error		
+vorbis/rc2-test2_small.ogg	ok	451	65af3800c8f8a7d3
+vorbis/rc2-test2_small.pcm	error		
+vorbis/rc2-test_small.ogg	ok	279	4d0792ac6ca51a79
+vorbis/rc2-test_small.pcm	error		
+vorbis/rc3-test_small.ogg	ok	284	bf2f27bb405d0a01
+vorbis/rc3-test_small.pcm	error		
+vorbis/sleepzor_small.ogg	ok	323	0e4a5936fbe214ff
+vorbis/sleepzor_small.pcm	error		
+vorbis/test-short2_small.ogg	ok	208	ce3cead32691c4f3
+vorbis/test-short2_small.pcm	error		
+vorbis/vorbis_chapter_extension_demo.ogg	ok	207	6846f101d5d94db8
+vp3/coeff_level64.mkv	ok	8	f73f2db114c18ca6
+vp3/offset_test.ogv	ok	5	492b028bd71987e1
+vp3/vp31.avi	ok	114	44e892017366be28
+vp4/KTkvw8dg1J8.avi	ok	24	140fdcb926b27b2d
+vp5/potter512-400-partial.avi	ok	370	bd7a1ae32310bace
+vp6/interlaced32x32.avi	ok	115	993b6e6e38cd8b4c
+vp6/interlaced32x64.avi	ok	60	28ed7d0875e31f20
+vp7/potter-40.vp7	ok	139	247ec7307d107e37
+vp8-test-vectors-r1/vp80-00-comprehensive-001.ivf	ok	29	11ddff9bbf7fd161
+vp8-test-vectors-r1/vp80-00-comprehensive-002.ivf	ok	49	e60a32d9497463ca
+vp8-test-vectors-r1/vp80-00-comprehensive-003.ivf	ok	49	7bb3366ef565247d
+vp8-test-vectors-r1/vp80-00-comprehensive-004.ivf	ok	29	cf8dfc1a8f7600aa
+vp8-test-vectors-r1/vp80-00-comprehensive-005.ivf	ok	49	90dc04a0136431bd
+vp8-test-vectors-r1/vp80-00-comprehensive-006.ivf	ok	48	28d758aa0da897bc
+vp8-test-vectors-r1/vp80-00-comprehensive-007.ivf	ok	29	fc3308026df231bf
+vp8-test-vectors-r1/vp80-00-comprehensive-008.ivf	ok	2	4717771d13ca8f18
+vp8-test-vectors-r1/vp80-00-comprehensive-009.ivf	ok	49	97fed6c11f49baaf
+vp8-test-vectors-r1/vp80-00-comprehensive-010.ivf	ok	57	eeb89c2b36558c11
+vp8-test-vectors-r1/vp80-00-comprehensive-011.ivf	ok	29	17d98b0dd108cb3e
+vp8-test-vectors-r1/vp80-00-comprehensive-012.ivf	ok	29	a42db52c26e6fd98
+vp8-test-vectors-r1/vp80-00-comprehensive-013.ivf	ok	29	d79cbdc3de5ba11c
+vp8-test-vectors-r1/vp80-00-comprehensive-014.ivf	ok	49	836cb55632841a9d
+vp8-test-vectors-r1/vp80-00-comprehensive-015.ivf	ok	150	ad0f54ebfb339494
+vp8-test-vectors-r1/vp80-00-comprehensive-016.ivf	ok	29	8e5b0b9e0a9b20b5
+vp8-test-vectors-r1/vp80-00-comprehensive-017.ivf	ok	29	93aa623a1265e897
+vp8/RRSF49-short.webm	ok	468	618ec20985ca0fd4
+vp8/dash_audio1.webm	ok	216	ca88257122920c19
+vp8/dash_audio2.webm	ok	216	ca88257122920c19
+vp8/dash_audio3.webm	ok	216	ca88257122920c19
+vp8/dash_live_audio_171.hdr	error		
+vp8/dash_live_video_360.hdr	error		
+vp8/dash_video1.webm	ok	125	149b166da2b4f23f
+vp8/dash_video2.webm	ok	125	149b166da2b4f23f
+vp8/dash_video3.webm	ok	125	149b166da2b4f23f
+vp8/dash_video4.webm	ok	125	68ddcf78c1478c29
+vp8/frame_size_change.webm	ok	150	b61e3815060494a1
+vp8/sintel-signbias.ivf	ok	9	6f0cd62cc71f78e9
+vp8_alpha/vp8_video_with_alpha.webm	ok	120	6a4d8394007b68c2
+vp9-test-vectors/vp90-2-00-quantizer-00.webm	ok	2	143c6911533d310f
+vp9-test-vectors/vp90-2-00-quantizer-01.webm	ok	2	c8779250a0b597a0
+vp9-test-vectors/vp90-2-00-quantizer-02.webm	ok	2	dc042af8ae4df5e3
+vp9-test-vectors/vp90-2-00-quantizer-03.webm	ok	2	7336a905af89224f
+vp9-test-vectors/vp90-2-00-quantizer-04.webm	ok	2	549c2de4b2858fdb
+vp9-test-vectors/vp90-2-00-quantizer-05.webm	ok	2	82ac6beb12bf2473
+vp9-test-vectors/vp90-2-00-quantizer-06.webm	ok	2	72e1a59d6fb0366c
+vp9-test-vectors/vp90-2-00-quantizer-07.webm	ok	2	67ac292cc5f531ad
+vp9-test-vectors/vp90-2-00-quantizer-08.webm	ok	2	fe3a27484126caeb
+vp9-test-vectors/vp90-2-00-quantizer-09.webm	ok	2	596d3358b632a775
+vp9-test-vectors/vp90-2-00-quantizer-10.webm	ok	2	cef2fde17d5eef43
+vp9-test-vectors/vp90-2-00-quantizer-11.webm	ok	2	80e8f75b6a7cd23e
+vp9-test-vectors/vp90-2-00-quantizer-12.webm	ok	2	df75c012d7b809fd
+vp9-test-vectors/vp90-2-00-quantizer-13.webm	ok	2	65d010abf7dfcfe9
+vp9-test-vectors/vp90-2-00-quantizer-14.webm	ok	2	dfbd317c4bb7ca96
+vp9-test-vectors/vp90-2-00-quantizer-15.webm	ok	2	e56dcc485b889046
+vp9-test-vectors/vp90-2-00-quantizer-16.webm	ok	2	9fda53dd0d3a8454
+vp9-test-vectors/vp90-2-00-quantizer-17.webm	ok	2	a160eda1507d95a5
+vp9-test-vectors/vp90-2-00-quantizer-18.webm	ok	2	8d0440c333199e05
+vp9-test-vectors/vp90-2-00-quantizer-19.webm	ok	2	15572b709a23424a
+vp9-test-vectors/vp90-2-00-quantizer-20.webm	ok	2	85cc1634b3d39d1a
+vp9-test-vectors/vp90-2-00-quantizer-21.webm	ok	2	8889209183f22070
+vp9-test-vectors/vp90-2-00-quantizer-22.webm	ok	2	7b8037a9ecb8aa52
+vp9-test-vectors/vp90-2-00-quantizer-23.webm	ok	2	e56d532e5ac4ecd2
+vp9-test-vectors/vp90-2-00-quantizer-24.webm	ok	2	117b535b8ee31b50
+vp9-test-vectors/vp90-2-00-quantizer-25.webm	ok	2	2b0e9a897405d750
+vp9-test-vectors/vp90-2-00-quantizer-26.webm	ok	2	2b67d70f3ec9ff3a
+vp9-test-vectors/vp90-2-00-quantizer-27.webm	ok	2	4308a115677d6b59
+vp9-test-vectors/vp90-2-00-quantizer-28.webm	ok	2	e9f01f59cdfaceab
+vp9-test-vectors/vp90-2-00-quantizer-29.webm	ok	2	e5b8919ccf6acf41
+vp9-test-vectors/vp90-2-00-quantizer-30.webm	ok	2	3d781e2e444fa1e0
+vp9-test-vectors/vp90-2-00-quantizer-31.webm	ok	2	135597e7e5b72f17
+vp9-test-vectors/vp90-2-00-quantizer-32.webm	ok	2	ef085e434c035a0d
+vp9-test-vectors/vp90-2-00-quantizer-33.webm	ok	2	b6bb610aac94bf5b
+vp9-test-vectors/vp90-2-00-quantizer-34.webm	ok	2	e5241cb5b3cd3db5
+vp9-test-vectors/vp90-2-00-quantizer-35.webm	ok	2	f03e4c4ce0f10c09
+vp9-test-vectors/vp90-2-00-quantizer-36.webm	ok	2	1c9a9512344a5086
+vp9-test-vectors/vp90-2-00-quantizer-37.webm	ok	2	06ea607198c00efa
+vp9-test-vectors/vp90-2-00-quantizer-38.webm	ok	2	9724a4451f239f0c
+vp9-test-vectors/vp90-2-00-quantizer-39.webm	ok	2	9376987b66789576
+vp9-test-vectors/vp90-2-00-quantizer-40.webm	ok	2	3a4920fc29838ad0
+vp9-test-vectors/vp90-2-00-quantizer-41.webm	ok	2	a9d67a3fd03523ad
+vp9-test-vectors/vp90-2-00-quantizer-42.webm	ok	2	6a07bb02916163f4
+vp9-test-vectors/vp90-2-00-quantizer-43.webm	ok	2	89085c1e4b010894
+vp9-test-vectors/vp90-2-00-quantizer-44.webm	ok	2	8f1111cb177e8e57
+vp9-test-vectors/vp90-2-00-quantizer-45.webm	ok	2	92ac0e44ff2a29fd
+vp9-test-vectors/vp90-2-00-quantizer-46.webm	ok	2	e73dd6cf2f4069d0
+vp9-test-vectors/vp90-2-00-quantizer-47.webm	ok	2	f551753095de549a
+vp9-test-vectors/vp90-2-00-quantizer-48.webm	ok	2	d52c302cac9fae44
+vp9-test-vectors/vp90-2-00-quantizer-49.webm	ok	2	1ccb6dd8f3f377f3
+vp9-test-vectors/vp90-2-00-quantizer-50.webm	ok	2	f3dfce266b024dc9
+vp9-test-vectors/vp90-2-00-quantizer-51.webm	ok	2	d0b0232d1f493b87
+vp9-test-vectors/vp90-2-00-quantizer-52.webm	ok	2	cafaf120ca6081e4
+vp9-test-vectors/vp90-2-00-quantizer-53.webm	ok	2	d2825917d17a4ef5
+vp9-test-vectors/vp90-2-00-quantizer-54.webm	ok	2	cf86be1fa048f76d
+vp9-test-vectors/vp90-2-00-quantizer-55.webm	ok	2	725eaae7f7043723
+vp9-test-vectors/vp90-2-00-quantizer-56.webm	ok	2	c157962879af7173
+vp9-test-vectors/vp90-2-00-quantizer-57.webm	ok	2	52607f96470f4a64
+vp9-test-vectors/vp90-2-00-quantizer-58.webm	ok	2	10b82551b8f92a12
+vp9-test-vectors/vp90-2-00-quantizer-59.webm	ok	2	fdf84b3aea415162
+vp9-test-vectors/vp90-2-00-quantizer-60.webm	ok	2	2e4cc988ef7c964e
+vp9-test-vectors/vp90-2-00-quantizer-61.webm	ok	2	5434ab5f2733b8cb
+vp9-test-vectors/vp90-2-00-quantizer-62.webm	ok	2	0f9d632f9da6bf95
+vp9-test-vectors/vp90-2-00-quantizer-63.webm	ok	2	42d5c4fd4f5cc0e1
+vp9-test-vectors/vp90-2-01-sharpness-1.webm	ok	10	c4818b90c82356bb
+vp9-test-vectors/vp90-2-01-sharpness-2.webm	ok	10	f522992470bf24d5
+vp9-test-vectors/vp90-2-01-sharpness-3.webm	ok	10	1005fafe1f8c74fc
+vp9-test-vectors/vp90-2-01-sharpness-4.webm	ok	10	0890325b397f36cd
+vp9-test-vectors/vp90-2-01-sharpness-5.webm	ok	10	f0a6a228adeb8efe
+vp9-test-vectors/vp90-2-01-sharpness-6.webm	ok	10	9916073c56d141ed
+vp9-test-vectors/vp90-2-01-sharpness-7.webm	ok	10	130aa22305da70a0
+vp9-test-vectors/vp90-2-02-size-08x08.webm	ok	10	2d2a9a657908a3a9
+vp9-test-vectors/vp90-2-02-size-08x10.webm	ok	10	540393e1f29cd1fb
+vp9-test-vectors/vp90-2-02-size-08x16.webm	ok	10	c49f18f8802cebcb
+vp9-test-vectors/vp90-2-02-size-08x18.webm	ok	10	e1785c927902d2a8
+vp9-test-vectors/vp90-2-02-size-08x32.webm	ok	10	2009dc6f8b7604f2
+vp9-test-vectors/vp90-2-02-size-08x34.webm	ok	10	bd228ee9f9c49f9a
+vp9-test-vectors/vp90-2-02-size-08x64.webm	ok	10	2651907818d1009e
+vp9-test-vectors/vp90-2-02-size-08x66.webm	ok	10	a6646ef80a84d648
+vp9-test-vectors/vp90-2-02-size-10x08.webm	ok	10	c1a1e7a8646494fc
+vp9-test-vectors/vp90-2-02-size-10x10.webm	ok	10	1aea9493ab00e167
+vp9-test-vectors/vp90-2-02-size-10x16.webm	ok	10	cac88b9fb3d63009
+vp9-test-vectors/vp90-2-02-size-10x18.webm	ok	10	c704089493812f9d
+vp9-test-vectors/vp90-2-02-size-10x32.webm	ok	10	c98d45e9e00e4535
+vp9-test-vectors/vp90-2-02-size-10x34.webm	ok	10	1f529843223d940e
+vp9-test-vectors/vp90-2-02-size-10x64.webm	ok	10	736020880212cd37
+vp9-test-vectors/vp90-2-02-size-10x66.webm	ok	10	9750002b5e9f6193
+vp9-test-vectors/vp90-2-02-size-16x08.webm	ok	10	4745e4f59fdb1e55
+vp9-test-vectors/vp90-2-02-size-16x10.webm	ok	10	14f532dbeac339a4
+vp9-test-vectors/vp90-2-02-size-16x16.webm	ok	10	a56bb87f240bd2a1
+vp9-test-vectors/vp90-2-02-size-16x18.webm	ok	10	d61524ca1b14d176
+vp9-test-vectors/vp90-2-02-size-16x32.webm	ok	10	c29814d74183f3c3
+vp9-test-vectors/vp90-2-02-size-16x34.webm	ok	10	202ec5b095b45cea
+vp9-test-vectors/vp90-2-02-size-16x64.webm	ok	10	d935c2ff5e56b171
+vp9-test-vectors/vp90-2-02-size-16x66.webm	ok	10	72781f9990310d9b
+vp9-test-vectors/vp90-2-02-size-18x08.webm	ok	10	dc38a183191b5a5e
+vp9-test-vectors/vp90-2-02-size-18x10.webm	ok	10	f9078f1e9038ee8c
+vp9-test-vectors/vp90-2-02-size-18x16.webm	ok	10	18dab655a272f045
+vp9-test-vectors/vp90-2-02-size-18x18.webm	ok	10	cdee53031c93386e
+vp9-test-vectors/vp90-2-02-size-18x32.webm	ok	10	4e4ac89c4ba3560d
+vp9-test-vectors/vp90-2-02-size-18x34.webm	ok	10	28a255c15311b39c
+vp9-test-vectors/vp90-2-02-size-18x64.webm	ok	10	7bf205a28a662e44
+vp9-test-vectors/vp90-2-02-size-18x66.webm	ok	10	8a317dbab634e651
+vp9-test-vectors/vp90-2-02-size-32x08.webm	ok	10	1ca1070fb39b5767
+vp9-test-vectors/vp90-2-02-size-32x10.webm	ok	10	3337f9d53d942d99
+vp9-test-vectors/vp90-2-02-size-32x16.webm	ok	10	a3e9bd4392f1d45b
+vp9-test-vectors/vp90-2-02-size-32x18.webm	ok	10	67245d006ae1afb9
+vp9-test-vectors/vp90-2-02-size-32x32.webm	ok	10	b9e31432156e0965
+vp9-test-vectors/vp90-2-02-size-32x34.webm	ok	10	b6fc4b593ede97e4
+vp9-test-vectors/vp90-2-02-size-32x64.webm	ok	10	e8ca0dbba8bd5815
+vp9-test-vectors/vp90-2-02-size-32x66.webm	ok	10	32b5829f5c484fc4
+vp9-test-vectors/vp90-2-02-size-34x08.webm	ok	10	114a22543e09d43c
+vp9-test-vectors/vp90-2-02-size-34x10.webm	ok	10	226a8fb3d900582a
+vp9-test-vectors/vp90-2-02-size-34x16.webm	ok	10	5df92fec33e55615
+vp9-test-vectors/vp90-2-02-size-34x18.webm	ok	10	e696a913102f6102
+vp9-test-vectors/vp90-2-02-size-34x32.webm	ok	10	7d4d9e447dd51648
+vp9-test-vectors/vp90-2-02-size-34x34.webm	ok	10	5a87956d2a831e1f
+vp9-test-vectors/vp90-2-02-size-34x64.webm	ok	10	94ac672effff3573
+vp9-test-vectors/vp90-2-02-size-34x66.webm	ok	10	98c826b1238e39c3
+vp9-test-vectors/vp90-2-02-size-64x08.webm	ok	10	c8bd82ab6dfe0491
+vp9-test-vectors/vp90-2-02-size-64x10.webm	ok	10	825a6a4b4ad0a518
+vp9-test-vectors/vp90-2-02-size-64x16.webm	ok	10	72ddb6e8b56509a9
+vp9-test-vectors/vp90-2-02-size-64x18.webm	ok	10	8035a6ee6f04de75
+vp9-test-vectors/vp90-2-02-size-64x32.webm	ok	10	8fd2b0526b6f1604
+vp9-test-vectors/vp90-2-02-size-64x34.webm	ok	10	da8dc78d56e3b5cd
+vp9-test-vectors/vp90-2-02-size-64x64.webm	ok	10	b1160fcdedf1199e
+vp9-test-vectors/vp90-2-02-size-64x66.webm	ok	10	4ffc48a4aca04cb9
+vp9-test-vectors/vp90-2-02-size-66x08.webm	ok	10	6002a30c61412f78
+vp9-test-vectors/vp90-2-02-size-66x10.webm	ok	10	3b2e1c4b281dd32f
+vp9-test-vectors/vp90-2-02-size-66x16.webm	ok	10	fb1b1bd0c0e85b3d
+vp9-test-vectors/vp90-2-02-size-66x18.webm	ok	10	a2a28fb34c4e5e3e
+vp9-test-vectors/vp90-2-02-size-66x32.webm	ok	10	e49425e3f053fd56
+vp9-test-vectors/vp90-2-02-size-66x34.webm	ok	10	e2466a638d560fa8
+vp9-test-vectors/vp90-2-02-size-66x64.webm	ok	10	3441857ff8cd1096
+vp9-test-vectors/vp90-2-02-size-66x66.webm	ok	10	65d3141267df3928
+vp9-test-vectors/vp90-2-03-deltaq.webm	ok	2	2912c14d0bf2ccb9
+vp9-test-vectors/vp90-2-03-size-196x196.webm	ok	10	85ca9dc1a9b3101d
+vp9-test-vectors/vp90-2-03-size-196x198.webm	ok	10	541fa8a98917f580
+vp9-test-vectors/vp90-2-03-size-196x200.webm	ok	10	820b53ab8214c52a
+vp9-test-vectors/vp90-2-03-size-196x202.webm	ok	10	cdd3f1b2201cdbac
+vp9-test-vectors/vp90-2-03-size-196x208.webm	ok	10	49c28ea6913d2063
+vp9-test-vectors/vp90-2-03-size-196x210.webm	ok	10	256bceadcdb9cb8c
+vp9-test-vectors/vp90-2-03-size-196x224.webm	ok	10	e29bfec510c608e5
+vp9-test-vectors/vp90-2-03-size-196x226.webm	ok	10	528779a74faa2aad
+vp9-test-vectors/vp90-2-03-size-198x196.webm	ok	10	9ae0d61c8e9f758b
+vp9-test-vectors/vp90-2-03-size-198x198.webm	ok	10	e762d77f6eea4d5a
+vp9-test-vectors/vp90-2-03-size-198x200.webm	ok	10	0a43d8fcdc28ecb3
+vp9-test-vectors/vp90-2-03-size-198x202.webm	ok	10	cd9f1a120c342318
+vp9-test-vectors/vp90-2-03-size-198x208.webm	ok	10	3facf75b37e109ca
+vp9-test-vectors/vp90-2-03-size-198x210.webm	ok	10	960365a3f1f6489e
+vp9-test-vectors/vp90-2-03-size-198x224.webm	ok	10	5c1c1912185b4ae9
+vp9-test-vectors/vp90-2-03-size-198x226.webm	ok	10	09b8e21eeae2789c
+vp9-test-vectors/vp90-2-03-size-200x196.webm	ok	10	007bdaf9c667b57a
+vp9-test-vectors/vp90-2-03-size-200x198.webm	ok	10	f7f162e66d07b239
+vp9-test-vectors/vp90-2-03-size-200x200.webm	ok	10	d66ec1afcf1073c6
+vp9-test-vectors/vp90-2-03-size-200x202.webm	ok	10	a38b46fdb79592c3
+vp9-test-vectors/vp90-2-03-size-200x208.webm	ok	10	18bc90142195e7b6
+vp9-test-vectors/vp90-2-03-size-200x210.webm	ok	10	10c8f04d07ee6a48
+vp9-test-vectors/vp90-2-03-size-200x224.webm	ok	10	2e9c6e3440107d35
+vp9-test-vectors/vp90-2-03-size-200x226.webm	ok	10	f998e841ced25007
+vp9-test-vectors/vp90-2-03-size-202x196.webm	ok	10	3a30c4c54bbe3040
+vp9-test-vectors/vp90-2-03-size-202x198.webm	ok	10	7d22887af06741d9
+vp9-test-vectors/vp90-2-03-size-202x200.webm	ok	10	eeb0da5dc2630248
+vp9-test-vectors/vp90-2-03-size-202x202.webm	ok	10	89427a3324291e90
+vp9-test-vectors/vp90-2-03-size-202x208.webm	ok	10	e9fd4a7b38061f2f
+vp9-test-vectors/vp90-2-03-size-202x210.webm	ok	10	8b42a4b1ccd5095d
+vp9-test-vectors/vp90-2-03-size-202x224.webm	ok	10	2691c1f9a8e78beb
+vp9-test-vectors/vp90-2-03-size-202x226.webm	ok	10	8992ff2d973de493
+vp9-test-vectors/vp90-2-03-size-208x196.webm	ok	10	21d2c02a5d510086
+vp9-test-vectors/vp90-2-03-size-208x198.webm	ok	10	f2d429b639bf4f83
+vp9-test-vectors/vp90-2-03-size-208x200.webm	ok	10	81eabac408893621
+vp9-test-vectors/vp90-2-03-size-208x202.webm	ok	10	d42f60c257d72270
+vp9-test-vectors/vp90-2-03-size-208x208.webm	ok	10	97c88318818eeae9
+vp9-test-vectors/vp90-2-03-size-208x210.webm	ok	10	994938424516543f
+vp9-test-vectors/vp90-2-03-size-208x224.webm	ok	10	02e4477055b6b37a
+vp9-test-vectors/vp90-2-03-size-208x226.webm	ok	10	5a95d88aa6b830be
+vp9-test-vectors/vp90-2-03-size-210x196.webm	ok	10	3e4a363708ce8198
+vp9-test-vectors/vp90-2-03-size-210x198.webm	ok	10	f1f390bdbaf72502
+vp9-test-vectors/vp90-2-03-size-210x200.webm	ok	10	a030221b48c96645
+vp9-test-vectors/vp90-2-03-size-210x202.webm	ok	10	4bfb70c9996f4a29
+vp9-test-vectors/vp90-2-03-size-210x208.webm	ok	10	72f909114cb9422b
+vp9-test-vectors/vp90-2-03-size-210x210.webm	ok	10	61526304116b5063
+vp9-test-vectors/vp90-2-03-size-210x224.webm	ok	10	777e4f8582736cfc
+vp9-test-vectors/vp90-2-03-size-210x226.webm	ok	10	c99eedbe6da37963
+vp9-test-vectors/vp90-2-03-size-224x196.webm	ok	10	62c3713f9819065c
+vp9-test-vectors/vp90-2-03-size-224x198.webm	ok	10	4bda6a78a9f944a1
+vp9-test-vectors/vp90-2-03-size-224x200.webm	ok	10	e899aad056ad4c1e
+vp9-test-vectors/vp90-2-03-size-224x202.webm	ok	10	5cc3f531b726afc5
+vp9-test-vectors/vp90-2-03-size-224x208.webm	ok	10	ea54a509c03c71b3
+vp9-test-vectors/vp90-2-03-size-224x210.webm	ok	10	cebee8304139559b
+vp9-test-vectors/vp90-2-03-size-224x224.webm	ok	10	d63c1fee3000d576
+vp9-test-vectors/vp90-2-03-size-224x226.webm	ok	10	28aa19597b6ab39c
+vp9-test-vectors/vp90-2-03-size-226x196.webm	ok	10	7048f34f9bf80f0c
+vp9-test-vectors/vp90-2-03-size-226x198.webm	ok	10	c11e672f595c7824
+vp9-test-vectors/vp90-2-03-size-226x200.webm	ok	10	39a3a2ceed6ee486
+vp9-test-vectors/vp90-2-03-size-226x202.webm	ok	10	ea567ea6b65abc76
+vp9-test-vectors/vp90-2-03-size-226x208.webm	ok	10	a6da43c7840db03d
+vp9-test-vectors/vp90-2-03-size-226x210.webm	ok	10	d946b4bf910f7906
+vp9-test-vectors/vp90-2-03-size-226x224.webm	ok	10	c34bef4de0cff511
+vp9-test-vectors/vp90-2-03-size-226x226.webm	ok	10	b7b7f78b95d5f139
+vp9-test-vectors/vp90-2-05-resize.ivf	ok	10	d81e06eb345b950f
+vp9-test-vectors/vp90-2-06-bilinear.webm	ok	10	98550b82634abbcd
+vp9-test-vectors/vp90-2-09-lf_deltas.webm	ok	30	86d0bee6ed10cf6f
+vp9-test-vectors/vp90-2-10-show-existing-frame.webm	ok	13	36f9b1d1d1433384
+vp9-test-vectors/vp90-2-10-show-existing-frame2.webm	ok	16	0230272cf9f717ac
+vp9-test-vectors/vp90-2-15-segkey_adpq.webm	ok	150	a9c9608999c8d27b
+vp9-test-vectors/vp90-2-16-intra-only.webm	ok	7	04ecae8b25fdfd45
+vp9-test-vectors/vp90-2-2pass-akiyo.webm	ok	50	f03e1c6e0c47c797
+vp9-test-vectors/vp90-2-parallelmode-akiyo.webm	ok	25	6d2c32def854688a
+vp9-test-vectors/vp90-2-segmentation-akiyo.webm	ok	50	1bfc4cbed1859b05
+vp9-test-vectors/vp90-2-segmentation-aq-akiyo.webm	ok	25	227c502a0b3f80d3
+vp9-test-vectors/vp90-2-segmentation-sf-akiyo.webm	ok	25	a1b483d0c0a1a104
+vp9-test-vectors/vp90-2-tiling-pedestrian.webm	ok	2	a409cfec36b95d7f
+vp9-test-vectors/vp90-2-trac3849.webm	ok	10	a5642306a976d03c
+vp9-test-vectors/vp90-2-trac4359.webm	ok	4	d5b75eb1dad4e5ac
+vp9-test-vectors/vp91-2-04-yuv422.webm	ok	10	11a159ade987a47e
+vp9-test-vectors/vp91-2-04-yuv440.webm	ok	10	4f06fab1d0b929dc
+vp9-test-vectors/vp91-2-04-yuv444.webm	ok	10	fcb2be18c9f04856
+vp9-test-vectors/vp92-2-20-10bit-yuv420.webm	ok	10	4d64bd86dae42d95
+vp9-test-vectors/vp92-2-20-12bit-yuv420.webm	ok	10	15af9c812f7e155d
+vp9-test-vectors/vp93-2-20-10bit-yuv422.webm	ok	10	077cd4a8f273646d
+vp9-test-vectors/vp93-2-20-10bit-yuv440.webm	ok	20	80bed13b5370e43a
+vp9-test-vectors/vp93-2-20-10bit-yuv444.webm	ok	10	21499d3b2712854e
+vp9-test-vectors/vp93-2-20-12bit-yuv422.webm	ok	10	b5aaba98d1bdd28f
+vp9-test-vectors/vp93-2-20-12bit-yuv440.webm	ok	20	7282218dc8b40a24
+vp9-test-vectors/vp93-2-20-12bit-yuv444.webm	ok	10	9abbb728c2741d03
+vqa/cc-demo1-partial.vqa	ok	78	3a03802cf8dbd07d
+vqa/small-cut-v3.vqa	ok	23	c635d5bca967abe9
+vqa/ws_snd.vqa	ok	21	26fa6052a74d4d8d
+vqc/samp1.avi	ok	1	cda9caf99b33bccc
+vqf/achterba.pcm	error		
+vqf/achterba.vqf	ok	106	f63db6dd98937e1d
+vvc-conformance/10b422_L_5.bit	ok	17	28e86e5effd160ad
+vvc-conformance/ACT_A_3.bit	ok	65	c484d5e224d704dd
+vvc-conformance/APSALF_A_2.bit	ok	8	69dd527ef011ee4a
+vvc-conformance/APSLMCS_D_1.bit	ok	32	58ef33c1cc155be2
+vvc-conformance/APSMULT_A_4.bit	ok	48	120860fd3a4e5084
+vvc-conformance/AUD_A_3.bit	ok	30	a95ddef33aad7609
+vvc-conformance/BOUNDARY_A_3.bit	ok	125	f2a449309ec588be
+vvc-conformance/BUMP_A_2.bit	ok	40	88d48a10c3fac9f9
+vvc-conformance/CROP_B_4.bit	ok	100	eb823e89ab3e8a44
+vvc-conformance/CodingToolsSets_A_2.bit	ok	2	893f75c960e22c0c
+vvc-conformance/DCI_A_3.bit	ok	2	38fcf2dcb708a1c1
+vvc-conformance/FIELD_A_4.bit	ok	20	cc6fa6560fd347e9
+vvc-conformance/HRD_A_3.bit	ok	60	e598c8e31a1d3987
+vvc-conformance/IBC_B_Tencent_2.bit	ok	17	532b72078e7538c5
+vvc-conformance/OPI_B_3.bit	error		
+vvc-conformance/PHSH_B_1.bit	ok	6	7e337a9a0c41ae78
+vvc-conformance/POC_A_1.bit	ok	20	3fb3699b242952ee
+vvc-conformance/PPS_B_1.bit	ok	64	d417bccce1caa0fe
+vvc-conformance/RAP_A_1.bit	ok	1	e17ce569d7a7b92a
+vvc-conformance/RPR_A_4.bit	ok	4	0c2b36998dc450dc
+vvc-conformance/SAO_A_3.bit	ok	60	946b46916023d856
+vvc-conformance/SCALING_A_1.bit	ok	64	4967654b4f5c8013
+vvc-conformance/SLICES_A_3.bit	ok	25	c0bb8532d7b5429e
+vvc-conformance/SPS_B_1.bit	ok	125	0564c03b497d3081
+vvc-conformance/STILL_B_1.bit	ok	5	497b83b28506f16a
+vvc-conformance/SUBPIC_A_3.bit	ok	4	7d1b9822f975ddf9
+vvc-conformance/SUBPIC_C_ERICSSON_1.bit	ok	32	27b7ba64a76990fe
+vvc-conformance/TILE_A_2.bit	ok	9	6a57a02d7e612449
+vvc-conformance/VPS_A_3.bit	error		
+vvc-conformance/WPP_A_3.bit	ok	49	58150286351a15e2
+vvc-conformance/WP_A_3.bit	ok	17	abd9dc42ecffbbdf
+vvc-conformance/WRAP_A_4.bit	ok	9	a024c2ba264414c3
+vvc/Hierarchical.bit	ok	30	df20fb2d73b307b0
+vvc/curr-ltrp-alias.vvc	ok	30	eb78ad086556f8ef
+vvc/vvc-16bit-mc.vvc	error		
+vvc/vvc_frames_with_ltr.vvc	ok	20	2456dfd1f23f5847
+vvc/wpp-single-slice-pic.vvc	ok	1	8f3930bdf6157422
+w64/w64-pcm16.w64	ok	19	18669e7c1b7090b2
+wav/200828-005.wav	ok	59	83799fd9492a0003
+wav/FLCL_Ending_My-short.wav	ok	106	df9774abf442bfb9
+wav/wrong-avg-byterate.wav	ok	8	6c98b34df9537d32
+wavpack/lossless/12bit-partial.wv	ok	10	dd9556987d9eacc9
+wavpack/lossless/16bit-partial.wv	ok	10	befeeeca6facfc76
+wavpack/lossless/24bit-partial.wv	ok	10	849a4d72285db2f5
+wavpack/lossless/32bit_float-partial.wv	ok	8	6ac63f79dbcc732d
+wavpack/lossless/32bit_int-partial.wv	ok	7	ad155254461b9100
+wavpack/lossless/8bit-partial.wv	ok	10	3aa19423476464f2
+wavpack/lossless/dsd.wv	ok	80	26201492b52f6e09
+wavpack/lossy/2.0_32-bit_float.wv	ok	10	4d399b3a0895b4c0
+wavpack/lossy/4.0_16-bit.wv	ok	10	7f5aa0236bbcc378
+wavpack/lossy/4.0_24-bit.wv	ok	10	1bcd7d54b1cbcdf4
+wavpack/lossy/4.0_32-bit_int.wv	ok	10	65ddc31717267ee1
+wavpack/lossy/4.0_8-bit.wv	ok	10	ff6ebd667670d767
+wavpack/num_channels/edward_4.0_16bit-partial.wv	ok	10	af1602d522b4f323
+wavpack/num_channels/eva_2.22_6.1_16bit-partial.wv	ok	14	323f668580de6537
+wavpack/num_channels/mono_16bit_int.wv	ok	5	82a8d40ca8c3fc1f
+wavpack/num_channels/mono_float-partial.wv	ok	5	b4b4ba7907a937f9
+wavpack/num_channels/panslab_sample_5.1_16bit-partial.wv	ok	10	990d81b741f08eac
+wavpack/num_channels/panslab_sample_7.1_16bit-partial.wv	ok	20	1a7fada6f3020897
+wavpack/special/clipping.wv	ok	5	7d530635b42ae7bf
+wavpack/special/cue_sheet.wv	ok	10	0e2749ae256d5aad
+wavpack/special/false_stereo.wv	ok	10	0badfc5152142493
+wavpack/special/matroska_mode.mka	ok	20	20776ce53f9d834e
+wavpack/special/zero_lsbs.wv	ok	5	44ae0712e5e0e972
+wavpack/speed_modes/default-partial.wv	ok	10	1106f97f33c3d49e
+wavpack/speed_modes/fast-partial.wv	ok	10	1106f97f33c3d49e
+wavpack/speed_modes/high-partial.wv	ok	5	b5d35d22a059afca
+wavpack/speed_modes/vhigh-partial.wv	ok	5	b5d35d22a059afca
+wc3movie/SC_32-part.MVE	ok	70	94548f6344cd22be
+wc4-xan/wc4_2.avi	ok	151	d40cc027abb59ddf
+wc4-xan/wc4trailer-partial.avi	ok	42	45b1a5af5cdd1dde
+webp/anim.webp	ok	17	29690e85800ef929
+webp/anim_rgb_yuv.webp	ok	18	721589db05ee2960
+webp/anim_yuv_rgb.webp	ok	101	021034fccc6aa1f6
+webp/dual_transform.webp	ok	1	6d8e4fe31c42591a
+webp/rgb_lena_lossless.webp	ok	1	6e6d900d3a7b3acd
+webp/rgb_lossless.webp	ok	1	af3640a722f4a81f
+webp/rgb_q80.webp	ok	1	2117850301fca5ed
+webp/rgba_lossless.webp	ok	1	ff672e49d85efa9f
+webp/rgba_q80.webp	ok	1	797f4e2ed81b4dec
+westwood-aud/excellent.aud	ok	11	f8e7996a49aaf1e5
+wmapro/Beethovens_9th-1_small.pcm	error		
+wmapro/Beethovens_9th-1_small.pcm.old	error		
+wmapro/Beethovens_9th-1_small.wma	ok	44	d6168830cb80f289
+wmapro/latin_192_mulitchannel_cut.pcm	error		
+wmapro/latin_192_mulitchannel_cut.pcm.old	error		
+wmapro/latin_192_mulitchannel_cut.wma	ok	102	84b432c63052b070
+wmavoice/streaming_CBR-11K.pcm	error		
+wmavoice/streaming_CBR-11K.wma	ok	83	484301027423ceb8
+wmavoice/streaming_CBR-11K_ref.pcm	error		
+wmavoice/streaming_CBR-19K.pcm	error		
+wmavoice/streaming_CBR-19K.wma	ok	166	9a05dac90fba472b
+wmavoice/streaming_CBR-19K_ref.pcm	error		
+wmavoice/streaming_CBR-7K.pcm	error		
+wmavoice/streaming_CBR-7K.wma	ok	83	afbe18436edc7760
+wmavoice/streaming_CBR-7K_ref.pcm	error		
+wmv8/wmv8_x8intra.wmv	ok	68	1e789747c44fb102
+wmv8/wmv_drm.wmv	error		
+wnv1/wnv1-codec.avi	ok	79	4659198bfa3e9bd9
+wtv/law-and-order-partial.wtv	ok	137	ddb6f270972be70f
+xbm/lbw.xbm	ok	1	dc06b33ec2ae5db0
+xbm/xl.xbm	ok	1	95e3356c2274b23b
+xface/lena.xface	ok	1	d1647a0308f30fde
+xmv/logos1p.fmv	ok	3493	ccf86da3b893d593
+xwma/ergon.xwma	ok	30	86d1576db526b3a4
+yop/test1.yop	ok	13	b234c224f7ca4467
+zerocodec/sample-zeco.avi	ok	38	7d3d743ec53e1f9e
+zmbv/wc2_001-partial.avi	ok	549	a2f07b62e68ea00a
+zmbv/zmbv_15bit.avi	ok	32	98d09ac58bf2a7e7
+zmbv/zmbv_16bit.avi	ok	32	ed204814ce523bca
+zmbv/zmbv_32bit.avi	ok	32	b72a5594e574374f
