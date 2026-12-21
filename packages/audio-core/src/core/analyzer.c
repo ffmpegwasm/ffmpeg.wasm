@@ -14,6 +14,7 @@ static AVFilterContext *find_filter(AVFilterGraph *graph, const char *name)
     for (unsigned i = 0; i < graph->nb_filters; i++)
         if (!strcmp(graph->filters[i]->filter->name, name))
             return graph->filters[i];
+
     return NULL;
 }
 
@@ -27,16 +28,20 @@ static int read_results(ACContext *c, AVFilterGraph *graph)
 
         if ((ret = av_opt_get_array_size(f->priv, "points", 0, &count)) < 0)
             return ret;
+
         if (!(c->points = av_calloc(count, sizeof(*c->points))))
             return AVERROR(ENOMEM);
+
         if ((ret = av_opt_get_array(f->priv, "points", 0, 0, count, AV_OPT_TYPE_FLOAT, c->points)) < 0)
             return ret;
+
         c->nb_points = count;
     }
     if ((f = find_filter(graph, "ebur128")))
-        if ((ret = av_opt_get_double(f->priv, "integrated", 0, &c->loudness)) < 0 ||
-            (ret = av_opt_get_double(f->priv, "true_peak",  0, &c->true_peak)) < 0)
-            return ret;
+        if (
+            (ret = av_opt_get_double(f->priv, "integrated", 0, &c->loudness)) < 0 ||
+            (ret = av_opt_get_double(f->priv, "true_peak",  0, &c->true_peak)) < 0
+        ) return ret;
     return 0;
 }
 
