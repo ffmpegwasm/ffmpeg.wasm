@@ -106,7 +106,7 @@ class StreamInput {
   constructor(private readonly reader: ReadableStreamDefaultReader<Uint8Array>) {}
 
   /** Reads ahead until the first bytes tell, or cannot. */
-  async sniff(): Promise<"stream" | "seek"> {
+  async sniff(): Promise<"stream" | "held" | "seek"> {
     for (let size = 0; ; ) {
       const chunk = await this.take();
       if (chunk) {
@@ -117,6 +117,21 @@ class StreamInput {
       if (verdict !== "more") return verdict;
       if (size >= SNIFF_BYTES) return "stream";
     }
+  }
+
+  /**
+   * Reads all of a stream that nothing was read from yet. Past limit bytes,
+   * gives up and puts back what it read.
+   */
+  async readAll(limit: number): Promise<Blob | undefined> {
+    let size = this.ahead.reduce((sum, chunk) => sum + chunk.length, 0);
+    while (size <= limit) {
+      const chunk = await this.take();
+      if (!chunk) return new Blob(this.ahead as Uint8Array<ArrayBuffer>[]);
+      this.ahead.push(chunk);
+      size += chunk.length;
+    }
+    return undefined;
   }
 
   /** Keeps what is read from now on, while it is no more than limit bytes. */
@@ -309,10 +324,15 @@ export class AudioCore {
   private async openStream(input: StreamInput, raw: RawFormat | undefined, limit: number): Promise<Track> {
     try {
       // Headerless PCM is never in the way.
-      if (!raw && (await input.sniff()) === "seek") {
-        if (!limit) throw new AudioCoreError("needs-seek", "an MP4 with its index after the audio");
-        input.keep(limit);
-        return await this.start(raw, await input.collect());
+      const verdict = raw ? "stream" : await input.sniff();
+      // Audio before its index. When the core can go back over it, it may still
+      // miss some, so it is buffered if it may be.
+      if (verdict !== "stream" && limit) {
+        const file = await input.readAll(limit);
+        if (file) return await this.start(raw, file);
+      }
+      if (verdict === "seek") {
+        throw new AudioCoreError("needs-seek", limit ? `longer than the ${limit} bytes it may buffer` : "an MP4 with its index after the audio");
       }
       if (limit) input.keep(limit);
       try {

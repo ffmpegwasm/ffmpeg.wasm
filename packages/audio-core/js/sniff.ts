@@ -13,11 +13,12 @@ const HELD = 512 * 1024;
 export const SNIFF_BYTES = 64 * 1024;
 
 /**
- * "seek" for an MP4 whose audio comes before its index, "stream" for anything
- * else, and "more" while it cannot be told yet. `ended` says that `data` is the
- * whole file.
+ * For an MP4 whose audio comes before its index: "seek" when that is too much
+ * audio for a stream, "held" when the core can still go back over it, though
+ * the MP4 demuxer may then miss some. "stream" for anything else, and "more"
+ * while it cannot be told yet. `ended` says that `data` is the whole file.
  */
-export const sniff = (data: Uint8Array, ended: boolean): "stream" | "seek" | "more" => {
+export const sniff = (data: Uint8Array, ended: boolean): "stream" | "held" | "seek" | "more" => {
   const view = new DataView(data.buffer, data.byteOffset, data.byteLength);
   const more = ended ? "stream" : "more";
 
@@ -33,7 +34,7 @@ export const sniff = (data: Uint8Array, ended: boolean): "stream" | "seek" | "mo
     }
     if (size < 8) return "stream"; // not boxes
 
-    if (type === "mdat") return pos + size <= HELD ? "stream" : "seek";
+    if (type === "mdat") return pos + size <= HELD ? "held" : "seek";
     // moof: fragments, which come in order.
     if (!SKIPPED.has(type) || size === Infinity) return "stream";
     pos += size;

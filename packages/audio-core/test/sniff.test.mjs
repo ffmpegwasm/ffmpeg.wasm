@@ -33,7 +33,7 @@ test("audio before the index has to be seeked, unless the core holds all of it",
   assert.equal(sniff(file(ftyp, box("mdat", 6e9)), false), "seek"); // a 64-bit size
   assert.equal(sniff(file(ftyp, box("mdat", 0)), false), "seek"); // to the end of the file
   assert.equal(sniff(box("mdat", 4e6), false), "seek"); // old QuickTime, without ftyp
-  assert.equal(sniff(file(ftyp, box("mdat", 100000)), false), "stream");
+  assert.equal(sniff(file(ftyp, box("mdat", 100000)), false), "held");
 });
 
 test("it waits for the header of the next box", () => {

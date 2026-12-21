@@ -45,7 +45,7 @@ const npy = new Blob([npyHeader(result.features), rows]);
   as an `.m4a` with its index at the end. Those fail with `needs-seek`: an MP4
   as soon as its first bytes show it. With `open(stream, undefined, { buffer })`
   they are read into memory instead, up to `buffer` bytes if it is a number, and
-  opened from there.
+  opened from there. So are small ones, which would mostly stream.
 - Loudness is measured, not changed. `loudnorm` changes it, for PCM output.
 
 ## Parts
