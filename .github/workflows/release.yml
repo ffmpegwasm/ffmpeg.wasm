@@ -6,11 +6,11 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Git tag / GitHub release to build and publish (e.g. v0.13.0)"
+        description: "Git tag / GitHub release to build and stage (e.g. v0.13.0)"
         required: true
         type: string
-      publish_npm:
-        description: "Publish all 5 packages to npm"
+      stage_npm:
+        description: "Stage all 5 packages on npm via OIDC trusted publishing"
         required: false
         default: true
         type: boolean
@@ -113,6 +113,8 @@ jobs:
         with:
           node-version: 24
           cache: pnpm
+      - name: Ensure npm CLI supports OIDC staged publishing (>= 11.15.0)
+        run: npm install -g npm@latest && npm --version
       - name: Install dependencies and build JS packages
         run: pnpm install --frozen-lockfile
       - name: Verify package versions match release tag
@@ -128,7 +130,6 @@ jobs:
       - name: Smoke test cores and Node.js wrapper
         run: pnpm test:unit --project 'core-*' --project node
       - name: Pack release assets
-        if: github.event_name == 'release' || inputs.upload_release_assets == true
         run: |
           mkdir -p release-assets
           for pkg in types util core core-mt ffmpeg; do
@@ -141,21 +142,32 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release upload "$RELEASE_TAG" release-assets/* --clobber
-      - name: Publish packages to npm
-        if: github.event_name == 'release' || inputs.publish_npm == true
-        env:
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - name: Stage packages on npm via OIDC trusted publishing
+        if: github.event_name == 'release' || inputs.stage_npm == true
         run: |
-          if [ -n "${NPM_TOKEN:-}" ]; then
-            printf '//registry.npmjs.org/:_authToken=%s\n' "$NPM_TOKEN" > "$HOME/.npmrc"
-          fi
           for pkg in types util core core-mt ffmpeg; do
             NAME=$(node -p "require('./packages/$pkg/package.json').name")
             VERSION=$(node -p "require('./packages/$pkg/package.json').version")
+            TARBALL="release-assets/ffmpeg-${pkg}-${VERSION}.tgz"
             if npm view "${NAME}@${VERSION}" version >/dev/null 2>&1; then
               echo "${NAME}@${VERSION} is already published, skipping."
               continue
             fi
-            echo "Publishing ${NAME}@${VERSION}..."
-            (cd "packages/$pkg" && pnpm publish --access public --no-git-checks --provenance)
+            echo "Staging ${NAME}@${VERSION} from ${TARBALL}..."
+            npm stage publish "${TARBALL}" --access public --provenance
           done
+      - name: Post manual approval reminder
+        if: github.event_name == 'release' || inputs.stage_npm == true
+        run: |
+          {
+            echo "## Staged npm release for \`${RELEASE_TAG}\`"
+            echo ""
+            echo "Trusted publishing is configured as **staged-only**. Packages are NOT live on npm until a maintainer approves them with 2FA:"
+            echo ""
+            echo '```bash'
+            echo "npm stage list"
+            echo "npm stage approve <stage-id>"
+            echo '```'
+            echo ""
+            echo "Approve all 5 packages (\`@ffmpeg/types\`, \`@ffmpeg/util\`, \`@ffmpeg/core\`, \`@ffmpeg/core-mt\`, \`@ffmpeg/ffmpeg\`) in dependency order via the CLI (npm >= 11.15.0) or on npmjs.com."
+          } >> "$GITHUB_STEP_SUMMARY"
