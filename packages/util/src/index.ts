@@ -46,16 +46,21 @@ const readFromBlobOrFile = (blob: Blob | File): Promise<Uint8Array> =>
  * await fetchFile(blob);
  * ```
  */
-export const fetchFile = async (
-  file?: string | File | Blob
-): Promise<Uint8Array> => {
-  let data: ArrayBuffer | number[];
+const httpError = (url: string | URL, resp: Response): Error =>
+  new Error(`Failed to fetch ${String(url)}: ${resp.status}${resp.statusText ? ` ${resp.statusText}` : ""}`);
 
-  if (typeof file === "string") {
+export const fetchFile = async (
+  file?: string | URL | File | Blob
+): Promise<Uint8Array> => {
+  let data: ArrayBuffer | Uint8Array | number[];
+
+  if (typeof file === "string" || file instanceof URL) {
     /* From a URL, including data: URLs */
-    data = await (await fetch(file)).arrayBuffer();
-  } else if (file instanceof URL) {
-    data = await (await fetch(file)).arrayBuffer();
+    const resp = await fetch(file);
+    if (!resp.ok) {
+      throw httpError(file, resp);
+    }
+    data = await resp.arrayBuffer();
   } else if (file instanceof File || file instanceof Blob) {
     data = await readFromBlobOrFile(file);
   } else {
@@ -99,6 +104,9 @@ export const downloadWithProgress = async (
   cb?: ProgressCallback
 ): Promise<ArrayBuffer> => {
   const resp = await fetch(url);
+  if (!resp.ok) {
+    throw httpError(url, resp);
+  }
   const fallback = resp.clone();
   let buf;
 
@@ -166,9 +174,16 @@ export const toBlobURL = async (
   progress = false,
   cb?: ProgressCallback
 ): Promise<string> => {
-  const buf = progress
-    ? await downloadWithProgress(url, cb)
-    : await (await fetch(url)).arrayBuffer();
+  let buf: ArrayBuffer;
+  if (progress) {
+    buf = await downloadWithProgress(url, cb);
+  } else {
+    const resp = await fetch(url);
+    if (!resp.ok) {
+      throw httpError(url, resp);
+    }
+    buf = await resp.arrayBuffer();
+  }
   const blob = new Blob([buf], { type: mimeType });
   return URL.createObjectURL(blob);
 };

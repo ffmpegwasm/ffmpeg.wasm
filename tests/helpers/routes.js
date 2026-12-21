@@ -10,6 +10,10 @@ export const testRoutes = () => ({
       const url = new URL(req.url, "http://localhost");
       const [, route, ...path] = url.pathname.split("/");
       if (route === "echo") return res.end(url.searchParams.get("body"));
+      if (route === "status") {
+        res.writeHead(Number(path[0]) || 404, { "Content-Type": "text/plain" });
+        return res.end("error");
+      }
 
       const body = await readFile(join(server.config.root, ...path));
       if (route === "gzip") {

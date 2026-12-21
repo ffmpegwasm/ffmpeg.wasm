@@ -36,7 +36,8 @@ test("renames a file", async ({ ffmpeg, dir }) => {
 
 test("rejects when reading a missing file, saying why", async ({ ffmpeg, dir }) => {
   const reading = ffmpeg.readFile(`${dir}/missing`);
-  await expect(reading).rejects.toMatch(/ENOENT/);
+  await expect(reading).rejects.toThrow(/ENOENT/);
+  await expect(ffmpeg.readFile(`${dir}/missing`)).rejects.toBeInstanceOf(Error);
 });
 
 test("rejects when deleting a missing file", async ({ ffmpeg, dir }) => {

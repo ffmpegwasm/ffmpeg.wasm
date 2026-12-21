@@ -35,3 +35,7 @@ test("returns an empty array for undefined", async () => {
   const data = await fetchFile();
   expect(data).toEqual(new Uint8Array(0));
 });
+
+test("rejects on HTTP error responses", async () => {
+  await expect(fetchFile("/__test/status/404")).rejects.toThrow(/404/);
+});

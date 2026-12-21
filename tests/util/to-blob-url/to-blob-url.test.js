@@ -18,3 +18,8 @@ test("reports progress when asked to", async () => {
   expect(last.done).toBe(true);
   expect(last.received).toBe(last.total);
 });
+
+test("rejects on HTTP error responses", async () => {
+  await expect(toBlobURL("/__test/status/404", "text/plain")).rejects.toThrow(/404/);
+  await expect(toBlobURL("/__test/status/500", "text/plain", true)).rejects.toThrow(/500/);
+});
