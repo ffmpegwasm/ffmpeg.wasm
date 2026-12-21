@@ -5,9 +5,9 @@ const fs = require("fs");
 const NPM_URL = "https://registry.npmjs.org";
 const ROOT = "public/assets";
 
-const FFMPEG_VERSION = "0.12.15";
-const UTIL_VERSION = "0.12.2";
-const CORE_VERSION = "0.12.10";
+const FFMPEG_VERSION = "0.13.0";
+const UTIL_VERSION = "0.13.0";
+const CORE_VERSION = "0.13.0";
 
 const FFMPEG_TGZ = `ffmpeg-${FFMPEG_VERSION}.tgz`;
 const UTIL_TGZ = `util-${UTIL_VERSION}.tgz`;
