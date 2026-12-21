@@ -2,9 +2,9 @@
 
 ### Does ffmpeg.wasm work in Node.js?
 
-Yes, since @ffmpeg/ffmpeg 0.13: the same `FFmpeg` class runs ffmpeg-core in a
-`worker_threads` worker, loads the installed `@ffmpeg/core` by default, and can
-mount host directories with `NODEFS`:
+Yes, since @ffmpeg/ffmpeg 0.13 (requires Node.js 22+): the same `FFmpeg` class
+runs ffmpeg-core in a `worker_threads` worker, loads the installed
+`@ffmpeg/core` by default, and can mount host directories with `NODEFS`:
 
 ```js
 import { FFmpeg } from "@ffmpeg/ffmpeg";
@@ -16,7 +16,9 @@ await ffmpeg.mount("NODEFS", { root: process.cwd() }, "/host");
 await ffmpeg.exec(["-i", "/host/input.webm", "/host/output.mp4"]);
 ```
 
-A native `ffmpeg` binary is still faster if you can ship one.
+In Node.js, `fetchFile()` from `@ffmpeg/util` only reads local files when given
+an explicit `file:` `URL` object (e.g. `fetchFile(pathToFileURL(path))`), not
+plain path strings. A native `ffmpeg` binary is still faster if you can ship one.
 
 ### Why ffmpeg.wasm is so slow comparing to ffmpeg?
 
@@ -32,7 +34,19 @@ To speed things up:
 - Remux with `-c copy` when you don't need to re-encode.
 - Mount large inputs with `WORKERFS` instead of copying them with `writeFile()`.
 - With `@ffmpeg/core-mt` on machines with many cores, `load({ threads: 8 })`
-  lets codecs use more threads.
+  lets codecs use more threads (default `Math.min(navigator.hardwareConcurrency, 4)`).
+  `@ffmpeg/core-mt` uses a fixed pool of 64 threads and fails any command that
+  exceeds it; because FFmpeg 9 spawns threads per demuxer, decoder, filter,
+  encoder, and muxer, commands with many inputs may need a lower `load({ threads })`
+  value or `-threads 1` in FFmpeg args.
+
+### Why don't `-re` or sleep-based timing flags wait in `@ffmpeg/core`?
+
+`@ffmpeg/core` (both the default Asyncify build and `@ffmpeg/core/jspi`) runs
+FFmpeg's threads cooperatively on a single thread. When every thread is
+blocked, the scheduler skips ahead to the next timer immediately rather than
+idling, so `-re` and similar real-time pacing flags run at full speed instead
+of waiting. Use `@ffmpeg/core-mt` if you need real-time sleeps.
 
 ### Is RTSP supported by ffmpeg.wasm?
 

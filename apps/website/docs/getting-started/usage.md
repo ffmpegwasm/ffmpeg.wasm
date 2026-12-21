@@ -11,7 +11,7 @@ It is recommended to read [Overview](/docs/overview) first.
 :::caution
 If you are a [vite](https://vitejs.dev/) user, use `esm` in **baseURL** instead of `umd`:
 
-~~https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd~~ => https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/esm
+~~https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/umd~~ => https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/esm
 :::
 
 ```jsx live
@@ -24,10 +24,10 @@ function() {
     const messageRef = useRef(null);
 
     const load = async () => {
-        const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd'
+        const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/umd'
         const ffmpeg = ffmpegRef.current;
         ffmpeg.on('log', ({ message }) => {
-            messageRef.current.innerHTML = message;
+            messageRef.current.textContent = message;
             console.log(message);
         });
         // toBlobURL is used to bypass CORS issue, urls with the same
@@ -68,7 +68,14 @@ function() {
 
 :::caution
 As SharedArrayBuffer is required for multithread version, make sure
-you have have fulfilled [Security Requirements](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer#security_requirements).
+you have fulfilled [Security Requirements](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer#security_requirements).
+
+`@ffmpeg/core-mt` starts a fixed pool of 64 threads and fails commands that
+need more. Because FFmpeg 9 allocates threads per demuxer, decoder, filter,
+encoder, and muxer, commands with many inputs can hit the limit. Pass
+`load({ ..., threads: 1 })` (default `Math.min(navigator.hardwareConcurrency, 4)`)
+or `-threads 1` in FFmpeg arguments to reduce thread usage, or increase
+`threads` on machines with many cores for simpler pipelines.
 :::
 
 ```jsx live
@@ -81,10 +88,10 @@ function() {
     const messageRef = useRef(null);
 
     const load = async () => {
-        const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core-mt@0.12.10/dist/umd'
+        const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core-mt@0.13.0/dist/umd'
         const ffmpeg = ffmpegRef.current;
         ffmpeg.on('log', ({ message }) => {
-            messageRef.current.innerHTML = message;
+            messageRef.current.textContent = message;
             console.log(message);
         });
         // toBlobURL is used to bypass CORS issue, urls with the same
@@ -133,10 +140,10 @@ function() {
     const messageRef = useRef(null);
 
     const load = async () => {
-        const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd'
+        const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/umd'
         const ffmpeg = ffmpegRef.current;
         ffmpeg.on('log', ({ message }) => {
-            messageRef.current.innerHTML = message;
+            messageRef.current.textContent = message;
             console.log(message);
         });
         // toBlobURL is used to bypass CORS issue, urls with the same
@@ -191,11 +198,11 @@ function() {
     const messageRef = useRef(null);
 
     const load = async () => {
-        const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd'
+        const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/umd'
         const ffmpeg = ffmpegRef.current;
         // Listen to progress event instead of log.
         ffmpeg.on('progress', ({ progress, time }) => {
-            messageRef.current.innerHTML = `${progress * 100} % (transcoded time: ${time / 1000000} s)`;
+            messageRef.current.textContent = `${progress * 100} % (transcoded time: ${time / 1000000} s)`;
         });
         // toBlobURL is used to bypass CORS issue, urls with the same
         // domain can be used directly.
@@ -242,10 +249,10 @@ function() {
     const messageRef = useRef(null);
 
     const load = async () => {
-        const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd'
+        const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/umd'
         const ffmpeg = ffmpegRef.current;
         ffmpeg.on('log', ({ message }) => {
-            messageRef.current.innerHTML = message;
+            messageRef.current.textContent = message;
             console.log(message);
         });
         // toBlobURL is used to bypass CORS issue, urls with the same
@@ -312,10 +319,10 @@ function() {
     const messageRef = useRef(null);
 
     const load = async () => {
-        const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd'
+        const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/umd'
         const ffmpeg = ffmpegRef.current;
         ffmpeg.on('log', ({ message }) => {
-            messageRef.current.innerHTML = message;
+            messageRef.current.textContent = message;
             console.log(message);
         });
         // toBlobURL is used to bypass CORS issue, urls with the same
@@ -371,10 +378,10 @@ function() {
     const messageRef = useRef(null);
 
     const load = async () => {
-        const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd'
+        const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/umd'
         const ffmpeg = ffmpegRef.current;
         ffmpeg.on('log', ({ message }) => {
-            messageRef.current.innerHTML = message;
+            messageRef.current.textContent = message;
             console.log(message);
         });
         // toBlobURL is used to bypass CORS issue, urls with the same

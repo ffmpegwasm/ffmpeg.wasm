@@ -1,0 +1,25 @@
+---
+slug: release-ffmpeg.wasm-0.13.0
+title: Release ffmpeg.wasm 0.13.0
+authors: [lucasgelfond, rinarjn]
+tags: [ffmpeg.wasm]
+---
+
+FFmpeg 9, WebAssembly JSPI, Node.js support, 4 GB WASM memory, and modern tooling.
+
+<!-- truncate -->
+
+Hi all! This is a big release, probably the largest yet. We have:
+
+- Upgraded from FFmpeg 5 → FFmpeg 9, adding ~120 codecs, formats, and filters
+- Fixed 90 GitHub issues-worth of correctness bugs — reproduced and added tests (with many fixed by the new architecture)
+- Added an opt-in WebAssembly JSPI single-threaded build (`@ffmpeg/core/jspi`) that avoids Asyncify instrumentation (~14% smaller raw)
+- Raised the max WASM memory ceiling from 2 GB → 4 GB for handling larger files
+- Modernized the package: upgraded from Emscripten 3 → Emscripten 6 (giving us usable Apple Silicon builds), Mocha → Vitest and Playwright, and pnpm throughout
+- Swapped to 7 patches on a pinned FFmpeg commit instead of vendoring, letting us delete ~30k LOC of vendored upstream code
+
+We made heavy use of agents for these changes (lots of tokens, ~10 human-hours, thanks [@rinarjn](https://github.com/rinarjn) for reviews here!). We have much more comprehensive test coverage now (including verification of the internal state machine via [aidenybai/tla-ts](https://github.com/aidenybai/tla-ts)) and in day-to-day use it works great.
+
+I built an ezgif-style in-browser file converter on top of `0.13.0` to demo — you can [try it out here](https://ffmpegwasm.lucasgelfond.online/).
+
+![ffmpeg.wasm 0.13 in-browser converter demo](https://ffmpegwasm.lucasgelfond.online/og-preview.gif)

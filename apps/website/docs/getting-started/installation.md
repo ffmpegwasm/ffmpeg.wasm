@@ -4,8 +4,8 @@ import TabItem from '@theme/TabItem';
 # Installation
 
 :::note
-ffmpeg.wasm only supports running in browser, see [FAQ](/docs/faq) for more
-details
+ffmpeg.wasm runs in browsers and in Node.js 22+; see [FAQ](/docs/faq) for
+details.
 :::
 
 ## Package Managers

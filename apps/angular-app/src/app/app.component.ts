@@ -1,10 +1,10 @@
-import { Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterOutlet } from '@angular/router';
 import { FFmpeg } from '@ffmpeg/ffmpeg';
 import { fetchFile, toBlobURL } from '@ffmpeg/util';
 
-const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/esm';
+const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/esm';
 
 @Component({
   selector: 'app-root',
@@ -12,6 +12,7 @@ const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/esm';
   imports: [CommonModule, RouterOutlet],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css',
+  changeDetection: ChangeDetectionStrategy.Eager,
 })
 export class AppComponent {
   loaded = false;
@@ -40,9 +41,8 @@ export class AppComponent {
     await this.ffmpeg.writeFile('input.avi', await fetchFile(videoURL));
     await this.ffmpeg.exec(['-i', 'input.avi', 'output.mp4']);
     const fileData = await this.ffmpeg.readFile('output.mp4');
-    const data = new Uint8Array(fileData as ArrayBuffer);
     this.videoURL = URL.createObjectURL(
-      new Blob([data.buffer], { type: 'video/mp4' }),
+      new Blob([fileData as Uint8Array<ArrayBuffer>], { type: 'video/mp4' }),
     );
   }
 }

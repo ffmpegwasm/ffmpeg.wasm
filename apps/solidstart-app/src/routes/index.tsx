@@ -2,7 +2,7 @@ import { FFmpeg } from '@ffmpeg/ffmpeg';
 import { fetchFile, toBlobURL } from '@ffmpeg/util';
 import { createSignal, Show } from 'solid-js';
 
-const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/esm';
+const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/esm';
 const videoURL =
   'https://raw.githubusercontent.com/ffmpegwasm/testdata/master/video-15s.avi';
 
@@ -17,7 +17,7 @@ export default function Home() {
     setIsLoading(true);
     const ffmpeg = ffmpegRef;
     ffmpeg.on('log', ({ message }) => {
-      if (messageRef) messageRef.innerHTML = message;
+      if (messageRef) messageRef.textContent = message;
     });
     // toBlobURL is used to bypass CORS issue, urls with the same
     // domain can be used directly.
