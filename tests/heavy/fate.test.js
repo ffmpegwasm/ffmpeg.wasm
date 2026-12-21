@@ -26,7 +26,11 @@ if (inject("core") === "mt") {
 
 const decode = decoder();
 
-test.for(samples)("%s", async (sample) => {
+// Compare every sample pinned in fate.tsv; newly added upstream FATE rsync
+// files shouldn't break CI until the baseline is intentionally refreshed.
+const pinnedSamples = samples.filter((sample) => baseline.has(sample));
+
+test.for(pinnedSamples)("%s", async (sample) => {
   const result = await decode(sample);
   expect(result).toEqual(baseline.get(sample));
 });

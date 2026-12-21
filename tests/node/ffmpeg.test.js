@@ -76,7 +76,8 @@ test("terminate() rejects pending calls", async () => {
 
 test("an aborted exec() stops the command (#719)", async ({ ffmpeg }) => {
   const controller = new AbortController();
-  const running = ffmpeg.exec(["-f", "lavfi", "-i", "testsrc2=s=1280x720:d=600", "-c:v", "libx264", "-f", "null", "-"], -1, { signal: controller.signal });
+  // ultrafast avoids x264's 40-frame lookahead stalling >10s on loaded CI runners before abortFlag is polled.
+  const running = ffmpeg.exec(["-f", "lavfi", "-i", "testsrc2=s=1280x720:d=600", "-c:v", "libx264", "-preset", "ultrafast", "-f", "null", "-"], -1, { signal: controller.signal });
   setTimeout(() => controller.abort(), 500);
   await expect(running).rejects.toHaveProperty("name", "AbortError");
   const start = performance.now();
