@@ -96,7 +96,8 @@ struct ACContext {
     int64_t input_size;         /* -1 when unknown */
     int64_t input_pos;
     int input_seekable;
-    int known_format;
+    const AVInputFormat *known_format;  /* once probed, or named */
+    int seek_refused;           /* a stream could not go where the demuxer asked */
     char *input_name;
     char *input_format;
     int raw_rate, raw_channels;

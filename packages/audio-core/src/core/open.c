@@ -100,7 +100,7 @@ int open_input(ACContext *c)
         return ret;
     }
 
-    c->known_format = 1;
+    c->known_format = format;
 
     /* On failure this frees fmt, but not the custom pb. */
     ret = avformat_open_input(&c->fmt, c->input_name, format, &opts);

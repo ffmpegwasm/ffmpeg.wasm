@@ -1,4 +1,6 @@
 /* Reader: demuxes, decodes and resamples the input into blocks */
+#include <string.h>
+
 #include <libavutil/samplefmt.h>
 
 #include "context.h"
@@ -200,12 +202,25 @@ static void update_read(ACContext *c, const AVPacket *pkt)
 }
 
 /*
- * Why nothing could be read. Demuxers do not say when the reason was that they
- * could not seek, so for a stream of a known format that is the assumption.
+ * Why nothing could be read: err is what opening failed with, or 0 when it
+ * worked and no audio came. A stream may have needed to seek. Most demuxers try,
+ * and are refused: MP4 with its index after the audio. These give up without
+ * trying, when what they need comes later in the file: WavPack with more than
+ * two channels or DSD, AIFF with the sound before its format, WAV with the data
+ * before it, and CAF with its packet table after the data.
  */
-static int unreadable(const ACContext *c)
+static int unreadable(const ACContext *c, int err)
 {
-    return c->known_format && !c->input_seekable ? AC_NEEDS_SEEK : AC_UNSUPPORTED;
+    static const char *const give_up[] = { "aiff", "caf", "w64", "wav", "wv" };
+
+    if (c->input_seekable || !c->known_format || err == AVERROR_DECODER_NOT_FOUND)
+        return AC_UNSUPPORTED;
+    if (c->seek_refused)
+        return AC_NEEDS_SEEK;
+    for (int i = 0; i < FF_ARRAY_ELEMS(give_up); i++)
+        if (!strcmp(c->known_format->name, give_up[i]))
+            return AC_NEEDS_SEEK;
+    return AC_UNSUPPORTED;
 }
 
 static int read_all(ACContext *c)
@@ -246,7 +261,7 @@ static int read_all(ACContext *c)
     c->read_ppm = 1000000;
 
     if (!c->nb_samples) {
-        fail(c, unreadable(c), 0);
+        fail(c, unreadable(c, 0), 0);
         ret = AVERROR_EXIT;
         goto end;
     }
@@ -273,7 +288,7 @@ void run_reader(ACContext *c)
         ret = AVERROR(ENOMEM);
 
     if (ret < 0) {
-        fail(c, ret == AVERROR(ENOMEM) ? AC_FAILED : unreadable(c), ret);
+        fail(c, ret == AVERROR(ENOMEM) ? AC_FAILED : unreadable(c, ret), ret);
     } else {
         c->host.event(c->host.opaque, AC_EVENT_OPENED);
 

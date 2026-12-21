@@ -164,6 +164,18 @@ test("errors have a code", async () => {
   const unreadable = new Blob([wav]);
   unreadable.slice = () => ({ arrayBuffer: () => Promise.reject(new Error("gone")) });
   assert.equal(await code(unreadable, mp4), "read-failed");
+
+  // The sound before its format: the demuxer has to look ahead.
+  const dataFirst = new Uint8Array(wav.length);
+  dataFirst.set(wav.subarray(0, 12));
+  dataFirst.set(wav.subarray(36), 12);
+  dataFirst.set(wav.subarray(12, 36), wav.length - 24);
+  assert.equal(await code(split(dataFirst, 1e5), mp4), "needs-seek");
+  assert.equal((await run(new Blob([dataFirst]), mp4)).type, "finished");
+  // A codec this build does not have: seeking would not help.
+  const unknownCodec = wav.slice();
+  new DataView(unknownCodec.buffer).setUint16(20, 0x1234, true);
+  assert.equal(await code(split(unknownCodec, 1e5), mp4), "unsupported");
 });
 
 test("several jobs at once", async () => {

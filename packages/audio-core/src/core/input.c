@@ -120,8 +120,10 @@ int64_t seek_input(void *opaque, int64_t offset, int whence)
                 held = 1;
         pthread_mutex_unlock(&c->lock);
 
-        if (!held)
+        if (!held) {
+            c->seek_refused = 1;
             return AVERROR(EPIPE);
+        }
     }
 
     return c->input_pos = offset;
