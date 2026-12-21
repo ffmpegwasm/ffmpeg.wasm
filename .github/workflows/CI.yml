@@ -51,7 +51,7 @@ jobs:
         # its own libraries: built with wasm exceptions
         run: make prd-jspi EXTRA_ARGS="--cache-from=type=local,src=build-cache-jspi --cache-to=type=local,dest=build-cache-jspi,mode=max"
       - name: Upload core
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: ffmpeg-core
           path: packages/core/dist/*
@@ -76,7 +76,7 @@ jobs:
       - name: Build ffmpeg-core-mt
         run: make prd-mt EXTRA_ARGS="--cache-from=type=local,src=build-cache-mt --cache-to=type=local,dest=build-cache-mt,mode=max"
       - name: Upload core-mt
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: ffmpeg-core-mt
           path: packages/core-mt/dist/*
@@ -188,7 +188,7 @@ jobs:
       - name: Benchmarks
         if: always()
         run: pnpm bench --reporter=default --reporter=json --outputFile.json=tests/heavy/results/bench.json
-      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
           name: heavy-results
@@ -221,7 +221,7 @@ jobs:
       - run: pnpm test:install
       - name: Fuzz
         run: pnpm fuzz --time=900 --seed=${{ github.run_id }}
-      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: failure()
         with:
           name: fuzz-crashes
