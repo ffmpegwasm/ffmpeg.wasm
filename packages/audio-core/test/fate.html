@@ -1,0 +1,97 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>FATE</title>
+<!--
+  Opens every file of the FATE suite (see fate.sh) through AudioCore.open(): as
+  a Blob, and as a stream three times, unbuffered in chunks of 64 kB, and with
+  `buffer` in chunks of 64 kB and of 997 bytes. A stream has to give what the
+  Blob gives, or fail with needs-seek when unbuffered. Takes a few minutes.
+
+    node test/serve.mjs, then open http://127.0.0.1:3002/test/fate.html
+
+  The title turns "ok" or "FAIL", and window.results has it all.
+-->
+<pre id="log"></pre>
+<script type="module">
+  import { AudioCore } from "../dist/index.js";
+
+  // Wrong, and why. As of December 2026.
+  const KNOWN = {
+    // FFmpeg's MP4 demuxer misses part of the last fragment on a stream.
+    "mov/aac-fragmented-v1.mov": "stream short",
+    // These fail as files too, but look like files that need seeking.
+    "caf/aac-empty.caf": "stream needs-seek",
+    "caf/opus-4ch.caf": "stream needs-seek",
+    "lossless-audio/als_09_512ch2k16b.mp4": "stream needs-seek",
+  };
+
+  const log = (text) => (document.querySelector("#log").textContent += text + "\n");
+  const status = document.createTextNode("");
+  document.body.prepend(status);
+  const names = await (await fetch("fate/list.json")).json();
+  let core = await AudioCore.load();
+
+  const chunked = (bytes, size) => {
+    let pos = 0;
+    return new ReadableStream({
+      pull(controller) {
+        if (pos >= bytes.length) return controller.close();
+        controller.enqueue(bytes.slice(pos, pos + size));
+        pos += size;
+      },
+    }, { highWaterMark: 0 });
+  };
+
+  const once = async (input, options) => {
+    if (!core.alive) core = await AudioCore.load();
+    const signal = AbortSignal.timeout(60000);
+    const timeout = new Promise((_, reject) => signal.addEventListener("abort", () => reject(new Error("timeout"))));
+    try {
+      const track = await Promise.race([core.open(input, undefined, options), timeout]);
+      const result = await track.run({ output: "none", measure: true }, { signal }).result;
+      return { duration: result.duration, loudness: result.loudness };
+    } catch (error) {
+      return { code: signal.aborted ? "timeout" : !core.alive ? "crash" : (error.code ?? String(error)) };
+    }
+  };
+
+  const same = (a, b) => a.duration !== undefined && b.duration !== undefined &&
+    Math.abs(a.duration - b.duration) < 0.05 && (a.loudness === b.loudness || Math.abs(a.loudness - b.loudness) < 0.05);
+
+  /** What is wrong with a stream, if anything. */
+  const judge = (file, stream, buffered) => {
+    if (["crash", "timeout"].includes(stream.code)) return stream.code;
+    if (same(file, stream)) return undefined;
+    if (file.code) return stream.code === file.code || (!buffered && stream.code !== "needs-seek") ? undefined : stream.code;
+    if (!buffered && stream.code === "needs-seek") return undefined;
+    return stream.code ?? "short";
+  };
+
+  window.results = [];
+  let wrong = 0;
+  let surprises = 0;
+  for (const [i, name] of names.entries()) {
+    status.textContent = `${i + 1}/${names.length} ${name}`;
+    const bytes = new Uint8Array(await (await fetch("fate/" + name)).arrayBuffer());
+    const file = await once(new Blob([bytes]));
+    const r = {
+      name, file,
+      stream: await once(chunked(bytes, 65536)),
+      buffered: await once(chunked(bytes, 65536), { buffer: true }),
+      bufferedOdd: await once(chunked(bytes, 997), { buffer: true }),
+    };
+    window.results.push(r);
+    for (const [mode, buffered] of [["stream", false], ["buffered", true], ["bufferedOdd", true]]) {
+      const problem = judge(file, r[mode], buffered);
+      const known = KNOWN[name] === `${mode} ${problem}`;
+      if (problem) wrong++;
+      if (problem && !known) {
+        surprises++;
+        log(`WRONG  ${mode} ${name}: ${problem}, file ${JSON.stringify(file)}, stream ${JSON.stringify(r[mode])}`);
+      }
+    }
+    if (KNOWN[name] && !judge(file, r.stream, false)) log(`FIXED  ${name}: was ${KNOWN[name]}`);
+  }
+  status.textContent = `${names.length} files, ${wrong} wrong, ${surprises} not known to be`;
+  document.title = surprises ? "FAIL" : "ok";
+</script>

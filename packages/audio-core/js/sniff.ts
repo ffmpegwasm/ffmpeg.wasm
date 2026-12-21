@@ -24,19 +24,24 @@ export const sniff = (data: Uint8Array, ended: boolean): "stream" | "held" | "se
 
   for (let pos = 0; ; ) {
     if (pos + 8 > data.length) return more;
+
     const type = String.fromCharCode(...data.subarray(pos + 4, pos + 8));
     let size = view.getUint32(pos);
+
     if (size === 1) {
       if (pos + 16 > data.length) return more;
       size = Number(view.getBigUint64(pos + 8));
     } else if (size === 0) {
       size = Infinity; // to the end of the file
     }
+
     if (size < 8) return "stream"; // not boxes
 
     if (type === "mdat") return pos + size <= HELD ? "held" : "seek";
+
     // moof: fragments, which come in order.
     if (!SKIPPED.has(type) || size === Infinity) return "stream";
+
     pos += size;
   }
 };

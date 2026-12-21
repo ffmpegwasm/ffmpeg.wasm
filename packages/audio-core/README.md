@@ -104,5 +104,23 @@ ThreadSanitizer. Each script says what it needs at its top.
     cmake -S packages/audio-core -B build-native \
       -DFFMPEG_SOURCE=<FFmpeg source> -DFFMPEG_BUILD=<build dir> -DFDK_AAC=<prefix>
 
+### FFmpeg's test files
+
+FFmpeg's FATE suite has hundreds of odd and damaged audio files. Opening each as
+a file and as a stream shows whether a stream gives the same, and whether
+`needs-seek` is right when it does not: the cases this was tuned on are an MP4
+with its index at the end, APE, WavPack with more than two channels, a WAV with
+its data first, and files without a stream that can be decoded.
+
+    test/fate.sh                             # the audio of it, 550 MB, into test/fate
+    python3 test/fate.py <native host>       # every file with the native host
+    node test/serve.mjs                      # then open http://127.0.0.1:3002/test/fate.html
+
+`fate.py` compares the core alone, as a file and with `--stream`. `fate.html`
+goes through `AudioCore.open()`, so it also checks what `open()` adds to a
+stream: the look at an MP4's first boxes, and `buffer`. Each takes a few
+minutes, lists the files it finds wrong, and knows which ones are wrong
+already, and why. Add to that list only with a reason.
+
 FFmpeg is the `wasm9.1` tag of our fork, for its `adumpwave` filter. The old
 `ffmpeg-core` stays on `wasm8.1`.
