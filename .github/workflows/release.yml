@@ -145,6 +145,7 @@ jobs:
       - name: Stage packages on npm via OIDC trusted publishing
         if: github.event_name == 'release' || inputs.stage_npm == true
         run: |
+          FAILED=0
           for pkg in types util core core-mt ffmpeg; do
             NAME=$(node -p "require('./packages/$pkg/package.json').name")
             VERSION=$(node -p "require('./packages/$pkg/package.json').version")
@@ -154,8 +155,19 @@ jobs:
               continue
             fi
             echo "Staging ${NAME}@${VERSION} from ${TARBALL}..."
-            npm stage publish "${TARBALL}" --access public --provenance
+            STATUS=0
+            OUT=$(npm stage publish "${TARBALL}" --access public --provenance 2>&1) || STATUS=$?
+            echo "$OUT"
+            if [ "$STATUS" -ne 0 ]; then
+              if echo "$OUT" | grep -qiE "already staged|previously staged|409"; then
+                echo "${NAME}@${VERSION} is already staged, skipping."
+              else
+                echo "::error::Failed to stage ${NAME}@${VERSION}"
+                FAILED=1
+              fi
+            fi
           done
+          exit "$FAILED"
       - name: Post manual approval reminder
         if: github.event_name == 'release' || inputs.stage_npm == true
         run: |
