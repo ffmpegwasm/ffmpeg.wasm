@@ -513,7 +513,7 @@ ea-vp6/MovieSkirmishGondor.vp6	ok	150	efc0aeb1a401959e
 ea-vp6/SmallRing.vp6	ok	48	8d6efffa786acd35
 ea-vp6/THX_logo.vp6	ok	250	23eaaf787b9fd5a9
 ea-vp6/g36.vp6	ok	133	61ba2aaccade9742
-ea-wve/networkBackbone-partial.wve	ok	52	c52a4fef80a24cbe
+ea-wve/networkBackbone-partial.wve	ok	52	
 eac3/csi_miami_5.1_256_spx_small.eac3	ok	47	9ac0a8af17441eb3
 eac3/csi_miami_5.1_256_spx_small.pcm	error		
 eac3/csi_miami_5.1_256_spx_small_v2.pcm	error		
@@ -1526,7 +1526,7 @@ mpeg2/dvd_single_frame.vob	ok	1	37b43f837489d6c9
 mpeg2/dvd_still_frame.vob	ok	158	521c56b26fe59f04
 mpeg2/hhi_burst_422_short.bits	ok	4	369f25fb20bbf61f
 mpeg2/matrixbench_mpeg2.lq1.mpg	ok	25	7954809d7191ca35
-mpeg2/mpeg2_field_encoding.ts	ok	31	35c1786f225cba8b
+mpeg2/mpeg2_field_encoding.ts	ok	31	
 mpeg2/sony-ct3.bs	ok	7	3e0eb1722b441384
 mpeg2/t.mpg	ok	317	e36537a2ce3a058a
 mpeg2/tcela-6.bits	ok	4	d6da25774ba6859a

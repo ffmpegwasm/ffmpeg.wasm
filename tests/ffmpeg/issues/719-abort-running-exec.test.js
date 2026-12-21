@@ -7,7 +7,7 @@ import { test } from "../../helpers/ffmpeg.js";
 test.runIf(crossOriginIsolated)("an aborted exec() stops running", { timeout: 120000 }, async ({ ffmpeg }) => {
   const controller = new AbortController();
   const running = ffmpeg.exec(
-    ["-f", "lavfi", "-i", "testsrc2=s=1280x720:d=600", "-c:v", "libx264", "-f", "null", "-"],
+    ["-f", "lavfi", "-i", "testsrc2=s=1280x720:d=600", "-c:v", "libx264", "-preset", "ultrafast", "-f", "null", "-"],
     -1,
     { signal: controller.signal }
   );
