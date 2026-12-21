@@ -38,4 +38,13 @@ Try the [in-browser converter demo](https://ffmpegwasm.lucasgelfond.online/) pow
 - [FAQ](https://ffmpegwasm.netlify.app/docs/faq)
 - [Contribution](https://ffmpegwasm.netlify.app/docs/contribution/core)
 
+## Releasing (Maintainers)
+
+Publishing a GitHub Release (or manually running [`.github/workflows/release.yml`](.github/workflows/release.yml) with a tag) builds the WASM cores, uploads all 5 `.tgz` tarballs + `SHA256SUMS.txt` to the GitHub Release, and **stages** every package on npm via OIDC Trusted Publishing (`npm stage publish`).
+
+**Packages do not go live on npm automatically.** Trusted publishing is configured as staged-only, so after the workflow finishes a maintainer must still complete publishing locally with 2FA for **all 5 packages** (`@ffmpeg/types`, `@ffmpeg/util`, `@ffmpeg/core`, `@ffmpeg/core-mt`, `@ffmpeg/ffmpeg`) so they stay in sync:
+
+- Approve each staged package via `npm stage list` and `npm stage approve <stage-id>` (requires npm CLI `>= 11.15.0`, or approve under **Staged Packages** on npmjs.com), **or**
+- Publish the packed `.tgz` tarballs directly with `npm publish <tarball> --access public` after `npm login` (in dependency order: `types` → `util` → `core` → `core-mt` → `ffmpeg`).
+
 Please sponsor ffmpeg.wasm to make it sustainable. :heart:
