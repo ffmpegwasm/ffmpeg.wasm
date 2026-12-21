@@ -1,5 +1,6 @@
 import { STREAMS, type FromWorker, type LoadOptions, type StreamName, type ToWorker } from "./protocol.js";
-import { AudioCoreError, type RawFormat, type Result, type RunOptions, type TrackInfo } from "./types.js";
+import { sniff, SNIFF_BYTES } from "./sniff.js";
+import { AudioCoreError, type OpenOptions, type RawFormat, type Result, type RunOptions, type TrackInfo } from "./types.js";
 
 export { npyHeader } from "./npy.js";
 export * from "./types.js";
@@ -80,6 +81,96 @@ class Output {
 
   fail(error: unknown): void {
     this.controller.error(error);
+  }
+}
+
+const concat = (chunks: Uint8Array[]) => {
+  const all = new Uint8Array(chunks.reduce((size, chunk) => size + chunk.length, 0));
+  chunks.reduce((pos, chunk) => (all.set(chunk, pos), pos + chunk.length), 0);
+  return all;
+};
+
+/**
+ * The reader of a stream that is opened, with what was read ahead put back in
+ * front. It can keep what it reads, to read all of it again from a Blob.
+ */
+class StreamInput {
+  private readonly ahead: Uint8Array[] = [];
+  private ended = false;
+  /** Reads go one at a time, so that every chunk is kept in order. */
+  private last: Promise<unknown> = Promise.resolve();
+  private kept?: Uint8Array[];
+  private keptSize = 0;
+  private limit = 0;
+
+  constructor(private readonly reader: ReadableStreamDefaultReader<Uint8Array>) {}
+
+  /** Reads ahead until the first bytes tell, or cannot. */
+  async sniff(): Promise<"stream" | "seek"> {
+    for (let size = 0; ; ) {
+      const chunk = await this.take();
+      if (chunk) {
+        this.ahead.push(chunk);
+        size += chunk.length;
+      }
+      const verdict = sniff(concat(this.ahead), this.ended);
+      if (verdict !== "more") return verdict;
+      if (size >= SNIFF_BYTES) return "stream";
+    }
+  }
+
+  /** Keeps what is read from now on, while it is no more than limit bytes. */
+  keep(limit: number): void {
+    this.kept = [];
+    this.keptSize = 0;
+    this.limit = limit;
+  }
+
+  /** Lets go of what was kept. */
+  forget(): void {
+    this.kept = undefined;
+  }
+
+  /** Has kept everything that was read. */
+  get whole(): boolean {
+    return this.kept !== undefined;
+  }
+
+  /** The next chunk, or null at the end. */
+  read(): Promise<Uint8Array | null> {
+    const next = this.last.then(async () => {
+      const chunk = this.ahead.shift() ?? (await this.take());
+      if (chunk && this.kept) {
+        this.kept.push(chunk);
+        this.keptSize += chunk.length;
+        if (this.keptSize > this.limit) this.forget();
+      }
+      return chunk;
+    });
+    this.last = next.catch(() => {});
+    return next;
+  }
+
+  /** The whole file: what was kept, and the rest of the stream. */
+  async collect(): Promise<Blob> {
+    while (this.kept && (await this.read()) !== null);
+    if (!this.kept) throw new AudioCoreError("needs-seek", `longer than the ${this.limit} bytes it may buffer`);
+    return new Blob(this.kept as Uint8Array<ArrayBuffer>[]);
+  }
+
+  cancel(): void {
+    this.reader.cancel().catch(() => {});
+  }
+
+  private async take(): Promise<Uint8Array | null> {
+    if (this.ended) return null;
+    try {
+      const { value, done } = await this.reader.read();
+      this.ended = done;
+      return value ?? null;
+    } catch (error) {
+      throw new AudioCoreError("read-failed", String(error));
+    }
   }
 }
 
@@ -207,35 +298,67 @@ export class AudioCore {
 
   /**
    * Reads as much as it takes to know the format. A File or Blob can be of
-   * any format; a stream only of one that can be read front to back.
+   * any format; a stream only of one that can be read front to back, unless
+   * `buffer` lets it be read into memory first.
    */
-  open(input: Blob | ReadableStream<Uint8Array>, raw?: RawFormat): Promise<Track> {
+  open(input: Blob | ReadableStream<Uint8Array>, raw?: RawFormat, { buffer }: OpenOptions = {}): Promise<Track> {
+    if (input instanceof Blob) return this.start(raw, input);
+    return this.openStream(new StreamInput(input.getReader()), raw, buffer === true ? Infinity : buffer || 0);
+  }
+
+  private async openStream(input: StreamInput, raw: RawFormat | undefined, limit: number): Promise<Track> {
+    try {
+      // Headerless PCM is never in the way.
+      if (!raw && (await input.sniff()) === "seek") {
+        if (!limit) throw new AudioCoreError("needs-seek", "an MP4 with its index after the audio");
+        input.keep(limit);
+        return await this.start(raw, await input.collect());
+      }
+      if (limit) input.keep(limit);
+      try {
+        return await this.start(raw, undefined, input);
+      } catch (error) {
+        // Some demuxers give up on a stream as soon as they see they cannot go on.
+        if (!(error instanceof AudioCoreError && error.code === "needs-seek" && input.whole)) throw error;
+        return await this.start(raw, await input.collect());
+      }
+    } catch (error) {
+      input.cancel();
+      throw error;
+    }
+  }
+
+  /** Opens a file, or the input of a stream. */
+  private start(raw: RawFormat | undefined, file?: Blob, input?: StreamInput): Promise<Track> {
     if (!this.running) return Promise.reject(new AudioCoreError("failed", "the core is not running"));
     const id = this.nextId++;
     const post = (message: ToWorker) => this.worker.postMessage(message);
-    const reader = input instanceof Blob ? undefined : input.getReader();
-
-    const pull = () =>
-      reader?.read().then(
-        // Copied, not transferred: the chunk belongs to whoever made it.
-        ({ value }) => post({ type: "chunk", id, chunk: value ?? null }),
-        () => post({ type: "chunk-failed", id })
-      );
+    let opened = false;
 
     return new Promise((resolve, reject) => {
       let listener = (message: TrackMessage) => {
         if (message.type === "opened") {
+          opened = true;
+          input?.forget();
           resolve(new Track(message.info, id, post, (next) => (listener = next)));
         } else if (message.type === "failed") {
           reject(new AudioCoreError(message.code, message.detail));
         }
       };
       this.listeners.set(id, (message) => {
-        if (message.type === "pull") pull();
-        else listener(message);
-        if (message.type === "finished" || message.type === "failed") reader?.cancel().catch(() => {});
+        if (message.type === "pull") {
+          input?.read().then(
+            // Copied, not transferred: the chunk belongs to whoever made it.
+            (chunk) => post({ type: "chunk", id, chunk }),
+            () => post({ type: "chunk-failed", id })
+          );
+        } else {
+          listener(message);
+        }
+        // Until it opens, the stream is up to openStream().
+        if (opened && (message.type === "finished" || message.type === "failed")) input?.cancel();
       });
-      post({ type: "open", id, file: input instanceof Blob ? input : undefined, raw });
+      post({ type: "open", id, file, raw });
     });
   }
 

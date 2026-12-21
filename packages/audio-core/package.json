@@ -15,7 +15,7 @@
   "scripts": {
     "build": "tsc",
     "prepack": "tsc",
-    "test": "node --test test/engine.test.mjs"
+    "test": "node --test test/engine.test.mjs test/sniff.test.mjs"
   },
   "files": [
     "dist"

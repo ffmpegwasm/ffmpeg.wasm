@@ -9,6 +9,16 @@ export interface RawFormat {
   channels: number;
 }
 
+export interface OpenOptions {
+  /**
+   * For a stream of a file that cannot be read front to back, such as an MP4
+   * with its index after the audio: read all of it into memory, and open that.
+   * true, or the most bytes to hold. Without it, or past that, such a stream
+   * fails with "needs-seek", from its first bytes where they tell.
+   */
+  buffer?: boolean | number;
+}
+
 export interface TrackInfo {
   /** FFmpeg's names. */
   format: string;
@@ -82,7 +92,7 @@ export type ErrorCode =
   | "cancelled"
   /** Not audio, or a format this build cannot decode. */
   | "unsupported"
-  /** The file cannot be read front to back: open it as a File or Blob. */
+  /** The file cannot be read front to back: open it as a File or Blob, or with `buffer`. */
   | "needs-seek"
   | "too-long"
   | "read-failed"

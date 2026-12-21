@@ -42,7 +42,10 @@ const npy = new Blob([npyHeader(result.features), rows]);
 - Errors are `AudioCoreError`s with a `code`: see `js/types.ts`. A job stopped
   through `signal` fails with the signal's reason instead.
 - A `ReadableStream` is read front to back, which some files do not allow, such
-  as an `.m4a` with its index at the end. Those fail with `needs-seek`.
+  as an `.m4a` with its index at the end. Those fail with `needs-seek`: an MP4
+  as soon as its first bytes show it. With `open(stream, undefined, { buffer })`
+  they are read into memory instead, up to `buffer` bytes if it is a number, and
+  opened from there.
 - Loudness is measured, not changed. `loudnorm` changes it, for PCM output.
 
 ## Parts

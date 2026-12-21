@@ -54,6 +54,36 @@
     const pcm = stream.run({ output: "f32" });
     check("stream to pcm", (await read(pcm.audio)).length === Math.round((await pcm.result).duration * 44100) * 8);
 
+    // A stream that counts what was taken from it.
+    const counted = (bytes) => {
+      const counter = { taken: 0 };
+      counter.stream = new ReadableStream({
+        pull: (controller) => {
+          const chunk = bytes.slice(counter.taken, counter.taken + 16384);
+          counter.taken += chunk.length;
+          if (chunk.length) controller.enqueue(chunk);
+          else controller.close();
+        },
+      }, { highWaterMark: 0 });
+      return counter;
+    };
+    const moovLast = new Uint8Array(await (await fetch("fixtures/moov-last.m4a")).arrayBuffer());
+    const early = counted(moovLast);
+    check("an index after the audio fails at once", (await codeOf(core.open(early.stream))) === "needs-seek" && early.taken < 65536,
+      `after ${early.taken} bytes`);
+    const buffered = (await core.open(counted(moovLast).stream, undefined, { buffer: true })).run({ output: "none", measure: true });
+    check("unless buffered", Math.abs((await buffered.result).duration - 40) < 0.05, `${(await buffered.result).duration} s`);
+    check("but not past the limit", (await codeOf(core.open(counted(moovLast).stream, undefined, { buffer: 100000 }))) === "needs-seek");
+    // Found out by the core: the sound before its format.
+    const short = makeWav(5);
+    const dataFirst = new Uint8Array(short.length);
+    dataFirst.set(short.subarray(0, 12));
+    dataFirst.set(short.subarray(36), 12);
+    dataFirst.set(short.subarray(12, 36), short.length - 24);
+    check("a WAV that needs seeking", (await codeOf(core.open(counted(dataFirst).stream))) === "needs-seek");
+    const retried = (await core.open(counted(dataFirst).stream, undefined, { buffer: 1e7 })).run({ output: "none" });
+    check("is opened again, buffered", (await retried.result).duration === 5);
+
     const raw = await core.open(new Blob([new Int16Array(48000 * 2 * 5).map((_, i) => Math.sin(i / 20) * 3000)]), {
       format: "s16le", sampleRate: 48000, channels: 2,
     });
