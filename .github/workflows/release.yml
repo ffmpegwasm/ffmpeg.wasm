@@ -148,7 +148,7 @@ jobs:
           for pkg in types util core core-mt ffmpeg; do
             NAME=$(node -p "require('./packages/$pkg/package.json').name")
             VERSION=$(node -p "require('./packages/$pkg/package.json').version")
-            TARBALL="release-assets/ffmpeg-${pkg}-${VERSION}.tgz"
+            TARBALL="./release-assets/ffmpeg-${pkg}-${VERSION}.tgz"
             if npm view "${NAME}@${VERSION}" version >/dev/null 2>&1; then
               echo "${NAME}@${VERSION} is already published, skipping."
               continue
