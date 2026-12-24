@@ -32,6 +32,7 @@ RUN apt-get update && \
 FROM emsdk-base AS x264-builder
 # stable branch
 ADD https://code.videolan.org/videolan/x264.git#b35605ace3ddf7c1a5d67a2eb553f034aef41d55 /src
+COPY src/msa /msa
 COPY build/x264.sh /src/build.sh
 RUN bash -x /src/build.sh
 
