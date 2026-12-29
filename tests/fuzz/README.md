@@ -24,7 +24,7 @@ Strategies are files in `strategies/` exporting
 | `args` | random filters, encoders, muxers and options with edge-case values on generated input |
 | `api` | random sequences of file and command calls with odd paths and data |
 
-Seed media is generated with ffmpeg.wasm itself (`SEEDS` in `lib.mjs`) and
+Seed media is generated with ffmpeg.wasm itself (`SEEDS` in `lib.ts`) and
 cached in `.cache/fuzz-seeds`. To fuzz a new format, add a line there; to fuzz
 something new, add a strategy file.
 

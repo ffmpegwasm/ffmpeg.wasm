@@ -4,10 +4,11 @@
   "type": "module",
   "packageManager": "pnpm@12.6.0",
   "engines": {
-    "node": ">=22"
+    "node": ">=22.18"
   },
   "scripts": {
     "lint": "pnpm -r --filter './packages/*' lint",
+    "typecheck": "tsc -p tests/tsconfig.json",
     "build": "pnpm -r --filter './packages/*' build",
     "build:wasm": "bash scripts/build-wasm.sh",
     "prepublishOnly": "pnpm build",
@@ -15,22 +16,25 @@
     "pretest": "pnpm build",
     "test": "vitest run && pnpm test:e2e",
     "test:unit": "vitest run",
-    "test:e2e": "node tests/e2e/run.mjs",
-    "test:e2e:apps": "node tests/e2e/apps.mjs",
+    "test:e2e": "node tests/e2e/run.ts",
+    "test:e2e:apps": "node tests/e2e/apps.ts",
     "test:docker": "docker build -f tests/Dockerfile -t ffmpeg-wasm-tests . && docker run --rm --ipc=host ffmpeg-wasm-tests",
     "test:install": "playwright install --with-deps chromium",
-    "test:heavy": "vitest run --config tests/heavy/vitest.config.js",
-    "bench": "vitest bench --run --config tests/heavy/vitest.config.js",
-    "fuzz": "node tests/fuzz/fuzz.mjs"
+    "test:heavy": "vitest run --config tests/heavy/vitest.config.ts",
+    "bench": "vitest bench --run --config tests/heavy/vitest.config.ts",
+    "fuzz": "node tests/fuzz/fuzz.ts"
   },
   "devDependencies": {
     "@ffmpeg/core": "workspace:*",
     "@ffmpeg/core-mt": "workspace:*",
     "@ffmpeg/ffmpeg": "workspace:*",
+    "@ffmpeg/types": "workspace:*",
     "@ffmpeg/util": "workspace:*",
+    "@types/node": "^22.20.4",
     "@vitest/browser-playwright": "^5.0.1",
     "playwright": "^1.63.0",
     "sirv": "^3.0.2",
+    "typescript": "^6.0.3",
     "vitest": "^5.0.1"
   }
 }

@@ -29,6 +29,12 @@ type EventListenerMethod = {
   (event: "progress", callback: ProgressEventCallback): void;
 };
 
+type ReadFileMethod = {
+  (path: string, encoding?: "binary", options?: FFMessageOptions): Promise<Uint8Array>;
+  (path: string, encoding: "utf8", options?: FFMessageOptions): Promise<string>;
+  (path: string, encoding?: string, options?: FFMessageOptions): Promise<FileData>;
+};
+
 const canShareMemory = (): boolean =>
   typeof SharedArrayBuffer !== "undefined" &&
   (typeof globalThis.crossOriginIsolated === "boolean" ? globalThis.crossOriginIsolated : true);
@@ -415,7 +421,7 @@ export class FFmpeg {
    *
    * @category File System
    */
-  public readFile = (
+  public readFile: ReadFileMethod = (
     path: string,
     /**
      * File content encoding, supports two encodings:
@@ -426,7 +432,7 @@ export class FFmpeg {
      */
     encoding = "binary",
     { signal }: FFMessageOptions = {}
-  ): Promise<FileData> =>
+  ) =>
     this.#send(
       {
         type: FFMessageType.READ_FILE,
@@ -434,7 +440,7 @@ export class FFmpeg {
       },
       undefined,
       signal
-    ) as Promise<FileData>;
+    ) as Promise<never>;
 
   /**
    * Open a file to read or write it in chunks, e.g. to stream a large download

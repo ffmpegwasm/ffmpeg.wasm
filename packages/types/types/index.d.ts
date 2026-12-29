@@ -54,7 +54,19 @@ export interface FSFilesystems {
 export type FSFilesystem = FSFilesystemWORKERFS | FSFilesystemNODEFS | FSFilesystemMEMFS;
 
 export interface OptionReadFile {
-  encoding: string;
+  encoding?: string;
+}
+
+export interface FSAnalyzePathResult {
+  isRoot: boolean;
+  exists: boolean;
+  error: number;
+  name: string | null;
+  path: string | null;
+  object: unknown;
+  parentExists: boolean;
+  parentPath: string | null;
+  parentObject: unknown;
 }
 
 export interface WorkerFSMountConfig {
@@ -87,10 +99,15 @@ export interface FS {
   rmdir: (path: string) => void;
   rename: (oldPath: string, newPath: string) => void;
   writeFile: (path: string, data: Uint8Array | string) => void;
-  readFile: (path: string, opts: OptionReadFile) => Uint8Array | string;
+  readFile(path: string, opts?: { encoding?: "binary" }): Uint8Array;
+  readFile(path: string, opts: { encoding: "utf8" }): string;
+  readFile(path: string, opts?: OptionReadFile): Uint8Array | string;
   readdir: (path: string) => string[];
   unlink: (path: string) => void;
   stat: (path: string) => Stat;
+  cwd: () => string;
+  chdir: (path: string) => void;
+  analyzePath: (path: string, dontResolveLastLink?: boolean) => FSAnalyzePathResult;
   /** mode is a numeric notation of permission, @see [Numeric Notation](https://en.wikipedia.org/wiki/File-system_permissions#Numeric_notation) */
   isFile: (mode: number) => boolean;
   /** mode is a numeric notation of permission, @see [Numeric Notation](https://en.wikipedia.org/wiki/File-system_permissions#Numeric_notation) */
@@ -132,16 +149,14 @@ export interface Progress {
  * FFmpeg core module, an object to interact with ffmpeg.
  */
 export interface FFmpegCoreModule {
-  /** default arguments prepend when running exec() */
-  DEFAULT_ARGS: string[];
   FS: FS;
-  NULL: Pointer;
-  SIZE_I32: number;
 
   /** return code of the ffmpeg exec, error when ret != 0 */
   ret: number;
   timeout: number;
-  mainScriptUrlOrBlob: string;
+  mainScriptUrlOrBlob?: string;
+  logger: (log: Log) => void;
+  progress: (progress: Progress) => void;
 
   /** A Promise with the JSPI core (ffmpeg-core-jspi.js). */
   exec: (...args: string[]) => number | Promise<number>;
