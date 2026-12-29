@@ -69,10 +69,7 @@ await Promise.all(
           await page.getByRole("button", { name: /^(Transcode|Start)/ }).click({ timeout: 60000 });
           const video = await page.locator("video").elementHandle();
           await page.waitForFunction(
-            (el) => {
-              const v = el as HTMLVideoElement | null;
-              return Boolean(v && v.src.startsWith("blob:") && v.readyState >= 1 && v.duration > 0);
-            },
+            (el) => el instanceof HTMLVideoElement && el.src.startsWith("blob:") && el.readyState >= 1 && el.duration > 0,
             video,
             { timeout: 300000 }
           );

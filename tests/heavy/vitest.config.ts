@@ -15,7 +15,7 @@ const heavy = (name: CoreName) => ({
 
 // The JSPI build (Node.js 24+) runs the same code as the Asyncify one, so its
 // output must match @ffmpeg/core's baseline.
-const jspi = typeof (WebAssembly as { Suspending?: unknown }).Suspending === "function";
+const jspi = typeof WebAssembly.Suspending === "function";
 
 export default defineConfig({
   test: {

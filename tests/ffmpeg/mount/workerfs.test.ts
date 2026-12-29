@@ -23,6 +23,7 @@ test("mounts Files and Blobs with WORKERFS and ffmpeg reads them", async ({ ffmp
 // Only the file systems the core links; not arbitrary FS properties.
 test.for(["NOPEFS", "__proto__", "constructor"])("returns false for the file system %s", async (fsType, { ffmpeg, dir }) => {
   await ffmpeg.createDir(`${dir}/m`);
-  const ok = await ffmpeg.mount(fsType as FFFSType, {}, `${dir}/m`);
+  // @ts-expect-error testing rejection of invalid filesystem names
+  const ok = await ffmpeg.mount(fsType, {}, `${dir}/m`);
   expect(ok).to.equal(false);
 });

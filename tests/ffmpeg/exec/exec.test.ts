@@ -15,9 +15,9 @@ test("transcodes a written file and the output can be read back", async ({ ffmpe
   await ffmpeg.writeFile(`${dir}/in.avi`, await testdata("video-1s.avi"));
   const ret = await ffmpeg.exec(["-i", `${dir}/in.avi`, `${dir}/out.mp4`]);
   const out = await ffmpeg.readFile(`${dir}/out.mp4`);
+  const boxType = new TextDecoder().decode(out.slice(4, 8));
   expect(ret).to.equal(0);
   expect(out).to.be.an.instanceof(Uint8Array);
-  const boxType = new TextDecoder().decode((out as Uint8Array).slice(4, 8));
   expect(boxType).to.equal("ftyp");
 });
 

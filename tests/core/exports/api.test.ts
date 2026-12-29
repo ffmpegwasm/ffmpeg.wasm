@@ -16,5 +16,5 @@ test("exports FS with the file systems mount() offers", async ({ core }) => {
 // Allocation and memory helpers stay inside the core.
 test.for(["_malloc", "_free", "_abort", "setValue", "getValue", "stringToUTF8", "stackSave"])(
   "does not export %s",
-  (name, { core }) => expect((core as unknown as Record<string, unknown>)[name]).toBeUndefined()
+  (name, { core }) => expect(Reflect.get(core, name)).toBeUndefined()
 );

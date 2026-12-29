@@ -1,9 +1,15 @@
 // A crash/trap in any non-main green thread must reject exec() instead of
 // leaving the main thread suspended forever in green_switch, and any later
 // call on the aborted core must fail immediately rather than hanging.
-import { expect, inject } from "vitest";
+import { assert, expect, inject } from "vitest";
 import type { FFmpegCoreModule } from "@ffmpeg/types";
 import { test, createCore } from "../../helpers/core.js";
+
+interface DeviceOps {
+  open?: () => void;
+  close?: () => void;
+  write?: (stream: unknown, buffer: unknown, offset: number, length: number) => number;
+}
 
 // Core internals only present on the JSPI build.
 type JspiCore = FFmpegCoreModule & {
@@ -12,7 +18,7 @@ type JspiCore = FFmpegCoreModule & {
   greenResume?: Set<unknown>;
   FS: FFmpegCoreModule["FS"] & {
     makedev: (ma: number, mi: number) => number;
-    registerDevice: (dev: number, ops: Record<string, (...args: any[]) => any>) => void;
+    registerDevice: (dev: number, ops: DeviceOps) => void;
     mkdev: (path: string, dev: number) => void;
   };
 };
@@ -70,7 +76,7 @@ test.runIf(inject("core") === "jspi")(
     );
     const err = await Promise.resolve(core.exec(...RAWVIDEO_JOB("/trap2.raw"))).catch((e: unknown) => e);
     expect(threwOnWorker()).toBe(true);
-    expect(err).toBeInstanceOf(WebAssembly.RuntimeError);
-    expect((err as Error).message).toMatch(/plain error on worker thread/);
+    assert(err instanceof WebAssembly.RuntimeError);
+    expect(err.message).toMatch(/plain error on worker thread/);
   }
 );

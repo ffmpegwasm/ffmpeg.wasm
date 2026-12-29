@@ -15,7 +15,6 @@ test("keeps the logger and progress handlers", async ({ core }) => {
   core.setLogger(logger);
   core.setProgress(progress);
   core.reset();
-  const internal = core as unknown as { logger: unknown; progress: unknown };
-  expect(internal.logger).to.equal(logger);
-  expect(internal.progress).to.equal(progress);
+  expect(core.logger).to.equal(logger);
+  expect(core.progress).to.equal(progress);
 });

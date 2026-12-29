@@ -9,7 +9,7 @@ const core = (name: CoreName) => ({
 });
 
 // The JSPI build of @ffmpeg/core needs WebAssembly.Suspending: Node.js 24+.
-const jspi = typeof (WebAssembly as { Suspending?: unknown }).Suspending === "function";
+const jspi = typeof WebAssembly.Suspending === "function";
 
 // @ffmpeg/ffmpeg and @ffmpeg/util run in Chromium. The multi-threaded core
 // needs SharedArrayBuffer, so a cross-origin isolated page; the

@@ -59,7 +59,7 @@ export async function probe(core: FFmpegCoreModule, path: string): Promise<Probe
   const out = `${path}.json`;
   const { log } = await ffprobe(core, "-v", "error", "-print_format", "json", "-show_format", "-show_streams", path, "-o", out);
   if (!core.FS.analyzePath(out).exists) throw new Error(`ffprobe ${path} failed:\n${log}`);
-  return JSON.parse(core.FS.readFile(out, { encoding: "utf8" })) as ProbeResult;
+  return JSON.parse(core.FS.readFile(out, { encoding: "utf8" }));
 }
 
 // fn(0) ... fn(n - 1), one after another: a core runs one command at a time.

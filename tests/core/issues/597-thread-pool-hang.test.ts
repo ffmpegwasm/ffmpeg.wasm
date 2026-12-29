@@ -8,7 +8,7 @@ const withCores = async <T>(n: number, fn: () => Promise<T>) => {
   try {
     return await fn();
   } finally {
-    delete (navigator as { hardwareConcurrency?: number }).hardwareConcurrency;
+    Reflect.deleteProperty(navigator, "hardwareConcurrency");
   }
 };
 

@@ -13,21 +13,8 @@ import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { chromium } from "playwright";
 import { startServer, root } from "../helpers/server.ts";
+import type { FuzzCallResult } from "../globals.d.ts";
 import { rng, SEEDS, SEED_INPUT, type FuzzCall, type FuzzSeed, type Rng } from "./lib.ts";
-
-interface CallResult {
-  method?: string;
-  ok?: unknown;
-  error?: string;
-}
-
-interface FuzzWindow extends Window {
-  ready: boolean;
-  reload: () => Promise<void>;
-  runCase: (calls: FuzzCall[], timeout: number) => Promise<CallResult[]>;
-  alive: () => Promise<boolean>;
-  readBytes: (path: string) => Promise<number[]>;
-}
 
 interface Strategy {
   generate: (r: Rng, seeds: FuzzSeed[]) => FuzzCall[];
@@ -46,7 +33,9 @@ const strategyArg = typeof args.strategy === "string"
   : readdirSync(join(root, "tests/fuzz/strategies")).map((f) => f.replace(".ts", "")).join(",");
 const names = strategyArg.split(",");
 const strategies: Record<string, Strategy> = Object.fromEntries(
-  await Promise.all(names.map(async (n) => [n, (await import(`./strategies/${n}.ts`)) as Strategy]))
+  await Promise.all(
+    names.map(async (n): Promise<[string, Strategy]> => [n, await import(`./strategies/${n}.ts`)])
+  )
 );
 const TIMEOUT_MS = 20000;
 const CRASH = /RuntimeError|RangeError|out of bounds|unreachable|Aborted|signature mismatch|table index|worker failed|OOM|Cannot enlarge/i;
@@ -56,41 +45,41 @@ const { server, url } = await startServer();
 const browser = await chromium.launch();
 const page = await browser.newPage();
 await page.goto(`${url}/tests/fuzz/page.html`);
-await page.waitForFunction(() => (window as unknown as FuzzWindow).ready);
-const reload = () => page.evaluate(() => (window as unknown as FuzzWindow).reload());
+await page.waitForFunction(() => window.ready);
+const reload = () => page.evaluate(() => window.reload());
 await reload();
 
 // Calls since the core was (re)loaded: a crash can depend on earlier ones.
 let history: FuzzCall[] = [];
 
 // Runs one case; returns the reason it failed, or null.
-async function run(calls: FuzzCall[], log: (results: CallResult[] | "hang") => void = () => {}) {
+async function run(calls: FuzzCall[], log: (results: FuzzCallResult[] | "hang") => void = () => {}) {
   history.push(...calls);
   let timer: ReturnType<typeof setTimeout> | undefined;
   const timeoutMs = Math.min(TIMEOUT_MS * calls.length + 10000, 120000);
   const hang = new Promise<"hang">((r) => { timer = setTimeout(() => r("hang"), timeoutMs); });
   const evalPromise = page
-    .evaluate(([c, t]) => (window as unknown as FuzzWindow).runCase(c, t), [calls, TIMEOUT_MS] as const)
-    .catch((e: unknown): CallResult[] => [{ error: String(e) }]);
+    .evaluate(([c, t]) => window.runCase(c, t), [calls, TIMEOUT_MS] as const)
+    .catch((e: unknown): FuzzCallResult[] => [{ error: String(e) }]);
   const results = await Promise.race([evalPromise, hang]);
   clearTimeout(timer);
   log(results);
   const failure =
     results === "hang" ? "hang" :
     results.find((x) => x.error && CRASH.test(x.error))?.error ??
-    ((await page.evaluate(() => (window as unknown as FuzzWindow).alive())) ? null : "the core stopped answering after this case");
+    ((await page.evaluate(() => window.alive())) ? null : "the core stopped answering after this case");
   if (failure) {
     lastResults = results;
     await page.reload();
-    await page.waitForFunction(() => (window as unknown as FuzzWindow).ready);
+    await page.waitForFunction(() => window.ready);
     await reload();
   }
   return failure ?? null;
 }
-let lastResults: CallResult[] | "hang" | undefined;
+let lastResults: FuzzCallResult[] | "hang" | undefined;
 
 if (typeof args.repro === "string") {
-  const saved = JSON.parse(readFileSync(args.repro, "utf8")) as { calls: FuzzCall[] };
+  const saved: { calls: FuzzCall[] } = JSON.parse(readFileSync(args.repro, "utf8"));
   console.log(`${args.repro}: ${(await run(saved.calls, console.log)) ?? "no crash"}`);
   await browser.close();
   server.close();
@@ -108,11 +97,11 @@ for (const [name, out] of SEEDS) {
     bytes = readFileSync(path);
   } catch {
     const [result] = await page.evaluate(
-      ([cmd]) => (window as unknown as FuzzWindow).runCase([["exec", cmd]], 60000),
+      ([cmd]) => window.runCase([["exec", cmd]], 60000),
       [[...SEED_INPUT, ...out, `/${name}`]] as const
     );
     if (result.ok !== 0) throw new Error(`seed ${name}: ${JSON.stringify(result)}`);
-    bytes = Buffer.from(await page.evaluate((n) => (window as unknown as FuzzWindow).readBytes(n), `/${name}`));
+    bytes = Buffer.from(await page.evaluate((n) => window.readBytes(n), `/${name}`));
     writeFileSync(path, bytes);
   }
   seeds.push([name, new Uint8Array(bytes)]);

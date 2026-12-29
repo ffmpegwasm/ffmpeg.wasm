@@ -28,7 +28,7 @@ test("constructing FFmpeg has no side effects (SSR)", () => {
 
 test("loads the installed @ffmpeg/core and runs a command", async ({ ffmpeg }) => {
   const ret = await ffmpeg.exec(["-f", "lavfi", "-i", "testsrc=d=0.5:s=64x48", "-c:v", "libx264", "out.mp4"]);
-  const out = (await ffmpeg.readFile("out.mp4")) as Uint8Array;
+  const out = await ffmpeg.readFile("out.mp4");
   const boxType = new TextDecoder().decode(out.slice(4, 8));
   expect(ret).toBe(0);
   expect(boxType).toBe("ftyp");

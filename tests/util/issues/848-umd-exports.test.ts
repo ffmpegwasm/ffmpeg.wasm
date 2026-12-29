@@ -13,5 +13,5 @@ test("the UMD bundle defines window.FFmpegUtil", async () => {
   });
   window.removeEventListener("error", onError);
   expect(errors).to.deep.equal([]);
-  expect((window as unknown as { FFmpegUtil?: { fetchFile?: unknown } }).FFmpegUtil?.fetchFile).to.be.a("function");
+  expect(window.FFmpegUtil?.fetchFile).to.be.a("function");
 });

@@ -1,5 +1,4 @@
 import { createServer, type Server } from "node:http";
-import type { AddressInfo } from "node:net";
 import { fileURLToPath } from "node:url";
 import sirv from "sirv";
 
@@ -16,9 +15,11 @@ export function startServer({ dir = root } = {}): Promise<{ server: Server; url:
     },
   });
   const server = createServer((req, res) => serve(req, res, () => { res.writeHead(404).end(); }));
-  return new Promise((ready) =>
-    server.listen(0, "127.0.0.1", () =>
-      ready({ server, url: `http://127.0.0.1:${(server.address() as AddressInfo).port}` })
-    )
+  return new Promise((ready, reject) =>
+    server.listen(0, "127.0.0.1", () => {
+      const addr = server.address();
+      if (!addr || typeof addr === "string") return reject(new Error("expected TCP server address"));
+      ready({ server, url: `http://127.0.0.1:${addr.port}` });
+    })
   );
 }

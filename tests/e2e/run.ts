@@ -51,20 +51,13 @@ for (const [i, title] of examples.entries()) {
     const started = Date.now();
     await preview.getByRole("button").first().click();
     const video = await preview.locator("video").elementHandle();
-    await page.waitForFunction((el) => (el as HTMLVideoElement | null)?.src.startsWith("blob:") ?? false, video, { timeout: 180000 });
+    await page.waitForFunction((el) => el instanceof HTMLVideoElement && el.src.startsWith("blob:"), video, { timeout: 180000 });
     if (/timeout/i.test(title)) {
       // exec(..., 1000) stops early; the partial output isn't expected to play.
       if (Date.now() - started > 15000) throw new Error("the 1 s timeout took over 15 s");
       return;
     }
-    await page.waitForFunction(
-      (el) => {
-        const v = el as HTMLVideoElement | null;
-        return Boolean(v && v.readyState >= 1 && v.duration > 0);
-      },
-      video,
-      { timeout: 30000 }
-    );
+    await page.waitForFunction((el) => el instanceof HTMLVideoElement && el.readyState >= 1 && el.duration > 0, video, { timeout: 30000 });
   });
 }
 

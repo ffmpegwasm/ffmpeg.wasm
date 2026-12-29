@@ -155,6 +155,8 @@ export interface FFmpegCoreModule {
   ret: number;
   timeout: number;
   mainScriptUrlOrBlob?: string;
+  logger: (log: Log) => void;
+  progress: (progress: Progress) => void;
 
   /** A Promise with the JSPI core (ffmpeg-core-jspi.js). */
   exec: (...args: string[]) => number | Promise<number>;

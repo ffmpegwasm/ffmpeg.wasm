@@ -17,8 +17,8 @@ export const coreFile = (core: CoreName): string =>
 const path = (core: CoreName) => `../../packages/${coreFile(core)}`;
 
 export async function createCore(options?: Partial<FFmpegCoreModule>): Promise<FFmpegCoreModule> {
-  const { default: createFFmpegCore } = (await import(path(inject("core")))) as { default: FFmpegCoreModuleFactory };
-  return createFFmpegCore(options);
+  const mod: { default: FFmpegCoreModuleFactory } = await import(path(inject("core")));
+  return mod.default(options);
 }
 
 export const test = base.extend<{ core: FFmpegCoreModule; dir: string }>({
