@@ -64,7 +64,11 @@ const load = async ({
   try {
     // when web worker type is `classic`.
     importScripts(_coreURL);
-  } catch {
+  } catch (e) {
+    // A module worker rejects importScripts with a TypeError; only that case
+    // should fall through to import() below. Anything else (e.g. the core
+    // failed to download) is the real failure, so surface it as-is (#1049).
+    if (!(e instanceof TypeError)) throw e;
     if (isBuiltinCore) _coreURL = _coreURL.replace('/umd/', '/esm/');
     // when web worker type is `module`.
     (self as unknown as WorkerGlobalScope).createFFmpegCore = (
